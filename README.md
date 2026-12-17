@@ -2,7 +2,7 @@
 
 A versioned research and experiment log for the ELI LAB YouTube channel.
 
-This repository stores hypotheses, creative systems, metadata decisions, measurement snapshots, experiment outcomes, and reusable workflows. It is not a promise that platform actions have been executed: every record distinguishes **proposed**, **approved**, **applied**, and **measured** states.
+This repository stores hypotheses, creative systems, metadata decisions, measurement snapshots, experiment outcomes, and reusable workflows. Every record distinguishes **proposed**, **approved**, **applied**, and **measured** states.
 
 ## Operating principles
 
@@ -12,7 +12,7 @@ This repository stores hypotheses, creative systems, metadata decisions, measure
 - Use controlled experiments. Change one group of variables at a time where possible.
 - Record baseline, dates, traffic source, sample size, and results before drawing conclusions.
 - Never publish, replace a thumbnail, or alter public metadata without explicit approval for the specific change.
-- Never store credentials, API tokens, private viewer data, or personally identifying audience data here.
+- Never store credentials, API tokens, private viewer data, or personally identifying audience data.
 
 ## Repository structure
 
@@ -23,9 +23,9 @@ experiments/
       README.md
       metadata-proposal.md
       metrics-baseline.md
-      decision-log.md
+    EXP-002-minimal-cover/
+      README.md
 visual-systems/
-  thumbnail-language.md
   minimal-cover-exploration.md
 workflows/
   experiment-lifecycle.md
@@ -34,19 +34,31 @@ data/
   README.md
 ```
 
-## Current experiment
+## Current experiments
 
-**EXP-001 — さよならもなく / Without Farewell**
+### EXP-001 — さよならもなく / Without Farewell
 
 - Video: https://www.youtube.com/watch?v=rVqvWdMbQkU
 - Status: proposal / assets prepared; no public changes applied.
 - Primary direction: character-led collage (A1).
-- Secondary direction: character-led collage with more peripheral detail (A2).
-- Additional research track: over-minimal visual identity, tested separately on a suitable future upload or as an approved third candidate.
+- Secondary direction: richer character-led collage (A2).
 - Scope: thumbnail, title/localizations, description, tags, language/captions, playlist placement, end screens, and measurement.
-- Native YouTube Test & Compare only tests title/thumbnail variants. Description, tags and settings must be evaluated in separate before/after windows.
+- Native YouTube Test & Compare evaluates thumbnail/title variants. Description, tags and settings require a separate before/after measurement window.
 
 See [EXP-001](experiments/2026/EXP-001-sayonara-mo-naku/README.md).
+
+### EXP-002 — Minimal Cover Language
+
+- Status: research prototypes; not applied to any public upload.
+- Two 1280×720 frame-based prototypes exist in the local experiment asset package.
+- Direction: actual video stills, one focal point, precise typography, restrained color and generous negative space.
+- Test separately from EXP-001 so the collage and minimal visual hypotheses remain distinguishable.
+
+See [EXP-002](experiments/2026/EXP-002-minimal-cover/README.md) and [the minimal visual-system brief](visual-systems/minimal-cover-exploration.md).
+
+## Asset handoff
+
+The GitHub integration currently writes text files through the Contents API. The binary PNG masters are therefore delivered separately in the experiment asset ZIP until a repository binary upload path is configured. The repository does not claim that image binaries are committed when they are not.
 
 ## Status vocabulary
 
