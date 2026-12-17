@@ -1,6 +1,6 @@
 # EXP-001 — Metadata proposal
 
-**Status:** proposed only — not applied to YouTube.
+**Status:** proposed baseline; final metadata applied and read-back verified on 2026-12-18. See [execution record](changes/2026-12-18-metadata-update.md).
 
 ## Title direction
 
@@ -122,3 +122,8 @@ Only test title variants after the thumbnail phase concludes. Candidate variants
 3. `Without Farewell — さよならもなく | Chis-A Original Song`
 
 A title must accurately describe the music and remain consistent with Japanese-first identity.
+
+
+## Execution status
+
+The final applied title, description and 22 tags differ slightly from the initial draft above. The exact live values are preserved in the execution record. Category, privacy, captions, thumbnail and playlist memberships were read back and left unchanged.
