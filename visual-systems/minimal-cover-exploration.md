@@ -84,3 +84,8 @@ The single-frame option is a reasonable early direction. The clean negative-spac
 
 ## Testing
 Do not combine minimal-style research with EXP-001's collage test for the same video. Test one minimal variant against a collage cover on a later suitable upload or a separate test window. Keep the title and metadata constant. Compare impression count, CTR by traffic source, watch-time share, average view duration, average percentage viewed and subscribers gained. Treat low-volume outcomes as inconclusive.
+
+
+## Owner-supplied archive-plate direction (2026-12-18)
+
+The owner supplied a monochrome draft with a central figure, heavy rectangular frame, dashed focus box, a white field, and vertical Japanese text in the left margin. This is the current preferred minimalism direction for design discussion. It is less like a generic negative-space portrait and more like an archive / specimen / scan plate. See [EXP-002](../experiments/2026/EXP-002-minimal-cover/README.md) for the design assessment and refinement paths.
