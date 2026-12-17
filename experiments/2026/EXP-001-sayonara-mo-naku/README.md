@@ -4,14 +4,14 @@
 **Video ID:** `rVqvWdMbQkU`  
 **Published:** 2026-11-13  
 **Duration:** 3:13  
-**Status:** proposed — no public changes applied  
+**Status:** metadata applied and verified; thumbnail experiment pending  
 **Owner:** ELI LAB
 
 ## Executive decision
 
 Keep the existing character-led photocopy collage as the visual language for this work. The current cover is artistically coherent but overloaded at small sizes: several character insets, production labels, credits, crosshairs, and a large title compete in the same visual field.
 
-The primary candidate should be **A1 — Character focus**: retain the central figure with open arms, the paper title strip, black/off-white/red palette, distressed print texture, and a small number of meaningful peripheral frames. A2 is a denser character-led collage, retained as an alternative. Do not use a generic AI-looking clean thumbnail or a fabricated character likeness. Final assets should be rebuilt from the supplied original cover and actual video stills, with typography and layout finished deterministically.
+The initial collage experiment remains documented, but the owner has supplied a different monochrome / archive-plate minimal direction for discussion. Do not treat A1/A2 AI-assisted mockups as final assets. The next thumbnail work should use the real video stills and deterministic typography, following EXP-002's design rules.
 
 ## Additional visual research: Ultra-minimal cover system
 
@@ -52,7 +52,7 @@ This is a hypothesis, not proof that the artwork itself is the problem. Low samp
 
 ## Experiment separation
 
-Native YouTube Test & Compare evaluates thumbnail and/or title variants using watch-time share. It does not randomize tags, description, language, playlist placement, cards or other settings.
+Native YouTube Test & Compare evaluates thumbnail and/or title variants using watch-time share. It does not randomize tags, description, language, playlist placement, cards or other settings. On 2026-12-18, title, description and tags were updated directly using the connected YouTube connector; that is a metadata intervention, not a randomized experiment. See [metadata update execution record](changes/2026-12-18-metadata-update.md).
 
 Therefore:
 - Stage 1: thumbnail test, current cover vs A1 vs A2; keep title, description and settings unchanged.
@@ -63,13 +63,13 @@ Therefore:
 
 ## Current known facts
 
-- Existing public title: `さよならもなく — Without Farewell | Chis-A feat. Eli Minin`.
+- Current verified public title (after 2026-12-18 update): `さよならもなく — Without Farewell | Chis-A (知声) Original Song`.
 - Vocal: `知声 (Chis-A) — VoiSonа`.
 - Video: original song and experimental music video by Ilya Minin (Eli).
-- The video description already has a developed bilingual narrative and credits.
+- The description was rewritten on 2026-12-18 as a shorter Japanese-first bilingual synopsis, preserving all supplied credits and the SongAward link.
 - The exact song-title keyword shows very low/insufficient vidIQ indexed search volume; broader related terms may provide discovery context, but do not justify keyword stuffing.
 - Do not mislabel this performance as Synthesizer V or Vocaloid. The voice is Chis-A on VoiSona.
-- Existing Studio check found no current Test & Compare for this video. Advanced features and Made for Kids declaration still need checking in Studio before test launch.
+- Studio read on 2026-12-18 found no existing Test & Compare experiment. Advanced features and Made for Kids declaration still need checking in Studio before test launch.
 
 ## Decision gates
 
@@ -83,4 +83,5 @@ Therefore:
 
 ## Latest review
 
-- [Weekly review — 2026-12-18](reviews/2026-12-18.md): 9 views, 55 thumbnail impressions, reported CTR 0%; no Test & Compare experiment running. Read-only review; no YouTube changes applied.
+- [Weekly review — 2026-12-18](reviews/2026-12-18.md): 9 views, 55 thumbnail impressions, reported CTR 0%; no Test & Compare experiment running at time of review. The later metadata update is documented separately.
+- [Metadata update — 2026-12-18](changes/2026-12-18-metadata-update.md): title, description and 22 tags updated and read-back verified; thumbnail and other settings unchanged.
