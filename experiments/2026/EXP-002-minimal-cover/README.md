@@ -35,3 +35,12 @@ Do not mix this with the current collage thumbnail test for EXP-001. Use a futur
 ## Asset location
 
 The prototypes are included in the local experiment asset bundle. Repository image-file commits can be added once a repository binary upload path is available; this file does not claim that the PNGs are already stored in Git.
+
+
+## Additional owner-supplied draft (2026-12-18)
+
+The owner supplied a 692×432 monochrome composition showing a single central figure inside a dashed focus frame, a heavy black outer / inner border, a large white field, and vertical Japanese typography along the left margin with a second grey vertical element crossing the figure.
+
+This direction is now preferred for further minimalism research over the earlier AI-assisted thumbnail mockups. It is closer to an editorial archive plate / scanned specimen than to conventional negative-space music artwork. Keep the black, white and neutral grey palette; preserve the figure as an actual video still; use one outer frame and one subordinate focus frame; and make the left-side phrase the primary text element only after its exact reading and meaning are confirmed. The grey vertical type currently competes with the figure and is visually ambiguous; test a clearer hierarchy or remove it in a second layout.
+
+Do not upload this 692×432 draft as a thumbnail: it is not 16:9 / 1280×720 and the typographic hierarchy is still exploratory. Rebuild it non-destructively from the authentic source still, typeset Japanese text with editable vector text, and check at 320px / 160px preview sizes.
