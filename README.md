@@ -23,6 +23,8 @@ experiments/
       README.md
       metadata-proposal.md
       metrics-baseline.md
+      reviews/
+      changes/
     EXP-002-minimal-cover/
       README.md
 visual-systems/
@@ -39,26 +41,25 @@ data/
 ### EXP-001 — さよならもなく / Without Farewell
 
 - Video: https://www.youtube.com/watch?v=rVqvWdMbQkU
-- Status: title, description and 22 tags applied and verified; thumbnail experiment pending.
-- Primary direction under review: owner-supplied monochrome archive-plate minimalism (EXP-002).
-- Secondary direction: richer character-led collage (A2).
+- Status: title, description and 22 tags applied and verified; Archive Plate thumbnail prepared but not uploaded.
+- Thumbnail direction: current collage remains live; Archive Plate is the prepared candidate.
+- Native YouTube Test & Compare is not running.
 - Scope: thumbnail, title/localizations, description, tags, language/captions, playlist placement, end screens, and measurement.
-- Native YouTube Test & Compare evaluates thumbnail/title variants. Description, tags and settings require a separate before/after measurement window.
 
-See [EXP-001](experiments/2026/EXP-001-sayonara-mo-naku/README.md) and [EXP-002](experiments/2026/EXP-002-minimal-cover/README.md).
+See [EXP-001](experiments/2026/EXP-001-sayonara-mo-naku/README.md).
 
-### EXP-002 — Minimal Cover Language
+### EXP-002 — Archive Plate Minimalism
 
-- Status: research prototypes; not applied to any public upload.
-- Two 1280×720 frame-based prototypes exist in the local experiment asset package.
-- Direction: actual video stills, one focal point, precise typography, restrained color and generous negative space.
-- Test separately from EXP-001 so the collage and minimal visual hypotheses remain distinguishable.
+- Status: selected visual direction; first 1280×720 cover created from a genuine video still.
+- Design: monochrome archive / specimen plate, single figure, vertical Japanese lyric, strict focus geometry and negative space.
+- The character is not AI-redrawn; Japanese lettering is typeset deterministically.
+- Binary assets are supplied separately; the design specification is versioned here.
 
-See [EXP-002](experiments/2026/EXP-002-minimal-cover/README.md) and [the minimal visual-system brief](visual-systems/minimal-cover-exploration.md).
+See [EXP-002](experiments/2026/EXP-002-minimal-cover/README.md) and [the visual-system specification](visual-systems/minimal-cover-exploration.md).
 
 ## Asset handoff
 
-The GitHub integration currently writes text files through the Contents API. The binary PNG masters are therefore delivered separately in the experiment asset ZIP until a repository binary upload path is configured. The repository does not claim that image binaries are committed when they are not.
+The GitHub integration used for this work writes text files and Git metadata. Binary PNG / SVG masters are delivered separately in the asset package. The repository does not claim that image binaries are committed when they are not.
 
 ## Status vocabulary
 
