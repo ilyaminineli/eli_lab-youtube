@@ -39,13 +39,13 @@ data/
 ### EXP-001 — さよならもなく / Without Farewell
 
 - Video: https://www.youtube.com/watch?v=rVqvWdMbQkU
-- Status: proposal / assets prepared; no public changes applied.
-- Primary direction: character-led collage (A1).
+- Status: title, description and 22 tags applied and verified; thumbnail experiment pending.
+- Primary direction under review: owner-supplied monochrome archive-plate minimalism (EXP-002).
 - Secondary direction: richer character-led collage (A2).
 - Scope: thumbnail, title/localizations, description, tags, language/captions, playlist placement, end screens, and measurement.
 - Native YouTube Test & Compare evaluates thumbnail/title variants. Description, tags and settings require a separate before/after measurement window.
 
-See [EXP-001](experiments/2026/EXP-001-sayonara-mo-naku/README.md).
+See [EXP-001](experiments/2026/EXP-001-sayonara-mo-naku/README.md) and [EXP-002](experiments/2026/EXP-002-minimal-cover/README.md).
 
 ### EXP-002 — Minimal Cover Language
 
