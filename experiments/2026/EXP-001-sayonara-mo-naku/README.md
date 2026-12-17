@@ -79,3 +79,8 @@ Therefore:
 - Preserve the original thumbnail file so restoration is possible.
 - Record the date and exact values of every public change.
 - Do not claim a winning variant from a small or inconclusive sample.
+
+
+## Latest review
+
+- [Weekly review — 2026-12-18](reviews/2026-12-18.md): 9 views, 55 thumbnail impressions, reported CTR 0%; no Test & Compare experiment running. Read-only review; no YouTube changes applied.
