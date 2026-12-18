@@ -68,6 +68,17 @@ Use free tools only: YouTube Studio Trends, autocomplete, Google Trends and manu
 
 
 
+### Current milestone: N18 — channel keywords and video-tag architecture
+
+**N18.1 first-pass audit is complete:** read `audits/2026-12-18-n18-channel-keywords-and-vocal-synth-tag-audit.md`. It compares the creator's competitor-tag vocabulary against the live 119-public-video catalogue and maps the 43-video Vocal Synth candidate cohort. UTAU, Vocaloid / character, Synthesizer V, VoiSona / Chis-A and Voice Changer are separate taxonomy paths; do not treat them as interchangeable. Only `Vocaloid` and `初音ミク` from the supplied 66 unique terms already appear in current public tags.
+
+A 403-character channel-keyword draft is ready for comparison, but **the exact existing Keywords field is unknown**: the connected integration exposes the channel title and description, not channel Keywords. The creator must capture YouTube Studio → Settings → Channel → Basic info → Keywords before any replacement is considered. Do not overwrite an unseen baseline.
+
+Four record-level fit checks are queued in the N18.1 report: `DoYyGbaN1tE` (UTAU video carrying a Vocaloid tag), `oEGjDnbaNYk` (Teto video with Miku / Vocaloid tags), `2fLbsIePb-U` (the `Kagarime Rin` spelling in description / credits / tag), and the Teto / Miku references on `LqmzfxUYRPI`. Inspect the actual media or ask for creator confirmation before changing any of them.
+
+**No YouTube metadata changes were made in N18.1.** Every eventual public tag replacement still needs a complete exact proposed list and individual approval. The connected integration can update video tags but cannot read or update channel Keywords.
+
+
 ### N10 — parked execution checkpoint
 
 The creator approved the exact 21 additions in Batch 01. All 11 videos were validated as public and unplaced immediately before writing. All 21 playlist-add actions returned successful responses, and an independent playlist-centric read confirmed all 21 exact memberships. The earlier video-centric read remained stale; no successful add was replayed. The full mapping and execution record are in `audits/changes/2026-12-18-n10-playlist-coverage-review.md`.
@@ -76,4 +87,4 @@ Batch 02 proposal: 40 exact additions across 27 videos, one candidate intentiona
 
 After the N17 review, resume other queued work only when reprioritized by the creator. N11–N16 remain documented in the milestone register.
 
-Do not reapply N01–N10 or replay successful writes. Begin by inspecting current `main` state and continue N17. Preserve the project purpose above; do not ask the creator to repeat already documented context.
+Do not reapply N01–N10 or replay successful writes. Begin by inspecting current `main` state and continue N18. Keep N17.1's first-party Studio Trends validation pending; do not treat it as completed. Preserve the project purpose above; do not ask the creator to repeat already documented context.
