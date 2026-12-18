@@ -4,7 +4,7 @@
 **Channel:** ELI LAB / @elilab  
 **Repository:** `ilyaminineli/eli_lab-youtube`  
 **Branch:** `main`  
-**Status:** N17 Batch 01 is complete and all approved metadata edits are read-back verified. N17.1 — tag demand, trend and competition validation — is now the next research-only pass. No virality or ranking improvement is claimed until demand evidence is reviewed.
+**Status:** N17 Batch 01 is complete and read-back verified. N17.1's first-pass free public-evidence audit is complete; no tag changes are recommended. First-party Studio Trends validation remains outstanding because Studio Trends is not available through the connector and the analytics trial exposes only 30 days. See [N17.1 audit](2026-12-18-n17-1-free-tag-demand-audit.md).
 
 ## Purpose and editorial rule
 
@@ -333,7 +333,7 @@ Full before / after values, action responses and read-back evidence are in [N17 
 
 ## N17.1 — tag demand, trend and competitive validation
 
-**Status:** next active pass; research only. The three Batch 01 videos now have verified live tag sets, but these sets have not yet been tested against current search demand, trend direction or competitive difficulty. “Virality” cannot be guaranteed by a tag list. The aim is to find relevant phrases with genuine audience interest and plausible discoverability, without chasing unrelated spikes.
+**Status:** first-pass public evidence review complete; first-party validation pending. Current findings: Kasane Teto has a strong active niche signal; Mount Fuji has measurable but crowded travel-topic demand; Aokigahara has recent search attention with a largely mismatched haunted-forest / exploration intent; ZABIVER's specific Russian slang terms have no reliable public YouTube volume series in this pass. The connected analytics trial returned only 30 days; per-video YouTube Search activity was 1 view for the Teto cover and no returned Search rows for the other two. No public edit is recommended. Full evidence and limitations: [N17.1 tag demand audit](2026-12-18-n17-1-free-tag-demand-audit.md).
 
 ### What to measure
 
@@ -359,11 +359,11 @@ Do not remove unique archival or identity terms only because their general searc
 - **Google Trends → Search type: YouTube Search:** free comparison of relative interest over time and geography. This is an index, not absolute search volume.
 - **YouTube search predictions:** use autocomplete for seed phrases in relevant languages / regions. YouTube says predictions reflect popularity or similarity, plus trending searches and other context; treat them as discovery clues, not exact volume figures.
 - **Manual YouTube results review:** inspect the first 10 relevant results for recency, audience response, channel size and whether the result actually answers the query. Record view counts alongside channel size rather than ranking by raw views alone.
-- **No paid extension or subscription is required.** Do not use TubeBuddy or vidIQ for this project. The creator also rejected Ahrefs for this use case; paid advertising and campaign optimisation are outside the project's goal.
+- **No paid extension or subscription is required.** Do not use TubeBuddy, vidIQ or Ahrefs for this project. Paid advertising and campaign optimisation are outside this project's goal.
 
 ### Research output
 
-For every term record: current tag; language / geography; source + date; demand estimate / relative interest; trend window and direction; competition; top-result observations; semantic fit; confidence; Keep / Test / Replace / Remove recommendation.
+For every term record: current tag; language / geography; source + date; demand estimate / relative interest; trend window and direction; competition; top-result observations; semantic fit; confidence; Keep / Test / Replace / Remove recommendation. The first public-evidence pass is documented in [N17.1 audit](2026-12-18-n17-1-free-tag-demand-audit.md); manual YouTube Studio Trends review remains the next validation step.
 
 Cross-check important findings with at least two sources. Label estimates clearly. Any suggested tag replacement must be presented as a complete list and receive separate creator approval before changing YouTube.
 
