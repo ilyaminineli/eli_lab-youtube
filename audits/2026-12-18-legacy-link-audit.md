@@ -8,18 +8,18 @@
 
 ## Inventory result
 
-A current catalogue read returned 202 unique video IDs. A conservative URL / service-pattern scan matched 46 records containing legacy social or service references:
+A current catalogue read returned 202 unique video IDs. A full-catalogue URL scan matched 49 records containing legacy social, creator-profile or service references. The first pass missed two public videos because they used Instagram-only links, which were not in its initial pattern set:
 
 | Visibility | Matching videos |
 | --- | ---: |
-| Public | 20 |
-| Unlisted | 4 |
+| Public | 22 |
+| Unlisted | 5 |
 | Private | 22 |
-| **Total** | **46** |
+| **Total** | **49** |
 
 The earlier audit recorded 19 public videos under a narrower scan of 91 public uploads published before 2026. This newer 20-record count comes from a broader current catalogue snapshot and a broader matching pattern. The counts are not directly comparable; this difference is documented rather than silently replacing the earlier figure.
 
-The four unlisted and 22 private records are retained as archive history and are not part of this public cleanup queue.
+The five unlisted and 22 private records are retained as archive history and are not part of this public cleanup queue.
 
 ## Public records with legacy destination references
 
@@ -28,6 +28,7 @@ The four unlisted and 22 private records are retained as archive history and are
 | [CAKELINK!](https://www.youtube.com/watch?v=zmMRJ03uvOI) — zmMRJ03uvOI | 2023-03-02 | vk.com/idminish |
 | [ELIAS ADAMS — 1nsects](https://www.youtube.com/watch?v=ZmDWPp12Pak) — ZmDWPp12Pak | 2018-06-29 | BAOS / artist VK; old boilerplate: Google+, personal VK, Facebook, Yandex Passport, Galactikka |
 | [Performative Agonal Machines](https://www.youtube.com/watch?v=HSd6hCtQogI) — HSd6hCtQogI | 2023-02-15 | vk.com/eliasadams |
+| [W — Experimental Video Collage](https://www.youtube.com/watch?v=5YdNlRgHuuk) — 5YdNlRgHuuk | 2022-07-06 | Instagram: eli_lab_official; Telegram: t.me/ilyaminineli |
 | [АСМР НАГГЕТСЫ](https://www.youtube.com/watch?v=kzXCImPNeTk) — kzXCImPNeTk | 2018-11-13 | Old boilerplate: Google+, personal VK, Facebook, Yandex Passport, Galactikka |
 | [elias adams — m3adows](https://www.youtube.com/watch?v=m5F8hrWrmro) — m5F8hrWrmro | 2018-07-02 | vk.com/eliasadams |
 | [PTICESS](https://www.youtube.com/watch?v=Vs-0XkFOY_c) — Vs-0XkFOY_c | 2019-03-12 | Old boilerplate: Google+, personal VK, Facebook, Yandex Passport, Galactikka |
@@ -36,6 +37,7 @@ The four unlisted and 22 private records are retained as archive history and are
 | [Idiopathic (with age-dependent debut)](https://www.youtube.com/watch?v=_9U7qgEkcpA) — _9U7qgEkcpA | 2018-04-21 | Old boilerplate: Google+, personal VK, Facebook, Yandex Passport, Galactikka |
 | [EYES SEQUE HUFEURONEDHU](https://www.youtube.com/watch?v=3oamvbU_wmE) — 3oamvbU_wmE | 2018-09-29 | Old boilerplate |
 | [arctic (2019)](https://www.youtube.com/watch?v=QR332-HNIPU) — QR332-HNIPU | 2019-03-12 | vk.com/eliasadams |
+| [Triple Baka (LamazeP)](https://www.youtube.com/watch?v=MK1-yavSP3k) — MK1-yavSP3k | 2025-07-30 | Instagram: eli_lab_official; Telegram: t.me/ilyaminineli |
 | [Muscarine 421N unboxing](https://www.youtube.com/watch?v=25iX75ntROo) — 25iX75ntROo | 2018-04-21 | Artist VK, collaborator / shop VK (knobtech), old boilerplate |
 | [FRR](https://www.youtube.com/watch?v=nWsUhtZun9g) — nWsUhtZun9g | 2019-03-12 | Old boilerplate |
 | [Jak przygotować grzyby](https://www.youtube.com/watch?v=RRhBiiKcAIE) — RRhBiiKcAIE | 2019-03-12 | Old boilerplate |
@@ -46,7 +48,7 @@ The four unlisted and 22 private records are retained as archive history and are
 | [Творческий поиск для ELIAS ADAMS](https://www.youtube.com/watch?v=OJjkh9s5bpw) — OJjkh9s5bpw | 2017-07-24 | Old boilerplate |
 | [HEHD (High End Hard Dead)](https://www.youtube.com/watch?v=155inL5YMjI) — 155inL5YMjI | 2018-07-02 | BAOS / artist VK; old boilerplate |
 
-“Old boilerplate” denotes the repeated legacy link block, not an assertion that every destination is dead. Some records also contain historical label or collaborator links, which should not be removed merely because they use VK.
+“Old boilerplate” denotes the repeated legacy link block, not an assertion that every destination is dead. Some records also contain historical label or collaborator links, which should not be removed merely because they use VK. The two Instagram-only entries are included for link inventory completeness; their `eli_lab_official` and Telegram routes are not cleanup targets in this pass.
 
 ## Destination status checks
 
@@ -74,9 +76,15 @@ The four unlisted and 22 private records are retained as archive history and are
 5. Verify the remaining VK, Facebook and Galactikka pages in a browser with access before replacing them.
 6. Review legacy boilerplate blocks containing outdated contact / payment references separately. The audit intentionally does not reproduce those details.
 
+## Full-catalogue reconciliation — 2026-12-18
+
+A second scan across all 202 indexed video descriptions expanded the initial matching pattern to include Instagram URLs. It returned 49 records: 22 public, 5 unlisted and 22 private. The earlier 46-record / 20-public snapshot was incomplete because it missed the two public Instagram-only videos listed above. The 10-year historical re-query is unavailable under the current Windsor.ai plan, but the unfiltered account catalogue read returned all 202 indexed video rows. The two newly identified public descriptions already include the channel Instagram route and the creator's Telegram channel; neither is included in the Google+ / Yandex removal patch.
+
+Muscarine 421N (`25iX75ntROo`) was re-read individually. The cleanup proposal removes only its Google+ and Yandex Passport boilerplate lines. It explicitly retains the TL Records Bandcamp track link, the ELIAS ADAMS group link, the Knob Tech collaborator/shop link, the introduction/thanks, and the rest of the video description. The generic QIWI support line is not part of this patch.
+
 ## Execution gate
 
-- [x] Current public candidate inventory captured.
+- [x] Current public candidate inventory captured and reconciled against all 202 indexed video descriptions (22 public matches; two Instagram-only candidates added).
 - [x] Private and unlisted records separated from public cleanup.
 - [x] Google+ shutdown confirmed from official Google sources.
 - [x] Yandex account destination distinguished from Yandex's separate public-profile feature.
