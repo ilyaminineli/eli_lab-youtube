@@ -195,6 +195,7 @@ This queue is not a write proposal. Each eventual tag change must include the ex
 ### Sources
 
 - YouTube Help — [Manage channel settings](https://support.google.com/youtube/answer/2976814?hl=en): Studio location of the channel Keywords field.
+- YouTube Help — [Set default upload settings](https://support.google.com/youtube/answer/2660027?hl=en): upload defaults apply to web uploads through youtube.com/upload, not mobile or video-editor uploads.
 - YouTube Data API — [Channels resource](https://developers.google.com/youtube/data/reference/rest/v3/channels): `brandingSettings.channel.keywords`, 500-character maximum, space-separated terms and quoted multi-word phrases.
 - YouTube Help — [Add tags to your YouTube videos](https://support.google.com/youtube/answer/146402): tags are primarily useful for common misspellings and play a minimal role otherwise.
 - YouTube Help — [YouTube performance FAQ & troubleshooting](https://support.google.com/youtube/answer/141805): search relevance and engagement signals.
