@@ -4,7 +4,7 @@
 **Channel:** eli_lab / @elilab (channel title returned by connector: `エリさん`)  
 **Repository:** `ilyaminineli/eli_lab-youtube`  
 **Branch:** `main`  
-**Status:** first-pass live metadata inventory and Vocal Synth taxonomy audit complete. Channel Keywords and Upload defaults baselines captured from creator screenshots; two separate proposals are ready for review. **No YouTube settings or video metadata changes were made.**
+**Status:** N18.1 audit complete. Creator confirms both approved Studio settings have been saved. Two video-level corrections are applied and read-back verified: Kagamine Rin spelling in Dymohod, and removal of the inaccurate Vocaloid tag from the original UTAU Short. Two Teto/Miku cases and the Fukkireta pair remain held for direct media review.
 
 ## Executive result
 
@@ -82,11 +82,11 @@ The revised proposal preserves the strongest current terms and adds stable ident
 
 **New terms:** `Ilya Minin Eli`, `Eli Minin`, `ELIAS ADAMS`, `エリさん`, `イリヤミニン`, `experimental film`, `sound art`, `experimental music`, `electronic music`, `vocal synth`, `UTAU`, `Vocaloid`, `Synthesizer V`, `VoiSona`, `field recordings`, `performance art`, `folklore`, `digital mythology`.
 
-The additions reflect the channel description and the actual catalogue, rather than copying the supplied competitor tag list. Individual voicebank and character names remain video-level terms.
+The creator approved and reports saving this exact 454-character value in Studio. The connector cannot read the setting for independent verification. The additions reflect the channel description and actual catalogue, rather than copying the supplied competitor tag list. Individual voicebank and character names remain video-level terms.
 
 **Not included:** `Cakelink` remains a possible archival alias, but should not be elevated to a channel keyword without confirming its role as a current, durable channel identity. Individual characters such as Kasane Teto, Akane Iirai, SPIDER, Eugene, Hatsune Miku or Kaai Yuki should remain video / series terms.
 
-YouTube's Data API documents `brandingSettings.channel.keywords` as a space-separated list, with quotation marks around multi-word keywords and a 500-character maximum. The connector still does not expose this field or a write action; the screenshots are the baseline source. No settings were edited.
+YouTube's Data API documents `brandingSettings.channel.keywords` as a space-separated list, with quotation marks around multi-word keywords and a 500-character maximum. The creator confirms the approved value has now been saved manually. The connector does not expose this field for independent read-back.
 
 ## 3. Upload defaults — separate baseline and proposal
 
@@ -127,7 +127,7 @@ Ilya Minin, Eli, eli_lab, Ilya Minin Eli
 
 This keeps the creator / channel identity consistent while leaving all descriptive tags to the individual video. Remove `digital art`, `experimental animation`, `sound design art`, `multimedia art`, `avant-garde animation`, `abstract video art`, `audiovisual performance`, `experimental visuals`, `CG animation art`, `digital soundscape`, `art and animation` and `experimental sound art` from the default template—not from existing videos. Those terms can still be used on any upload where they fit.
 
-This upload-default set is approved by the creator but is not applied: the connected integration has no Upload defaults write action. The creator should still check the tags after each upload and add the specific engine, voicebank, language, collaborator, source / song and medium as appropriate.
+The creator confirms this four-tag identity-only set has now been saved manually. The connector has no Upload defaults write action or read-back. The creator should still check the tags after each upload and add the specific engine, voicebank, language, collaborator, source / song and medium as appropriate.
 
 ## 4. Video-tag taxonomy
 
@@ -172,17 +172,17 @@ These are **candidate terms only when the specific upload has the relevant conne
 
 ## 6. Record-level fit-check queue
 
-The live read reveals several items to resolve before proposing any public tag edits.
+The initial N18 media-fit review led to two specific corrections. Two further Teto/Miku cases and a related source pair remain held because metadata alone cannot prove that their character references are wrong.
 
-| Video | Current metadata finding | Disposition |
+| Video | Finding | Disposition |
 |---|---|---|
-| [二十歳 (In Her 20-s) — Akane Iirai (UTAU) `DoYyGbaN1tE`](https://www.youtube.com/watch?v=DoYyGbaN1tE) | Title and description explicitly identify this as an original UTAU excerpt, but its current tag list includes `Vocaloid`. | High-priority terminology fit check. If `Vocaloid` was not deliberately used as a broad audience synonym, remove it in a future individually approved full-list replacement. |
-| [Kasane Teto — Teto? `oEGjDnbaNYk`](https://www.youtube.com/watch?v=oEGjDnbaNYk) | Description says only that it is a 12-second video featuring Kasane Teto; current tags also include `Hatsune Miku`, `初音ミク` and lowercase `vocaloid`. | Check the actual frames / concept before deciding whether the Miku and Vocaloid tags are justified. Metadata alone cannot confirm a mismatch. |
-| [Dymohod `2fLbsIePb-U`](https://www.youtube.com/watch?v=2fLbsIePb-U) | Creator confirmed the correct spelling is `Kagamine Rin`; the previous live record had the typo in two description locations and one tag. | One description + complete tag replacement was accepted by the update action. The following connector read-back still returned the old values, so persistence remains unverified. Do not replay the write; confirm in Studio or a fresh independent read. Megurine Luka and Hatsune Miku credits remain untouched. |
-| [Kasane Teto — Tetopocalypsis (Gallery Version) `LqmzfxUYRPI`](https://www.youtube.com/watch?v=LqmzfxUYRPI) | Current tags include both Teto and Miku name families, plus `Tetoris` / `Triple Baka` references. Description is minimal and does not explain the exact character appearances. | Preserve pending media review; do not infer that character tags are wrong from the title alone. |
-| [Fukkireta / 吹っ切れた `yrhaxUmj_3A`](https://www.youtube.com/watch?v=yrhaxUmj_3A) and [karaoke version `cK57_pyetCY`](https://www.youtube.com/watch?v=cK57_pyetCY) | Both share a broad Teto / Miku / Tetoris tag block. The karaoke version identifies the source as `Ochame Kinou` by Gojimaji P. | Retain only terms supported by the actual source and visuals. Review the two full lists together, but preserve their distinct original / karaoke roles. |
+| [二十歳 (In Her 20-s) — Akane Iirai (UTAU) `DoYyGbaN1tE`](https://www.youtube.com/watch?v=DoYyGbaN1tE) | The title and description identify an original UTAU excerpt, but the former tag list included `Vocaloid`. | **Applied and verified.** Removed only `Vocaloid`; preserved the other 14 tags. A non-aggregated read-back confirms the tag is absent and 14 remain. |
+| [Dymohod `2fLbsIePb-U`](https://www.youtube.com/watch?v=2fLbsIePb-U) | The previous record had a spelling error in two description locations and one tag. The creator confirmed `Kagamine Rin`. | **Applied and verified.** Both description occurrences and the tag now use `Kagamine Rin`; all other credits remain unchanged. |
+| [Kasane Teto — Teto? `oEGjDnbaNYk`](https://www.youtube.com/watch?v=oEGjDnbaNYk) | Description says only that it is a 12-second video featuring Kasane Teto; current tags also include Miku references and lowercase `vocaloid`. | Still held. Check the actual frames / concept before deciding whether these references are justified. |
+| [Kasane Teto — Tetopocalypsis (Gallery Version) `LqmzfxUYRPI`](https://www.youtube.com/watch?v=LqmzfxUYRPI) | Current tags include Teto and Miku name families, plus `Tetoris` / `Triple Baka` references. Description is minimal. | Still held for direct media review; don't infer that character tags are wrong from the title alone. |
+| [Fukkireta / 吹っ切れた `yrhaxUmj_3A`](https://www.youtube.com/watch?v=yrhaxUmj_3A) and [karaoke version `cK57_pyetCY`](https://www.youtube.com/watch?v=cK57_pyetCY) | Both share Teto / Miku / Tetoris terms. The karaoke description identifies the source as `Ochame Kinou` by Gojimaji P. | Still held for source / media review. Preserve their distinct original / karaoke roles. |
 
-This queue is not a write proposal. Each eventual tag change must include the exact current and complete proposed replacement list, followed by separate creator approval.
+Execution details: [N18 video metadata corrections](changes/2026-12-18-n18-video-metadata-corrections.md).
 
 ## 7. Research limitations and rules
 
@@ -205,10 +205,9 @@ This queue is not a write proposal. Each eventual tag change must include the ex
 
 ## 8. Next actions
 
-1. Save the creator-approved 454-character Channel Keywords string manually in Studio → Settings → Channel → Basic info.
-2. Save the creator-approved four-tag identity-only Upload defaults list manually in Studio → Settings → Upload defaults → Basic info.
-3. Verify the Kagamine Rin correction in Studio; the connector read-back was stale, so do not replay the accepted update without establishing the current state. Resolve the three remaining media fit checks in Section 6.
-4. Build exact, per-video full-list proposals only where the content supports a meaningful correction. Obtain approval for each public change before any write.
-5. Later, review the same architecture for experimental film, CGI, sound art, performance and archive / historical works—without forcing all of them into one taxonomy.
+1. The creator confirms that the approved 454-character Channel Keywords and four-tag identity-only Upload defaults values are now saved in Studio. The connector cannot independently read those two settings.
+2. The Kagamine Rin spelling correction and UTAU/Vocaloid terminology correction are applied and read-back verified. See [N18 video metadata corrections](changes/2026-12-18-n18-video-metadata-corrections.md).
+3. Keep `oEGjDnbaNYk`, `LqmzfxUYRPI`, and the Fukkireta original / karaoke pair unchanged until direct media / source review supports precise tag decisions.
+4. Later, review the same architecture for experimental film, CGI, sound art, performance and archive / historical works—without forcing all of them into one taxonomy.
 
-**No YouTube settings, upload defaults or video metadata were changed in N18.1.**
+**N18.1 settings proposals are creator-confirmed saved. Two video-level corrections are applied and verified; the remaining media-fit candidates are held.**
