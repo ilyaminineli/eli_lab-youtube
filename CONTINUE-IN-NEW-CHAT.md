@@ -60,7 +60,7 @@ N17 is now the active priority. The first metadata batch is partially complete:
 
 The shorter replacement tag sets (33 tags / 371 characters for The Mountain Remembers; 26 tags / 433 characters for ZABIVER CITY) are documented in `audits/2026-12-18-new-upload-seo-review.md` and require renewed creator approval. The exact execution log is `audits/changes/2026-12-18-n17-recent-upload-seo-batch-01-execution.md`.
 
-Read `audits/2026-12-18-new-upload-seo-review.md` for the complete cohort, exact proposed replacement tag lists and approval gate. **No N17 YouTube metadata changes have been published.** The connector's recent metadata responses were partial; re-read exact current records and full tag sets before any approved write.
+Read `audits/2026-12-18-new-upload-seo-review.md` for the complete cohort, exact proposed replacement tag lists and approval gate. **N17 has partial public metadata updates:** the cover's approved tags and the ZABIVER opening description are applied and read-back verified. The shorter Mountain Remembers and ZABIVER tag proposals are not approved or applied yet. The connector's recent metadata responses were partial; re-read exact current records and full tag sets before any new approved write.
 
 For each proposed tag change:
 1. Read the latest live tags.
