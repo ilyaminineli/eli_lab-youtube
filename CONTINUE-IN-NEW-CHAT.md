@@ -241,3 +241,10 @@ Main findings:
 - `xpfjvoySHk8` is a high-confidence category-only candidate: music video currently categorized Comedy, with the longer companion categorized Music. No change applied. `997vBAqNjm0` remains a medium-confidence Film & Animation vs Comedy question and should not be changed without creator judgment.
 
 Exact IDs, current fields, rationale and safe cleanup boundaries are in the report. Do not make any public edit until the creator approves the exact video / field / replacement set. Do not overwrite historical ELIAS ADAMS identity or release credits, or treat short / poetic descriptions as errors. The two approved Shorts description links remain applied / verified; the Teto Video Art playlist cross-placement and N18.2 remain intact. Playlist shortlist is still separately approval-gated. Subtitle tracks and covers are creator-handled; do not ask for screenshots. N10 Batch 02 remains parked. Continue excluding vidIQ. Stay on `main`.
+
+
+### Exact legacy footer cleanup preview — 19 December 2026
+
+Read [legacy footer cleanup preview](audits/changes/2026-12-19-legacy-footer-cleanup-preview.md). Of the 15 public videos with old promotional / payment footers, exact replacement descriptions are prepared for 12 whose existing work / release text can be preserved while trimming only the generic footer. Three would become empty and are held: `zmMRJ03uvOI`, `kzXCImPNeTk`, `LKpVG9MCpA8`. Separate social / contact case `WZVXwfq9-GM` is not included.
+
+The preview also includes a category-only candidate for `xpfjvoySHk8` Comedy → Music; `997vBAqNjm0` is still a judgment call. **Nothing has been published.** Obtain approval for the exact 12 full description replacements and the category change separately before writing. If approved, immediately reread each affected video and update one item at a time, with independent read-back. Preserve all historical label / release / collaborator / source metadata. Do not repeat already completed Shorts links. Continue to keep the playlist shortlist approval-gated, captions and covers owner-handled, N10 Batch 02 parked, and vidIQ excluded.
