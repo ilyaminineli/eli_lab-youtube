@@ -115,6 +115,16 @@ Continue N18.2 by obtaining playable media or creator-supplied stills / producti
 Copy / read the full prompt: `prompts/2026-12-18-n18-2-youtube-continuation-no-vidiq.md`.
 
 
+### Latest checkpoint — 18 December 2026 (N18.2 media / N17.1 Trends)
+
+The latest repository audit and access checkpoint is `audits/changes/2026-12-18-n18-2-media-access-and-n17-1-studio-trends-check.md`. A fresh Windsor.ai per-video read at `2026-12-18T17:56:21` returned current metadata for W `5YdNlRgHuuk`, Trurly Fierndship `B610CDVHkJY` and Triple Baka `MK1-yavSP3k`. All three remain public and report captions unavailable. The source watch pages could not be opened in this session, so no frame-level review was completed and no metadata was changed.
+
+- W: current record has 22 tags; description explicitly says archive materials came from `web.archive.org`. Inspect the edit's use of archive material before preparing any exact replacement.
+- Trurly Fierndship: preserve title spelling; `mushorts` and `karacal` remain unresolved. Do not remove or normalize them without media / source evidence.
+- Triple Baka: description credits LamazeP's source song and Blender 4.4.3; current tags are 7. Visually depicted Teto / Miku / Neru and the exact audio treatment are still unverified. Keep it separate from Teto-only works.
+
+The next media step is to use the creator's source video, short excerpts, or timestamped stills plus production notes. The fresh data and per-case questions are in the checkpoint above. N17.1 remains open: neither Windsor.ai nor Metricool exposes the logged-in YouTube Studio → Analytics → Trends cards. Obtain screenshots / transcribed card data for the query groups already listed in `audits/2026-12-18-n17-1-free-tag-demand-audit.md`; do not substitute channel-wide traffic-source terms. No public writes, thumbnails or category changes are approved by this checkpoint. Never use vidIQ.
+
 ### N10 — parked execution checkpoint
 
 The creator approved the exact 21 additions in Batch 01. All 11 videos were validated as public and unplaced immediately before writing. All 21 playlist-add actions returned successful responses, and an independent playlist-centric read confirmed all 21 exact memberships. The earlier video-centric read remained stale; no successful add was replayed. The full mapping and execution record are in `audits/changes/2026-12-18-n10-playlist-coverage-review.md`.
