@@ -122,15 +122,15 @@ Both writes succeeded and were read back from YouTube. Only title and descriptio
 
 The exact before/after record is in [October vocal-synth Shorts metadata batch 04](changes/2026-12-18-october-vocal-synth-shorts-batch.md).
 
-## 6. N02 — legacy empty-description videos: creator worksheet prepared
+## 6. N02 — legacy empty-description videos: creator context received; drafts prepared
 
-The live YouTube catalogue was rechecked on 2026-12-18. Eight videos remain public with empty descriptions. Instead of writing speculative copy, a structured creator worksheet has been added: [Empty-description context worksheet](2026-12-18-empty-description-context-worksheet.md).
+The live YouTube catalogue was rechecked on 2026-12-18. Eight videos remain public with empty descriptions. The creator supplied initial context for all eight entries on 2026-12-18, and first-pass factual description drafts are now recorded in the [N02 creator context worksheet](2026-12-18-empty-description-context-worksheet.md).
 
-The worksheet includes the live metadata snapshot, relevant source/archive clues, uncertain relationships, and fill-in tables for the creator's factual notes. No N02 YouTube fields were changed. Continue only after the creator supplies enough context to establish the actual content, correct project relationships and credits.
+The drafts preserve unresolved credits, dates, source relationships and rights status instead of filling them by inference. The corridor upload is flagged for a visibility decision; the Depeche Mode cover is flagged for Studio restriction review; and the Sergaj version relationship remains unresolved. No N02 YouTube fields or privacy settings were changed. Next: review the drafts and approve exact fields before any public write.
 
 ## Next sequence
 
-1. Complete the creator-input tables in the [N02 empty-description worksheet](2026-12-18-empty-description-context-worksheet.md) over subsequent review turns; then prepare an evidence-based description batch and request approval before publishing.
+1. Review the eight first-pass drafts in the [N02 creator context worksheet](2026-12-18-empty-description-context-worksheet.md), resolve the corridor visibility / Sergaj destination / Depeche Mode restriction decisions, then approve an exact metadata batch before publishing.
 2. Inspect actual caption tracks and prepare corrected Japanese / English timed files for the three full songs. The current connector exposes only a caption-availability flag, not track content or provenance.
 3. Audit the 19 legacy destination references individually; preserve historically valid artist identities and credits.
 4. Apply the proposed homepage section order in YouTube Studio and manually verify the six native Shorts Related video assignments.
