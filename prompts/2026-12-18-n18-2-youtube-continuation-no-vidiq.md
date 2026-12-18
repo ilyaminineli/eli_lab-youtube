@@ -139,7 +139,7 @@ The fresh catalogue baseline is 119 unique public videos (202 connector rows bef
 - Animation / video art: 58
 - Archive / historical: 48
 
-### Immediate pending Showreel proposal — NOT APPROVED / NOT APPLIED
+### Completed Showreel 2024 tag update — APPROVED / APPLIED / VERIFIED
 
 **Video:** `kUCLW8sF78U` — Showreel 2024 - Ilya Minin (Eli).
 
@@ -179,7 +179,7 @@ artist portfolio
 анимация
 ```
 
-This removes the unsupported `controversial content` tag and adds practice / portfolio terms supported by the description. **Do not apply until the creator explicitly approves this exact complete list.**
+This removes the unsupported `controversial content` tag and adds practice / portfolio terms supported by the description. **Creator approved this exact complete list.** It was applied as a tags-only update on 2026-12-18 and independently read back as 20 unique tags with exact set equality. See `audits/changes/2026-12-18-n18-2-showreel-2024-tags-execution.md`. The category remains `Music` and was not changed.
 
 ### Other candidate records — hold / research
 
@@ -194,7 +194,7 @@ A read-only second pass across the public catalogue is complete and documented i
 
 The original first-pass family counts in the N18.2 audit remain authoritative. A narrower secondary text screen produced 19 experimental-film, 21 CGI, 17 sound-art, 3 audiovisual-performance, 60 animation / video-art and 24 archive / historical candidates; these are not directly comparable and must not replace the initial counts.
 
-- **Showreel 2024 `kUCLW8sF78U`:** exact 20-tag list remains pending explicit approval; no write. Current record also reports category `Music`; treat that as a separate review item, not included in the tags-only proposal.
+- **Showreel 2024 `kUCLW8sF78U`:** approved 20-tag list applied and read-back verified. Execution log: `audits/changes/2026-12-18-n18-2-showreel-2024-tags-execution.md`. Category `Music` remains unchanged and must be reviewed separately.
 - **W `5YdNlRgHuuk`:** web.archive.org provenance in description; existing tags already cover collage / experimental filmmaking / hauntology. Hold for frame-level source-use review.
 - **Trurly Fierndship `B610CDVHkJY`:** retain all 9 tags including unexplained `mushorts`; do not alter title spelling without evidence.
 - **Triple Baka `MK1-yavSP3k`:** description identifies LamazeP source, Teto / Miku / Neru and Blender 4.4.3; current 7 tags. Source song's canonical trio does not prove depiction in the creator's video. Keep separate from Teto-only records; await visual verification before a replacement proposal.
@@ -206,6 +206,6 @@ Metricool remains connected. Its independent evolution query returned 30 rows / 
 ## Next actions
 
 1. Obtain playable source videos or creator-provided stills / production notes for the held records before proposing character, archival, animation or software tag changes.
-2. Review the Showreel proposal with the creator. Do not write until the complete 20-tag list is explicitly approved; any category adjustment requires separate approval.
+2. Showreel tags are complete. Consider the separate `Music` category only as an independent review requiring explicit approval.
 3. Use Metricool and Windsor.ai only where their datasets add independent value; keep the datasets distinct. Never use vidIQ.
 4. Keep N17.1's manual YouTube Studio Trends validation pending; N18.2 does not replace it.
