@@ -134,3 +134,14 @@ Batch 02 proposal: 40 exact additions across 27 videos, one candidate intentiona
 After the N17 review, resume other queued work only when reprioritized by the creator. N11–N16 remain documented in the milestone register.
 
 Do not reapply N01–N10 or replay successful writes. Begin by inspecting current `main` state and continue N18. Keep N17.1's first-party Studio Trends validation pending; do not treat it as completed. Preserve the project purpose above; do not ask the creator to repeat already documented context.
+
+
+### Newest checkpoint — supplied stills reviewed, 18 December 2026
+
+Read `audits/changes/2026-12-18-n18-2-creator-supplied-media-review.md` for the full evidence and exact proposals. The creator supplied 12 stills (3 W, 2 Trurly Fierndship, 7 Triple Baka). A fresh per-video tag / visibility / category read was returned at `2026-12-18T18:35:00`, with no cache age. Visual review is complete for the three cases and full tag proposals have been prepared; **none has been approved or applied yet**.
+
+- W: archival source material is used as an associative montage. Proposal adds `archival footage` and `Internet Archive` to the existing 22 tags (24 total).
+- Trurly Fierndship: cat model is identified by the creator as a caracal. Proposal removes `mushorts`, retains `karacal` verbatim, and keeps the title spelling (8 total). `#frienship` in the description is a separate possible typo, not included in the tag proposal.
+- Triple Baka: source imagery includes the Teto / Miku / Neru trio; the creator describes the audio as an ambient cover of Lamaze-P's track. Proposal adds the three character names in English and Japanese, `ambient cover`, `ambient music`, `Blender 4.4.3` and `Triple Baka` (17 total). Do not misidentify the blue-haired story character as Miku or use private contextual identity as a public tag.
+
+Do not write any tags until the creator approves each complete exact replacement list. After approval, make a fresh per-video read immediately before writing and verify each result independently. N17.1 remains open for screenshots / transcription of first-party Studio Trends cards. Never use vidIQ.
