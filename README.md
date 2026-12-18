@@ -67,7 +67,9 @@ data/
 - Thumbnail artwork is creator-owned and outside assistant scope.
 - Next work: observe metadata performance, verify caption language / localization and review video navigation elements where tools allow.
 
-See [EXP-001](experiments/2026/EXP-001-sayonara-mo-naku/README.md) and the [2026 public catalogue content audit](audits/2026-12-18-public-catalogue-content-audit.md).
+Three priority Shorts metadata updates were applied and verified on 2026-12-18; see the [execution record](audits/changes/2026-12-18-shorts-metadata-batch.md). Remaining catalogue issues are prioritized in the [2026 public catalogue content audit](audits/2026-12-18-public-catalogue-content-audit.md).
+
+See [EXP-001](experiments/2026/EXP-001-sayonara-mo-naku/README.md).
 
 ## Status vocabulary
 
