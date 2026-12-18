@@ -246,3 +246,14 @@ Studio Analytics exports are not the Studio Trends cards. **N17.1 is partially v
 ## N17.1 latest Studio Trends landing-page screenshot checkpoint
 
 Read `audits/changes/2026-12-18-n17-1-studio-trends-landing-review.md`. Creator supplied two Trends landing-page screenshots. They show mixed-language niche recommendations and above-usual-performing videos / Shorts; the Language filter is closed, so selected language is unknown. The creator explicitly clarified ELI LAB is not oriented toward the Russian-speaking community. Do not use Russian-language recommendations as the target benchmark, or infer audience language from the Russian-localized UI. Run separate English and Japanese topic comparisons. Benchmark ZABIVER City initially in English / international context while retaining accurate Russian cultural terms in the work metadata. The screenshots are not query-specific Top searches / Audience interest cards; N17.1 remains open until those individual query results are captured. N18.2 remains complete and untouched. Never use vidIQ.
+
+
+## Latest N17.1 YouTube action summary
+
+Read `audits/2026-12-18-n17-youtube-action-summary.md`. Current live metadata / playlist state was checked at 2026-12-18 19:23 UTC. No title, description, tag or category changes are recommended for the three N17.1 videos.
+
+- Teto cover: 19 tags; Music category; only `Music / UTAU / Vocal Synth` playlist; caption flag false. A possible additional placement in `Video Art / Experimental Film` (`PLLDIWztQf_Co`) is proposed only; no write until creator approval. First check Studio → Subtitles.
+- The Mountain Remembers: 33 tags; five relevant playlists; caption flag true. No tag or playlist change; inspect actual caption tracks and languages in Studio.
+- ZABIVER CITY: 26 tags; Film & Animation; ELIAS ADAMS Archive only; caption flag true. Preserve English-facing metadata and accurate Russian source vocabulary; do not benchmark / optimize for the Russian-speaking Vocaloid community. Verify English / Japanese subtitle tracks.
+
+Studio Analytics shows YouTube Search 40.5% of recent views and playlists 40% of watch time. This supports careful navigation but does not prove the value of a specific playlist addition. N10 Batch 02 remains parked. No YouTube write was made. N17.1 still needs per-query English / Japanese Trends cards. Preserve N18.2. Continue excluding vidIQ.
