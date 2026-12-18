@@ -22,9 +22,9 @@ The connected connector did not return a complete matching set when asked for re
 
 ## Recent-upload cohort — 15 records
 
-The view counts and metadata lengths below are from the dated creator export snapshot, not a live analytics report.
+The view counts and tag counts below are from the dated creator export snapshot, not a live analytics report. Tag counts are historical baseline values, not the current live counts after N17 Batch 01.
 
-| Published | Video ID | Work | Views in snapshot | Tags | Review disposition |
+| Published | Video ID | Work | Views in snapshot | Tags in export snapshot | Review disposition |
 |---|---|---|---:|---:|---|
 | 2026-11-13 | `J6QFkuIf070` | さよならもなく — Japanese-first Short | 377 | 18 | Already updated; do not repeat. |
 | 2026-11-13 | `5KgM4310Gp8` | Without Farewell — English-first Short | 344 | 16 | Already updated; do not repeat. |
@@ -32,25 +32,25 @@ The view counts and metadata lengths below are from the dated creator export sna
 | 2026-10-31 | `CLRwBV_G_l8` | 指切りげんまん — Japanese-first Short | 1,475 | 20 | Already updated; do not repeat. |
 | 2026-10-31 | `8JsnPTdw2Gk` | 指切りげんまん — full video | 157 | 24 | Existing full description and credits are already detailed; leave unchanged in this pass. |
 | 2026-10-31 | `035UFa0JQvI` | Yubikiri Genman — English-first Short | 1,266 | 20 | Already updated; do not repeat. |
-| 2026-10-07 | `jAOHy_f2_mw` | ZABIVER CITY — Episode 1 | 25 | 28 | N17 proposal: sharpen the description lead and replace three overlapping broad tags. Preserve the series title and 2018 provenance. |
+| 2026-10-07 | `jAOHy_f2_mw` | ZABIVER CITY — Episode 1 | 28 (baseline) | 28 | N17 Batch 01: opening sentence + revised 26-tag list applied and read-back verified. |
 | 2026-10-05 | `yKywhBjlUKI` | くらやみのまちかどで — SPIDER full video | 138 | 31 | Existing contextual description / credits; no new change proposed. |
 | 2026-10-05 | `RsLUl5OTRu8` | SPIDER — Short | 1,138 | 20 | Already enriched / linked to full version; do not repeat. |
 | 2026-10-05 | `2hTLy8KKLQE` | 落ちる — Short | 166 | 29 | Short metadata already updated; do not repeat. |
 | 2026-10-05 | `T50f0zznDXk` | 落ちる — full video | 231 | 29 | Existing synopsis / credits; no new change proposed. |
 | 2026-10-05 | `cigN6qriaNU` | まだ笑える — Short | 228 | 22 | Short metadata already updated; do not repeat. |
 | 2026-10-05 | `Zu42BeA9NsE` | まだ笑える — full video | 277 | 22 | Existing long-form description / credits; no new change proposed. |
-| 2026-09-17 | `LhG2-rGY2eY` | Ain't No Sunshine — Kasane Teto cover | 325 | 15 | N17 proposal: add precise performer / Japanese alias / cover spelling variants. Keep title and description. |
+| 2026-09-17 | `LhG2-rGY2eY` | Ain't No Sunshine — Kasane Teto cover | 325 (baseline) | 15 | N17 Batch 01: revised 19-tag list applied and read-back verified. |
 | 2026-09-01 | `sVuzaGUlmkY` | Happy birthday, Hatsune Miku! | 133 | 17 | Earlier metadata correction / enrichment already recorded; do not repeat. |
 
 ## Additional 2026 work
 
-| Published | Video ID | Work | Views in full-catalogue audit | Tags | Review disposition |
+| Published | Video ID | Work | Views in full-catalogue audit | Tags in export snapshot | Review disposition |
 |---|---|---|---:|---:|---|
-| 2026-08-18 | `wpBQbRItMnc` | 山は覚えている｜The Mountain Remembers | 183 | 40 | Title and description are strong and should remain. N17 proposes replacing two weak tag phrases with accurate field-recording / place terms. |
+| 2026-08-18 | `wpBQbRItMnc` | 山は覚えている｜The Mountain Remembers | 183 (baseline) | 40 | N17 Batch 01: revised 33-tag list applied and read-back verified; title and description preserved. |
 
 ## Exact N17 Batch 01 metadata proposals
 
-All proposed tag strings below are complete replacement sets, not additive fragments. The current full lists must be re-read immediately before execution. No title change is proposed for these three records.
+The following sections preserve the original reviewed proposal and its rationale for audit history. The longer Mountain and ZABIVER tag sets were rejected by YouTube; their shorter revised replacements are recorded as the current live sets later in this document and in the execution log. No title change was made.
 
 ### 1. Ain't No Sunshine — Kasane Teto cover
 
@@ -88,7 +88,7 @@ The four additions cover the named performer, Japanese search form, cover relati
 
 ### 2. 山は覚えている｜The Mountain Remembers
 
-**Execution note:** The initial 40-tag list (461 characters) was rejected by YouTube as invalid keywords and was not applied. The current 40-tag list remains unchanged. See the revised 33-tag proposal in the N17 execution section below; renewed approval is required.
+**Execution note:** The initial 40-tag replacement (461 characters) was rejected by YouTube. After renewed creator approval, the shorter 33-tag replacement was applied and read-back verified. See the current verified list in the N17 execution section below.
 
 **Video:** `wpBQbRItMnc`  
 **Current title:** `山は覚えている｜The Mountain Remembers — Experimental MV | Ilya Minin (Eli)`  
@@ -96,7 +96,7 @@ The four additions cover the named performer, Japanese search form, cover relati
 
 The description is already a strong model: it identifies the work as an experimental audiovisual piece, distinguishes the imagined soundscape from a documentary, names the actual journey locations, credits the music / sound design / concept / editing and lists the voicebanks and special thanks. Preserve its poetic text and Japanese source lines.
 
-Two existing tags are weakly phrased: `yama` is ambiguous, and `shrine Japan` is unnatural. Replace only those two with terms grounded in the description: `Japan field recordings` and `Lake Shojiko`.
+The initial review identified `yama` as ambiguous and `shrine Japan` as unnatural. The final approved 33-tag set also removed redundant and secondary terms to stay within the write-path validation; the exact current list appears below.
 
 **Proposed complete 40-tag list** (38 retained + 2 replacements):
 
@@ -147,7 +147,7 @@ The Japanese and English place names are intentionally retained as bilingual sea
 
 ### 3. ZABIVER CITY — Episode 1
 
-**Execution note:** The initial 28-tag list (463 characters) was rejected as invalid keywords and was not applied. The approved description-opening change was applied separately and read-back verified. The existing tags remain unchanged. See the revised 26-tag proposal in the N17 execution section below; renewed approval is required.
+**Execution note:** The initial 28-tag replacement (463 characters) was rejected by YouTube. The description opening was applied separately, and the shorter 26-tag replacement was later applied after renewed creator approval and read-back verified. See the current verified tag set below.
 
 **Video:** `jAOHy_f2_mw`  
 **Current title:** `ZABIVER CITY — EP. 1: IN SEARCH OF THE PATCH. 2018`  
@@ -249,19 +249,13 @@ Recommended default workflow: prepare a metadata sheet and exact tags / descript
 - YouTube Help — [Thumbnail & title tips](https://support.google.com/youtube/answer/12340300)
 
 
-## N17 Batch 01 — execution result and revised tag proposals
+## N17 Batch 01 — execution result and applied tag replacements
 
-The creator approved the initial three-record proposal. Two changes were applied and read-back verified:
-- `LhG2-rGY2eY`: the complete 19-tag replacement was applied and verified (331 characters).
-- `jAOHy_f2_mw`: the first description sentence was replaced exactly and read-back verified; all other description text, title and tags were preserved.
+The creator approved the initial three-record proposal. The Teto cover tag replacement and ZABIVER opening-description change succeeded and were read-back verified. The first longer tag replacements for the Mountain and ZABIVER videos were rejected with HTTP 400 invalid-keyword errors and were not replayed. The creator then approved shorter full replacement sets; both were applied once and their complete current tag lists were verified through a fresh connector read. The exact current lists appear below and the full chronology is in the execution record.
 
-Two longer complete tag replacements were rejected by YouTube with HTTP 400, "The request metadata specifies invalid video keywords":
-- `wpBQbRItMnc`: 40-tag proposal (461 characters), not applied.
-- `jAOHy_f2_mw`: 28-tag proposal (463 characters), not applied.
+Six update requests were submitted: four accepted writes (nominal 200 quota units) and two rejected attempts (nominal 100 additional units, charge not separately confirmed). Maximum nominal exposure was 300 units; the connector did not disclose whether rejected calls consumed quota.
 
-Do not replay those rejected requests. The old tag lists remain on both records. The likely issue is an effective tag-character validation boundary near 450 characters in this write path; the precise limit was not identified. Two shorter full replacement sets are proposed below and require renewed approval. They have not been applied.
-
-### Current verified tag list — wpBQbRItMnc (33 tags)
+### Applied and verified live tag list — wpBQbRItMnc (33 tags)
 
 **33 tags; 371 characters / 475 UTF-8 bytes.** This preserves the bilingual title and key place terms while removing redundant or secondary tags.
 
@@ -301,7 +295,7 @@ ELI LAB
 Japan field recordings
 ```
 
-### Current verified tag list — jAOHy_f2_mw (26 tags)
+### Applied and verified live tag list — jAOHy_f2_mw (26 tags)
 
 **26 tags; 433 characters / 438 UTF-8 bytes.** This keeps project, football-culture terminology, episode and film-intent terms while reducing generic overlap.
 
@@ -363,8 +357,9 @@ Do not remove unique archival or identity terms only because their general searc
 
 - **YouTube Studio → Analytics → Trends:** first-party audience-oriented discovery. Its Trends tab includes top searches based on the channel audience and saved searches over the last 28 days, breakout videos from similar creators and, for Shorts, content-gap queries. Availability varies by country, language and device.
 - **Google Trends → Search type: YouTube Search:** free comparison of relative interest over time and geography. This is an index, not absolute search volume.
-- **TubeBuddy browser extension → Keyword Explorer / Search Explorer:** the most directly relevant extension to test for per-query search estimates, relative demand, competition, related terms and competing video/tag inspection. TubeBuddy acknowledges that YouTube does not publish public keyword search volumes and that its monthly figures are estimates. Start with its free tier and confirm which functions are limited before paying.
-- **Do not use Ahrefs as the project's primary tool:** the creator reports that the integration does not work well for this use case. Paid advertising and campaign optimisation are outside this project's goal. Do not spend time on ad-oriented tools.
+- **YouTube search predictions:** use autocomplete for seed phrases in relevant languages / regions. YouTube says predictions reflect popularity or similarity, plus trending searches and other context; treat them as discovery clues, not exact volume figures.
+- **Manual YouTube results review:** inspect the first 10 relevant results for recency, audience response, channel size and whether the result actually answers the query. Record view counts alongside channel size rather than ranking by raw views alone.
+- **No paid extension or subscription is required.** Do not use TubeBuddy or vidIQ for this project. The creator also rejected Ahrefs for this use case; paid advertising and campaign optimisation are outside the project's goal.
 
 ### Research output
 
@@ -375,7 +370,6 @@ Cross-check important findings with at least two sources. Label estimates clearl
 References:
 - YouTube tag guidance: https://support.google.com/youtube/answer/146402
 - YouTube Studio Trends: https://support.google.com/youtube/answer/11962757
-- TubeBuddy Keyword Explorer: https://www.tubebuddy.com/tools/keyword-explorer/
-- TubeBuddy Search Explorer: https://www.tubebuddy.com/tools/search-explorer/
-- TubeBuddy search-volume methodology: https://tubebuddyhelp.zendesk.com/hc/en-us/articles/53959062030739-How-is-of-Searches-Per-Month-in-Keyword-Explorer-Calculated
-- Google Trends data interpretation: https://newsinitiative.withgoogle.com/resources/trainings/data-journalism/google-trends-understanding-the-data/
+- YouTube Search predictions: https://support.google.com/youtube/answer/9872296
+- Google Trends help: https://support.google.com/trends/answer/6248105
+- Google Trends comparison: https://support.google.com/trends/answer/4359550
