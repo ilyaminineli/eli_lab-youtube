@@ -4,7 +4,7 @@
 **Prepared:** 2026-12-18  
 **Channel:** eli_lab / @elilab  
 **YouTube account:** connected channel account 220317  
-**Scope:** eight public videos whose description field was still empty in the 2026-12-18 live catalogue read-back  
+**Scope:** eight videos whose description field was empty in the 2026-12-18 live catalogue read-back; seven remain public and one has since been made unlisted  
 **Public metadata changes:** none in N02; drafts below are not approved or published  
 **Thumbnails / covers:** creator-owned; not part of this work
 
@@ -491,4 +491,9 @@ Before any public write:
 - [ ] Approve exact title, description, tag or visibility fields individually or as one clearly specified batch.
 - [ ] Apply only the approved fields and read them back from YouTube.
 
-**No YouTube title, description, tag, visibility, playlist, caption, thumbnail or other public setting has been changed for these eight videos as part of N02.**
+**N02 visibility exception:** the creator approved making 4 июля 2022 г. (SzK9wA1_RqU) unlisted. That visibility change was applied and subsequently read back as unlisted; see [N02 corridor visibility update](changes/2026-12-18-n02-corridor-unlisted.md). No title, description, tag, playlist, caption or thumbnail change was made for the eight N02 records. The other seven videos retain their existing visibility.
+
+
+## 12. Visibility update — 4 июля 2022 г.
+
+On 2026-12-18 the creator explicitly approved changing SzK9wA1_RqU from public to unlisted. The connector write returned success. An immediate read still showed a stale public value; a later read returned unlisted. The title and empty description were left unchanged, as were tags, category (Comedy), playlist, captions and thumbnail. The video was not made private or deleted. Exact execution record: [N02 corridor visibility update](changes/2026-12-18-n02-corridor-unlisted.md).
