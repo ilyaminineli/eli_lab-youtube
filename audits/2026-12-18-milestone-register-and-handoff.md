@@ -303,14 +303,14 @@ The connected integration cannot read or write channel homepage sections. Apply 
 
 ### N17 — recent-upload SEO and metadata quality
 
-**Status:** active; first read-only review and exact proposal prepared. Creator approval is required before any public metadata update.
+**Status:** active; Batch 01 partially applied. The exact 19-tag update for `LhG2-rGY2eY` was accepted and read-back verified. The approved opening description sentence for `jAOHy_f2_mw` was applied and read-back verified. The full tag replacements for `wpBQbRItMnc` and `jAOHy_f2_mw` were rejected by YouTube with HTTP 400 invalid-video-keywords errors and remain unapplied.
 
-- Primary source: the 2026-12-18 creator export snapshot (119 public records). The 15 newest uploads in the snapshot date from 2026-09-01 to 2026-11-13.
-- The majority of that cohort is already covered by verified metadata batches; do not repeat those changes. The exact review identifies the remaining candidates and preserves completed work.
-- **N17 Batch 01 proposal:** three records — `LhG2-rGY2eY` (Ain't No Sunshine / Kasane Teto), `wpBQbRItMnc` (The Mountain Remembers), and `jAOHy_f2_mw` (ZABIVER CITY). Exact full tag sets and the one proposed description-lead edit are in [the recent-upload SEO review](2026-12-18-new-upload-seo-review.md). No title changes are proposed.
-- No N17 platform changes have been made. Before any approved write, re-read each exact record and full current tag set. The connector's recent metadata response was partial; do not infer absence from a missing row.
-- Focus title, first description lines, credits / provenance and useful links before tags. Tags are supporting metadata, not a count target. Preserve captions, human translations, artwork and the character of each work.
+- Full cohort review and revised proposals: [N17 recent-upload SEO review](2026-12-18-new-upload-seo-review.md).
+- Exact execution record: [N17 Batch 01 execution](changes/2026-12-18-n17-recent-upload-seo-batch-01-execution.md).
+- **Awaiting renewed approval:** The proposed 33-tag set for `wpBQbRItMnc` (371 characters / 475 UTF-8 bytes) and 26-tag set for `jAOHy_f2_mw` (433 characters / 438 UTF-8 bytes). These differ from the rejected versions and have not been applied.
+- The connector read-back verified the accepted cover tags and ZABIVER opening description. No other fields were changed. The failed tag writes were not replayed.
 - N10 Batch 02 remains parked. No playlist write is part of N17.
+- Future uploads should follow the N17 checklist: identity, opening description, verified credits / provenance, useful links, then focused tags. Preserve existing human-authored subtitles / translations and creator-owned visual artwork.
 
 ## 6. Verification and handoff protocol
 
