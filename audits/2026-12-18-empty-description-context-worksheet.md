@@ -1,20 +1,20 @@
 # N02 — Empty-description legacy videos: creator context worksheet
 
-**Status:** research worksheet / awaiting creator input  
+**Status:** creator context received 2026-12-18; first factual description drafts prepared; awaiting creator review  
 **Prepared:** 2026-12-18  
 **Channel:** eli_lab / @elilab  
 **YouTube account:** connected channel account 220317  
 **Scope:** eight public videos whose description field was still empty in the 2026-12-18 live catalogue read-back  
-**Public metadata changes:** none in this batch  
+**Public metadata changes:** none in N02; drafts below are not approved or published  
 **Thumbnails / covers:** creator-owned; not part of this work
 
-This file is deliberately an editable hand-off. The creator can fill the tables over several conversations. Do not publish descriptions, add speculative credits, or rewrite titles until the missing facts are supplied or independently confirmed.
+This file is an editable hand-off and the working source of truth for the eight legacy videos. The creator supplied initial context for all eight entries on 2026-12-18. See section 9 for the incorporated notes, draft descriptions and remaining unknowns. The original intake tables below are retained as historical prompts; section 9 supersedes them where answers have now been supplied. Drafts are proposals only: do not publish, change titles, add tags or alter visibility until the creator approves the exact changes.
 
 ## How to use this worksheet
 
 For each video, the archive evidence is separated from the information that remains unknown. The YouTube tags are historical metadata, not reliable proof of plot, technique, source music or authorship. Where an apparent relationship to another upload exists, it is marked as a lead to verify rather than treated as fact.
 
-You can fill the **Creator input** cells directly. Short notes are enough; polished prose is not necessary. The final YouTube description can be written after the factual record is complete.
+You can continue adding short notes in later turns. Section 9 separates creator-confirmed facts from unresolved details and provides a conservative first description draft for each video. Unknown credits, dates, sources and relationships remain explicitly unfilled.
 
 ## Current YouTube snapshot
 
@@ -42,7 +42,7 @@ All eight were returned as **public** with an empty description in a fresh conne
 - No description and no tags were returned.
 - Archive export has this as a source-only/candidate entry; no confirmed canonical work or expanded synopsis.
 
-**What needs your input**
+**Original intake prompts — see section 9 for answers received**
 
 | Question                                                                                    | Creator input |
 | ------------------------------------------------------------------------------------------- | ------------- |
@@ -69,7 +69,7 @@ All eight were returned as **public** with an empty description in a fresh conne
 - Its duration is 3:16 and its exported description is only `1_01`.
 - This timing may indicate a related study, a second cut, or simply two separate uploads. The relationship is not established.
 
-**What needs your input**
+**Original intake prompts — see section 9 for answers received**
 
 | Question                                                                               | Creator input |
 | -------------------------------------------------------------------------------------- | ------------- |
@@ -96,7 +96,7 @@ All eight were returned as **public** with an empty description in a fresh conne
 - That companion upload's description opens with “Serval? Margaj? Sergaj!” and its tags point to a serval / margay hybrid, wild cats, CGI, Interslavic, and 3D cat animation.
 - This is a strong lead that the two uploads are connected, but the 55-second video may be a teaser, alternate edit, separate micro-work, or something else.
 
-**What needs your input**
+**Original intake prompts — see section 9 for answers received**
 
 | Question                                                                            | Creator input |
 | ----------------------------------------------------------------------------------- | ------------- |
@@ -119,7 +119,7 @@ All eight were returned as **public** with an empty description in a fresh conne
 - The tags are noisy and partly contradictory; they are not enough to establish the plot, music source or credits.
 - The archive index lists the video by this title and year, but has no confirmed synopsis or canonical work description.
 
-**What needs your input**
+**Original intake prompts — see section 9 for answers received**
 
 | Question                                                                                                    | Creator input |
 | ----------------------------------------------------------------------------------------------------------- | ------------- |
@@ -145,7 +145,7 @@ All eight were returned as **public** with an empty description in a fresh conne
 - The artist/portfolio index separately lists `coryx tetraque (2019)` among early music/video recordings from the ELIAS ADAMS period. The YouTube publication date is 2020; that does not establish the work's composition date.
 - No verified description, canonical work synopsis, source links or credit lines were found in the current archive record.
 
-**What needs your input**
+**Original intake prompts — see section 9 for answers received**
 
 | Question                                                                                                                                   | Creator input |
 | ------------------------------------------------------------------------------------------------------------------------------------------ | ------------- |
@@ -169,7 +169,7 @@ All eight were returned as **public** with an empty description in a fresh conne
 - No description and no tags were returned.
 - The archive export contains only the title/date/source row; no verified synopsis, credits or canonical work relation were found.
 
-**What needs your input**
+**Original intake prompts — see section 9 for answers received**
 
 | Question                                                                                          | Creator input |
 | ------------------------------------------------------------------------------------------------- | ------------- |
@@ -192,7 +192,7 @@ All eight were returned as **public** with an empty description in a fresh conne
 - The structured archive marks `Баронъ` (2022) as a confirmed video/art work, with context “experimental film” and “digital folklore”. Its synopsis is only “Experimental film / digital folklore work”; its dossier has empty process, materials, chronology, credit and source-context fields.
 - **Conflicting archival note:** an older moving-image catalogue draft labels this as an “early video about fat landlord”; a later catalogue version explicitly says the supplied channel backup contains no extended synopsis. Treat the older wording as an unresolved clue, not an approved description.
 
-**What needs your input**
+**Original intake prompts — see section 9 for answers received**
 
 | Question                                                                                                                               | Creator input |
 | -------------------------------------------------------------------------------------------------------------------------------------- | ------------- |
@@ -218,7 +218,7 @@ All eight were returned as **public** with an empty description in a fresh conne
 - The tags suggest the source may be “A Pain That I'm Used To”, but the title and archive contain no confirmation. The exact track must not be inferred from tags alone.
 - No reliable artist/performer/arrangement credits were found.
 
-**What needs your input**
+**Original intake prompts — see section 9 for answers received**
 
 | Question                                                                                                                                   | Creator input |
 | ------------------------------------------------------------------------------------------------------------------------------------------ | ------------- |
@@ -262,3 +262,233 @@ For each video, complete these fields before writing the public description:
 - [ ] The exact approved fields are applied to YouTube and read back.
 
 **No YouTube description, title, tag, playlist, caption, thumbnail or other public setting has been changed for these eight videos as part of N02.**
+
+
+---
+
+## 9. Creator context received — 2026-12-18
+
+The following notes were supplied by the channel creator. Drafts are conservative and use only confirmed information. They are proposals, not approved public metadata.
+
+### 9.1 Never meme — `a-ml9PY4dRg`
+
+**Creator-confirmed context**
+
+- An unreleased music-video work for the track “Never” by geztålt.
+- It is not yet clear whether this 15-second upload is a preview, excerpt, surviving fragment or the complete existing unreleased video.
+
+**Still unknown**
+
+- Whether the upload should remain public.
+- Whether it should be described as an unreleased MV, a fragment or work-in-progress.
+- Creation date, visual / sound credits and a canonical track or project link.
+- Whether the upload title `Never meme` is intentional or an old posting label.
+
+**Draft description — pending review**
+
+```text
+An unreleased music-video work for “Never”, a track by geztålt.
+```
+
+Retain the existing title for now. Do not call this a teaser or link to another upload until the relationship and destination are confirmed.
+
+### 9.2 4 июля 2022 г. — `SzK9wA1_RqU`
+
+**Creator-confirmed context**
+
+- A brief, liminal passage involving movement past / through a corridor.
+- The creator is unsure whether this upload should remain publicly visible and suggested it might be hidden.
+
+**Optional minimal description — only if the video remains public**
+
+```text
+A brief liminal passage through a corridor.
+```
+
+**Still unknown / decision required**
+
+- Whether the creator wants this video to remain public, become unlisted or become private. The catalogue snapshot showed `public`; “maybe it can be hidden” is not authorization to change visibility.
+- Whether the date in the title has a meaning beyond the upload label.
+- Whether it is related to `1 — Experimental Video Study` (`4iDHaZ6RXg4`).
+- Any collaborators or production credits.
+
+Treat this first as a visibility / archive-curation decision. No privacy change has been made.
+
+### 9.3 sergaj — `xpfjvoySHk8`
+
+**Creator-confirmed context**
+
+- This upload is a music video for “Sergaj”, a track by geztålt.
+
+**Still unknown**
+
+- Whether this is a distinct edit, a short version or an alternate presentation of [geztålt — Sergaj (Official Video)](https://www.youtube.com/watch?v=c9MV8CoR-Ls).
+- Whether that other upload is the canonical full-length destination for this version.
+- Visual, animation, sound and production credits not already documented elsewhere.
+
+**Draft description — pending review**
+
+```text
+A music video for “Sergaj”, a track by geztålt.
+```
+
+The track / artist relationship is confirmed. Do not add a companion-video link or additional credits until the version relationship is clear.
+
+### 9.4 Убить Нози — `6I0punPLvZE`
+
+**Creator-confirmed context**
+
+- A video from the creator’s Rodchenko Art School period.
+- The central action is the creator fighting with bees.
+- The work carries some DVAR-related connotations; no more specific interpretation or formal DVAR credit was supplied.
+
+**Still unknown**
+
+- Exact filming / creation date and whether the 2021 upload date matches the work’s production period.
+- Whether the video has a separate soundtrack, and who made it.
+- Camera, editing, performance or other contributor credits.
+- Whether the historical tags “211”, “Flight of the Bumblebee” and “Dogme 95” describe actual elements of this video. They remain unverified and are not used in the draft.
+
+**Draft description — pending review**
+
+```text
+A video from my Rodchenko Art School period, in which I fight with bees. The work also carries DVAR-related connotations.
+```
+
+Preserve the Russian title `Убить Нози`. Do not turn the DVAR reference into a music credit or collaboration claim.
+
+### 9.5 elias adams — coryx tetraque — `oNOWJwHAuuo`
+
+**Creator-confirmed context**
+
+- One of the creator’s early music videos, made for “coryx tetraque” by ELIAS ADAMS.
+- The video visualizes the track using a custom oscilloscope programmed in Max/MSP.
+- The creator identifies ELIAS ADAMS as the historical release identity and notes that they now use Eli. The creator supplied this current artist link: https://eliasadams.bandcamp.com/
+
+**Still unknown**
+
+- Exact work / composition date. The YouTube upload is dated 2020-05-22; a 2019 date in the archive is not enough to settle when this specific video was made.
+- Additional hardware, signal-chain or programming details.
+- Any collaborators or source material.
+
+**Draft description — pending review**
+
+```text
+An early music video for “coryx tetraque”, a track by ELIAS ADAMS.
+
+The video visualizes the track through a custom oscilloscope programmed in Max/MSP.
+
+ELIAS ADAMS / Eli:
+https://eliasadams.bandcamp.com/
+```
+
+Retain ELIAS ADAMS as the period-correct artist credit. The present-day link provides continuity without replacing the historical identity in the release credit.
+
+### 9.6 Bored of #contemporaryart — `5Zc2ybLKIzE`
+
+**Creator-confirmed context**
+
+- An older, ironic short built around the idea of being bored with contemporary art and deciding to try something else.
+- The creator does not claim that the title is a literal manifesto or a general anti-art position.
+
+**Still unknown**
+
+- Exact scene, spoken wording, sound and visual sequence.
+- Whether it is connected to a larger work, event or series.
+- Any collaborators or source-media credits.
+
+**Draft description — pending review**
+
+```text
+An old, ironic short about getting bored with contemporary art and deciding to try something else.
+```
+
+Do not quote a specific line of dialogue; the creator recalled the idea approximately, not as a verified transcript.
+
+### 9.7 Баронъ — Experimental Film / Digital Folklore — `JchqmZXJ6vQ`
+
+**Creator-confirmed context**
+
+- An old, unfinished video-art work.
+- The script is deliberately surface-level and follows a dark, absurdist scenario:
+  - A Prussian baron terrorizes the burghers with levies. They build a wall against him, separating his lands from their fields.
+  - Enraged by the wall and driven by hunger, the baron climbs over it and begins a revenge spree.
+  - He enters Heinrich’s plot, where Heinrich makes cider and grows zucchini, and eats him alive.
+  - He then eats an elderly count and a lumberjack and burns down all the villages.
+  - After returning home that evening, he climbs a ladder to turn up a lamp, falls, and explodes.
+- This account supersedes the older catalogue shorthand “early video about fat landlord” as the working synopsis. That shorthand should not be reused as the description.
+
+**Still unknown**
+
+- Whether “Digital Folklore” has a specific intended meaning beyond the work’s presentation.
+- Exact creation date versus upload date.
+- Visual technique, source material, camera, editing, sound and any collaborators.
+- Whether the creator wants the full plot disclosed publicly or prefers a shorter premise.
+
+**Draft description — pending review**
+
+```text
+An unfinished video-art work built around a dark, absurdist story.
+
+A Prussian baron terrorizes the burghers with levies, so they build a wall to protect themselves. Enraged by the barrier separating his lands from their fields, he climbs over it and begins a revenge spree. He enters Heinrich’s plot, where Heinrich makes cider and grows zucchini, and eats him alive. He then devours an elderly count and a lumberjack, and burns down the villages. After returning home that evening, he climbs a ladder to turn up a lamp, falls, and explodes.
+
+The work remains unfinished.
+```
+
+This is a synopsis of the creator-supplied scenario, not a claim that the story is a historical legend or traditional folk tale. Keep production credits blank until confirmed.
+
+### 9.8 Depeche Mode cover — `wPzSisEuKkY`
+
+**Creator-confirmed context**
+
+- This is the creator’s cover of “A Pain That I’m Used To” by Depeche Mode.
+- The creator reports that the upload appears to be blocked. The precise restriction, claimant and affected territories have not been verified.
+
+**Track-title verification**
+
+- The canonical title is “A Pain That I’m Used To”, not “The Pain That I’m Used To”.
+- Depeche Mode’s official archive lists the track on *Playing The Angel* (2005): https://archives.depechemode.com/discography/albums/19_playingtheangel.html
+
+**Still unknown**
+
+- Instrumentation and performance format.
+- Arrangement, recording, programming and mix credits beyond the creator’s confirmation that this is their cover.
+- Whether the upload is blocked worldwide, in selected territories, or restricted for another reason. A `public` privacy status does not prove a video is playable everywhere or free of a Content ID restriction.
+
+**Draft description — pending review**
+
+```text
+My cover of “A Pain That I’m Used To” by Depeche Mode, originally released on the album Playing The Angel (2005).
+```
+
+The source-song title and album can be named accurately. Do not add instrumentation, arrangement credits or copyright-status claims. Check the video’s Restrictions / Copyright details in YouTube Studio before deciding whether any public metadata or availability action is appropriate.
+
+---
+
+## 10. Cross-video notes and current decisions
+
+| Topic | Confirmed / current position |
+| ----- | ---------------------------- |
+| Historical aliases | Retain `ELIAS ADAMS` for period-correct releases such as “coryx tetraque”; the creator now uses Eli. |
+| geztålt | The creator confirms “Never” and “Sergaj” are geztålt tracks. Preserve the creator’s lowercase styling `geztålt` in descriptions. |
+| Language preference | Not yet specified for older Russian / English uploads. Drafts above are currently English because the relevant upload titles / archive context are English or mixed; review per work before publishing. |
+| Collaborator spellings | No additional collaborators or roles were confirmed in this submission. Do not infer credits from historical tags. |
+| Cross-links | The `Sergaj` relationship to the other upload still needs version / destination confirmation. No new links have been inserted into the drafts. |
+| Intentionally obscure / possibly hidden work | `4 июля 2022 г.` is a candidate for an unlisted / private decision. Current visibility remains unchanged pending explicit instruction. |
+| Titles | Preserve original titles and historical identities for now. Any title normalization is a separate proposal requiring review. |
+
+## 11. N02 review and publishing gate
+
+N02 has moved from **awaiting initial context** to **drafts prepared / awaiting creator review**. This does not mean the descriptions are approved.
+
+Before any public write:
+
+- [ ] Review each draft and correct any nuance, wording or language preference.
+- [ ] Decide whether `4 июля 2022 г.` should remain public, become unlisted or become private.
+- [ ] Confirm whether `sergaj` should link to the other `Sergaj` upload and which version is canonical.
+- [ ] Confirm any additional credits, collaborators, dates, source links or technical details that should appear. Unknown fields may remain omitted.
+- [ ] Check the Depeche Mode upload’s actual copyright / restriction status in Studio.
+- [ ] Approve exact title, description, tag or visibility fields individually or as one clearly specified batch.
+- [ ] Apply only the approved fields and read them back from YouTube.
+
+**No YouTube title, description, tag, visibility, playlist, caption, thumbnail or other public setting has been changed for these eight videos as part of N02.**
