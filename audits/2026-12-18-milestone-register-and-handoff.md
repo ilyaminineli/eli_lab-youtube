@@ -317,22 +317,19 @@ The connected integration cannot read or write channel homepage sections. Apply 
 
 ### N18 — channel keywords and video-tag architecture
 
-**Status:** N18.1 catalogue audit and Studio baseline capture complete. Channel Keywords and Upload defaults proposals are creator-approved but require manual Studio save. One video-level Kagamine Rin update was accepted but not read-back verified because the connector returned stale values. **Do not replay it.**
+**Status:** N18.1 catalogue audit complete. The creator confirms both approved Studio settings have been saved. Two YouTube video-level corrections are applied and read-back verified. Two Teto/Miku records and the Fukkireta pair remain held for direct media/source review.
 
-- Detailed report: [N18.1 channel keywords and Vocal Synth tag audit](2026-12-18-n18-channel-keywords-and-vocal-synth-tag-audit.md).
-- Live catalogue: 202 classified records, 119 public. N18.1 identified 43 public Vocal Synth-related candidates across titles, descriptions and tags.
-- Existing public-tag families: `vocal synth` / `vocal synthesis` umbrella terms on 32 videos, UTAU-specific terms on 23, Vocaloid / Teto / Miku-related terms on 23, Synthesizer V on 6, VoiSona / Chis-A on 3, and Voice Changer on 3. These families overlap and are not interchangeable.
-- Of the creator's 66 unique competitor terms, only `Vocaloid` (case-insensitive; 6 videos) and `初音ミク` (5 videos) already appear in current public tags.
-- **Channel Keywords baseline:** 13 terms, Studio counter 254/500. Exact old value is recorded in the N18.1 report and was supplied by the creator's screenshot.
-- **Approved Channel Keywords:** 454 characters. Retains 11 current terms, removes `creative animation` and `avant-garde animation`, and adds stable creator identity aliases, experimental film, sound art, experimental / electronic music, vocal synthesis, UTAU, Vocaloid, Synthesizer V, VoiSona, field recordings, performance art, folklore and digital mythology. The erroneous uppercase brand keyword is excluded.
-- **Upload defaults baseline:** 18 terms, Studio counter 353/500. These are future browser-upload defaults, not Channel Keywords and not retroactive video edits.
-- **Approved Upload defaults:** `Ilya Minin, Eli, eli_lab, Ilya Minin Eli` (four identity-only tags). Generic genres / media are removed from the default template and should be selected per video.
-- **Application limitation:** the connected Windsor.ai YouTube integration exposes no Channel Keywords or Upload defaults write action. Both approved proposals remain unsaved and need manual save in their separate Studio settings screens.
-- **Kagamine Rin correction:** creator confirmed the correct spelling is `Kagamine Rin`. An update call for `2fLbsIePb-U` replaced two occurrences in the description and the full 14-tag list with a list containing `Kagamine Rin`; action response said updated. Immediate connector read-back still returned the previous description and tags, so persistence is unverified. No second write was issued; verify the current record in Studio / a fresh independent read before any further action.
-- **Remaining fit checks:** `DoYyGbaN1tE` (UTAU work with a Vocaloid tag), `oEGjDnbaNYk` (Teto video with Miku / Vocaloid tags), and `LqmzfxUYRPI` (Teto / Miku references) require media review before any edits.
-- All other public tag replacements still require complete exact lists and individual creator approval. No other metadata changes have been made in N18.1.
+- Detailed audit: [N18.1 channel keywords and Vocal Synth tag audit](2026-12-18-n18-channel-keywords-and-vocal-synth-tag-audit.md).
+- Execution log: [N18 video metadata corrections](changes/2026-12-18-n18-video-metadata-corrections.md).
+- Live catalogue baseline: 119 public videos; N18.1 identified 43 public Vocal Synth-related candidates.
+- Existing public tag families remain heterogeneous: UTAU, Vocaloid / character, Synthesizer V, VoiSona / Chis-A and Voice Changer must not be treated as interchangeable.
+- **Channel Keywords:** creator confirms the approved 454-character set is saved in Studio. The connector cannot independently read Channel Keywords.
+- **Upload defaults:** creator confirms the approved four-tag identity-only set `Ilya Minin, Eli, eli_lab, Ilya Minin Eli` is saved in Studio. The connector cannot independently read Upload defaults.
+- **Dymohod `2fLbsIePb-U`:** description plot line and Credits now both say `Kagamine Rin`; current 14-tag set includes `Kagamine Rin`. Fresh live read verified the correction after earlier stale reads. No write was replayed.
+- **二十歳 `DoYyGbaN1tE`:** removed only the inaccurate `Vocaloid` tag from an original UTAU work. Preserved other 14 tags. First read-back was stale; non-aggregated `data_fetched_at` read at 2026-12-18 15:15:35 UTC confirmed 14 tags and no `Vocaloid`.
+- **Held, unchanged:** `oEGjDnbaNYk` and `LqmzfxUYRPI` (Teto / Miku references need direct visual review); Fukkireta original / karaoke pair (source / media review). Do not infer those tags are wrong from metadata alone.
+- No title, thumbnail, category, privacy, playlist, caption or unrelated description fields were changed in these two verified corrections.
 
-**Next N18 step:** manually save the approved 454-character Channel Keywords and four-tag Upload defaults sets, then verify the Kagamine spelling correction without replaying the unverified write. Resolve the remaining three fit checks. N17.1's first-party Studio Trends validation remains separately pending.
 ## 6. Verification and handoff protocol
 
 For every new YouTube change:
