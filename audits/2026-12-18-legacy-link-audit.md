@@ -1,7 +1,7 @@
 # Legacy destination link audit — 2026-12-18
 
 **Milestone:** N04 — legacy destination references  
-**Status:** public-link inventory prepared; no URL changes made  
+**Status:** public descriptions re-read; narrow cleanup proposal prepared; no URL changes made  
 **Source:** connected Windsor.ai YouTube connector, account 220317  
 **Snapshot:** 2026-12-18  
 **Scope:** 202 unique video records returned by the live catalogue read.
@@ -82,7 +82,16 @@ The four unlisted and 22 private records are retained as archive history and are
 - [x] Yandex account destination distinguished from Yandex's separate public-profile feature.
 - [ ] Creator confirms preferred current replacement for personal / artist social destinations.
 - [ ] Remaining VK / Facebook / Galactikka destinations checked in a browser with access.
-- [ ] Exact before / after descriptions drafted and approved per video.
+- [x] Exact two-line / 14-video cleanup proposal prepared: `audits/changes/2026-12-18-n04-legacy-link-cleanup-proposal.md`.
+- [ ] Creator approval for the exact proposed patch.
 - [ ] Public updates applied and read back.
 
-**No YouTube descriptions, links, titles, tags, privacy settings, playlists, captions or thumbnails were changed during N04 inventory work.**
+## Follow-up review — 2026-12-18
+
+A fresh read of the 20 public candidates was completed. Fourteen descriptions contain both the deprecated Google+ URL and the Yandex Passport `/profile` account-management URL inside the repeated legacy boilerplate. A narrowly scoped proposal removes only those two exact lines from those 14 descriptions. The remaining description content is preserved, including unverified VK / Facebook / Galactikka links, BAOS / project context and collaborator URLs.
+
+The six other public records do not contain both target lines and are excluded from the first patch. The Muscarine 421N collaborator and track links remain protected. The supplied Bandcamp artist page was checked live and is a possible selective follow-on destination, but no blanket insertion is proposed.
+
+**Proposal:** `audits/changes/2026-12-18-n04-legacy-link-cleanup-proposal.md`.
+
+**No YouTube descriptions, links, titles, tags, privacy settings, playlists, captions or thumbnails have been changed during N04 review.**
