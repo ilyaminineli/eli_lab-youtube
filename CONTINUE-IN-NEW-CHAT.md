@@ -9,6 +9,12 @@ Use this repository as the source of project continuity:
 - Creator export: [2026-12-18 CSV snapshot](data/snapshots/2026-12-18-eli-lab-channel-export.csv)
 - Existing roadmap history: [Next upgrades review](audits/2026-12-18-next-upgrades-review.md)
 
+## Project purpose — preserve this in every continuation
+
+ELI LAB is a multidisciplinary artist-led practice and living archive, not a single-genre SEO channel. We are making the work easier to find and giving people honest paths into related works, versions, collaborators, methods, locations, language and archive history. Search and growth matter when they bring the right audience to the actual work; they do not justify generic metadata, keyword padding or flattening the practice into one genre.
+
+Preserve canonical work titles, aliases, source-language forms, collaborators, credits, dates, provenance, archive identifiers, real influences, deliberate poetic / abstract language, fictional lore and unfinished states. Never invent missing context. The creator owns artistic judgement, visual identity and all cover / thumbnail artwork. Assistant support is research, editorial review, metadata, playlists, navigation, measurement and implementation of explicitly approved changes.
+
 ## Prompt
 
 Continue the ELI LAB / @elilab YouTube editorial and metadata project from the current repository state.
@@ -41,9 +47,11 @@ The creator asked to push all approved edits. As of the 2026-12-18 reconciliatio
 
 Current inventory: 202 classified videos (119 public, 44 unlisted, 39 private), 321 playlist rows, 12 public descriptions under 100 characters, 55 public videos without playlists, 47 public videos with 25+ tags, 11 short videos without an explicit watch URL in the description, 31 wording-pattern review candidates, and 17 public records retaining canonical Cyrillic. One incomplete connector record `t9g0gDa5-AE` has no usable metadata and is excluded. The creator CSV is a separate 119-row historical snapshot; it is not the full inventory.
 
-### Immediate next task: N09 — contextual tag relevance audit
+### Current milestone: N10 — playlist coverage and archive navigation
 
-Review the 47 public videos with 25+ tags individually. Start with the clear review candidates in the milestone register. Inspect descriptions, title, existing credits, playlist context, actual content / available archive context and the creator's terminology before proposing any replacement. Do not assume high tag count equals irrelevant. Preserve historical ELIAS ADAMS credits, collaborators, influence references and archive identifiers unless their irrelevance is proven.
+N09 is complete at the metadata level: all 47 high-tag public candidates were individually reviewed and all 13 approved tag updates (2 in batch 01, 8 in batch 02, 3 in batch 03) were read-back verified as exact full-list matches. Remaining media-dependent questions are not defects; they are carried into N13 and the archived review notes.
+
+N10 is active. The live inventory has 119 public videos, 55 without playlist membership and 13 established playlists. Review the 55 individually. Add only to an existing playlist that genuinely represents the work and provides a useful audience path. Do not create playlists simply to reduce the unplaced count or use Selected Works as a default catch-all. The first 11-video tranche contains 21 exact proposed additions, pending explicit creator approval. The full review is `audits/changes/2026-12-18-n10-playlist-coverage-review.md`.
 
 For each proposed tag change:
 1. Read the latest live tags.
@@ -53,6 +61,6 @@ For each proposed tag change:
 5. Read back and verify the full tag list.
 6. Record the batch in `audits/changes/` and update the milestone register.
 
-After N09, continue with N10 playlist coverage; N11 native Shorts Related video checks in YouTube Studio; N12 caption-track / lyric QA; N13 sparse descriptions and uncertain companion relationships; N14 rights / URL checks; N15 channel homepage; N16 measurement. Full definitions and boundaries are in the milestone register.
+After N10, continue with N11 native Shorts Related video checks in YouTube Studio; N12 caption-track / lyric QA; N13 sparse descriptions and uncertain companion relationships; N14 rights / URL checks; N15 channel homepage; N16 measurement. Full definitions and boundaries are in the milestone register.
 
 Do not reapply N01–N08. Begin by inspecting current repository state and then continue N09 without asking the creator to repeat known context.
