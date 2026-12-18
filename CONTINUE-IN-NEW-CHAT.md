@@ -207,3 +207,12 @@ Read [Research and caption-status review](audits/changes/2026-12-18-n17-1-resear
 Latest connector caption flags at 19:50:47 UTC: Teto cover false, The Mountain Remembers true, ZABIVER true. The API exposes only a Boolean, no track languages/status/source/text/timing. Direct public video pages weren't accessible; no subtitle files/screenshots supplied. Obtain Studio → Subtitles track lists for the three videos, including languages and Published / Draft / In progress / automatic status; SRT/VTT downloads are preferred for content / timing review. Teto first; do not publish/replace anything without reviewing existing human-authored work and approval.
 
 Public English / Japanese checks support retaining existing 19 / 33 / 26 tags. No N17 metadata changes recommended. Teto's previously approved Video Art playlist addition remains applied / verified. Preserve N18.2; N10 Batch 02 parked; never use vidIQ.
+
+
+### Latest no-screenshot work — playlist coverage refresh
+
+Read [public playlist coverage review](audits/changes/2026-12-18-public-playlist-coverage-review.md). Live Windsor.ai read at `2026-12-18T19:58:51`: 119 public videos; 75 have playlists, 44 do not. The older 55-item missing-playlist audit is stale: 11 prior candidates now have memberships, mainly through completed Shorts / thematic playlist work; no new unassigned item appeared. The current audit has been reconciled.
+
+High-confidence proposed placements (all approval-gated, none applied): nature (2019) → Video Art / Experimental Film; Evocation Turtur → Performance / Installation; Triple Baka → Video Art / Experimental Film + CGI / 3D / Computer Art; Kuleshov Effect → Video Art / Experimental Film; Kill Nozi → Video Art / Experimental Film; coryx tetraque → Sound Art / Experimental Audio; REBIRTH → Video Art / Experimental Film + CGI / 3D / Computer Art; W → Video Art / Experimental Film; Miku birthday tribute → Music / UTAU / Vocal Synth. The report includes all 44 IDs and a lower-confidence tier. No playlist writes made.
+
+Channel About currently reads well and no change is recommended. The three N17 title / description / tag / category sets remain unchanged. Creator will handle subtitles and covers personally; do not ask for or attempt subtitle / thumbnail tasks. N18.2 and the approved Teto playlist addition remain preserved. N10 Batch 02 remains parked. Never use vidIQ.
