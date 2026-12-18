@@ -469,3 +469,15 @@ The creator supplied two screenshots of the Trends landing page. They show niche
 The creator clarified ELI LAB is **not oriented toward the Russian-speaking community**. Do not use Russian-language recommendations as the target benchmark or infer the creator's intended audience from the UI locale. The next comparisons should be performed separately in **English and Japanese**. For ZABIVER CITY, start with English / international terms (`Russian football culture`, `Russian football hooligan`, `offnik`, `Zabiver City`) while retaining accurate Russian work terminology in the metadata.
 
 Exact capture procedure, separate query lists and interpretation notes: [N17.1 Studio Trends landing-page review](audits/changes/2026-12-18-n17-1-studio-trends-landing-review.md). The screenshot landing page is supplementary niche-discovery evidence, not a completed query validation. N17.1 remains partially validated / per-query Trends gate open. The N17.1 tag sets remain unchanged; N18.2 stays complete; no YouTube write was made.
+
+
+## N17.1 YouTube action summary — 18 December 2026
+
+The current live metadata and playlist memberships for the three N17 targets were re-read at `19:23:11` / `19:23:32`. No title, description, tag or category change is recommended. Teto cover remains 19 tags / Music / one playlist / captions flag false; The Mountain Remembers remains 33 tags / Music / five thematic playlists / captions flag true; ZABIVER CITY remains 26 tags / Film & Animation / ELIAS ADAMS Archive only / captions flag true.
+
+- **Teto cover:** optional additional playlist placement in `Video Art / Experimental Film` (`PLLDIWztQf_Co`) is proposed because the video is explicitly described as an Experimental MV / Video Art. Not applied; requires separate approval. First check Studio → Subtitles because connector currently reports no caption track.
+- **The Mountain Remembers:** existing five playlist placements and 33 tags already fit the work. No change. Verify actual subtitle track languages / provenance in Studio.
+- **ZABIVER CITY:** preserve English-facing title / description and original Russian cultural vocabulary; retain ELIAS ADAMS Archive membership. No new Russian-audience targeting or tag changes. Verify the English / Japanese subtitle tracks.
+- Studio's recent channel report shows Search 40.5% of views and playlists 40.0% of watch time; this supports careful navigation, not an unmeasured bulk playlist write. N10 Batch 02 remains parked.
+
+No YouTube writes were made. Exact current state, reasoning and proposed one playlist addition are in [N17 YouTube action summary](audits/changes/2026-12-18-n17-youtube-action-summary.md). N17.1 remains open for English / Japanese per-query Studio Trends cards; N18.2 remains complete and preserved.
