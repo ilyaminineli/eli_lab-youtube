@@ -186,16 +186,18 @@ These are the next work packages, **not completed edits**. Do not turn review qu
 
 ### N09 — contextual tag relevance audit
 
-**Status:** in progress — batch 01's two creator-approved duplicate-only tag updates are applied and read-back verified. The two records remain part of the 47 public videos with 25+ tags; 45 other records remain to be reviewed. N09 continues as a contextual discoverability and relevance audit, not a target-count reduction exercise.
+**Status:** in progress — batch 01's two duplicate-only updates are applied and read-back verified. Batch 02 contains eight exact duplicate / placeholder-only proposals awaiting creator approval; no batch 02 YouTube writes have been issued. The purpose is relevance and discoverability, not reducing tag counts as an end in itself.
 
-Batch 01 review and execution are recorded in [N09 contextual tag review — batch 01](changes/2026-12-18-n09-contextual-tag-review-batch-01.md):
-- `qn902QYS6ik` — 35 / ELIAS ADAMS: removed duplicate lowercase `cakelink`; 49 → 48 tags; exact replacement set verified.
-- `QR332-HNIPU` — arctic: removed duplicate lowercase `cakelink`; 47 → 46 tags; exact replacement set verified.
-- The other seven first-pass candidates were reviewed but held pending media / archive context. No uncertain tags were removed.
+The public catalogue contains 119 unique public videos, with 47 records at 25 or more tags. Current N09 breakdown:
+- Batch 01: nine priority records reviewed; two duplicate-only updates verified; seven remain held for media / archive-context inspection.
+- Batch 02: eight additional public records reviewed. Exact proposed replacements remove only case-only duplicates or one literal `undefined` placeholder. Complete current and proposed lists are in [N09 contextual tag review — batch 02](changes/2026-12-18-n09-contextual-tag-review-batch-02.md). Approval is required before any write.
+- 30 other high-tag records have not yet received an individual contextual review.
 
-For each remaining candidate, judge whether tags accurately connect the work to its subject, medium, collaborators, terminology, audience search language and genuine influences. Prefer exact, recognizable search phrases over generic keyword padding. Preserve canonical titles, historical ELIAS ADAMS credits, collaborator terms, archival references and intentional cultural / queer / artistic references. A high tag count is a review signal, not a defect.
+Batch 02 proposals cover `ZmDWPp12Pak`, `LqmzfxUYRPI`, `cK57_pyetCY`, `yrhaxUmj_3A`, `25iX75ntROo`, `mGKYctn7TOo`, `O0JdFj6ZYUQ` and `XKdVkUc8q80`. Changes are limited to duplicate capitalization variants or the non-search placeholder `undefined`. Preserve the multilingual title variants, historical creator terms, project identifiers, KNOB TECH / Danya Chronic references and the rest of each current tag set.
 
-Continue with the remaining 45 public records. Start with records where the title / description establish the subject clearly enough to assess obvious duplicates or unsupported generic tags; defer content-dependent mismatches until the actual video or reliable archive context can be inspected. Obtain creator approval for every complete replacement list before writing, then verify the entire resulting tag set.
+Do not use counts alone as a reason to delete tags. Review each term for its value as a search phrase: exact work / title, canonical artist and alias, subject, format, genre, production technique, collaborator, language, place, genuine influence or archive context. Prefer these specific signals over generic SEO filler. Keep uncertain ASMR, Polish-culture, queer-culture, horror / film influence and other content-dependent terms until the actual media or reliable source context is inspected.
+
+Deferred content review includes `5YdNlRgHuuk` (potential generic promotional / unsupported tag block), `cKYk2ivIVfE` (ASMR / sound / production tags require audio review), and the seven held first-pass records from batch 01. Continue with the 30 untriaged records after this proposal batch is resolved. Each exact replacement requires approval, full-list write, read-back verification and a change log.
 
 ### N10 — playlist coverage and archive navigation
 
