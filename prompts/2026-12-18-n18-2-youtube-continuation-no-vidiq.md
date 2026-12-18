@@ -274,3 +274,10 @@ Current connector caption flags: Teto false, Mountain true, ZABIVER true. The AP
 ## No-screenshot continuation — playlist coverage refresh
 
 Read `audits/changes/2026-12-18-public-playlist-coverage-review.md`. The current public membership read (2026-12-18T19:58:51) finds 44 of 119 public videos unplaylisted, down from the old 55; 11 previous candidates now have placements. Current full list and semantic shortlist are in the report. High-confidence placement candidates: nature (2019) → Video Art / Experimental Film; Evocation Turtur → Performance / Installation; Triple Baka → Video Art / Experimental Film + CGI / 3D / Computer Art; Kuleshov Effect and Kill Nozi → Video Art / Experimental Film; coryx tetraque → Sound Art / Experimental Audio; REBIRTH → Video Art + CGI; W → Video Art; Miku birthday tribute → Music / UTAU / Vocal Synth. None applied; exact playlist/video pairs require creator approval. No changes to titles/descriptions/tags/categories in this pass. Current channel About is coherent and should remain. Creator handles subtitles and covers personally; do not request/attempt captions or thumbnails. Preserve N18.2; N10 Batch 02 stays parked; exclude vidIQ.
+
+
+## No-screenshot continuation — playlist and Shorts companion links
+
+Read `audits/changes/2026-12-18-shorts-companion-link-recheck.md` and `audits/changes/2026-12-18-public-playlist-coverage-review.md`. Current public playlist audit is 44 / 119 unassigned; 11 of the previous 55 are now placed. Semantic recommendations are documented but none have been approved / applied. Two strong Shorts companion description links are proposed but not written: `_fpZ53gjZJ0` → `73vCFQFnsBs`, and `oEGjDnbaNYk` → `dMIQJYp796A`. Sergaj and Serval candidate pairs remain held. No public write was made.
+
+The creator handles subtitle tracks and covers personally. Remove caption and thumbnail work from the assistant queue. Preserve N18.2, the already verified Teto Video Art cross-placement and all other completed edits. N10 Batch 02 remains parked. Continue excluding vidIQ.
