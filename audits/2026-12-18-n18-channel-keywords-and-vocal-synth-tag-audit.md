@@ -172,17 +172,17 @@ These are **candidate terms only when the specific upload has the relevant conne
 
 ## 6. Record-level fit-check queue
 
-The initial N18 media-fit review led to two specific corrections. Two further Teto/Miku cases and a related source pair remain held because metadata alone cannot prove that their character references are wrong.
+The initial N18 media-fit review led to four specific corrections: Kagamine Rin spelling, UTAU/Vocaloid terminology, and removal of Miku / Triple Baka references from two Teto-only videos after the creator clarified their visual contents. The Fukkireta original / karaoke pair remains held for source / media review.
 
 | Video | Finding | Disposition |
 |---|---|---|
 | [二十歳 (In Her 20-s) — Akane Iirai (UTAU) `DoYyGbaN1tE`](https://www.youtube.com/watch?v=DoYyGbaN1tE) | The title and description identify an original UTAU excerpt, but the former tag list included `Vocaloid`. | **Applied and verified.** Removed only `Vocaloid`; preserved the other 14 tags. A non-aggregated read-back confirms the tag is absent and 14 remain. |
 | [Dymohod `2fLbsIePb-U`](https://www.youtube.com/watch?v=2fLbsIePb-U) | The previous record had a spelling error in two description locations and one tag. The creator confirmed `Kagamine Rin`. | **Applied and verified.** Both description occurrences and the tag now use `Kagamine Rin`; all other credits remain unchanged. |
-| [Kasane Teto — Teto? `oEGjDnbaNYk`](https://www.youtube.com/watch?v=oEGjDnbaNYk) | Description says only that it is a 12-second video featuring Kasane Teto; current tags also include Miku references and lowercase `vocaloid`. | Still held. Check the actual frames / concept before deciding whether these references are justified. |
-| [Kasane Teto — Tetopocalypsis (Gallery Version) `LqmzfxUYRPI`](https://www.youtube.com/watch?v=LqmzfxUYRPI) | Current tags include Teto and Miku name families, plus `Tetoris` / `Triple Baka` references. Description is minimal. | Still held for direct media review; don't infer that character tags are wrong from the title alone. |
+| [Kasane Teto — Teto? `oEGjDnbaNYk`](https://www.youtube.com/watch?v=oEGjDnbaNYk) | Creator confirms the video features Kasane Teto only. The former tags included 12 Miku / Teto-and-Miku / Triple Baka references. | **Applied and verified.** Removed those 12 references, preserved the other 27 tags (including `vocaloid`, whose engine / audience meaning was not evaluated here). Fresh read-back confirms 27 tags and no Miku / Triple Baka terms. |
+| [Kasane Teto — Tetopocalypsis (Gallery Version) `LqmzfxUYRPI`](https://www.youtube.com/watch?v=LqmzfxUYRPI) | Creator confirms the video features Kasane Teto only. The former tags included 12 Miku / Teto-and-Miku / Triple Baka references. | **Applied and verified.** Removed those 12 references and preserved the other 25 tags, including Teto / Tetoris names and medium terms. Fresh read-back confirms 25 tags and no Miku / Triple Baka terms. |
 | [Fukkireta / 吹っ切れた `yrhaxUmj_3A`](https://www.youtube.com/watch?v=yrhaxUmj_3A) and [karaoke version `cK57_pyetCY`](https://www.youtube.com/watch?v=cK57_pyetCY) | Both share Teto / Miku / Tetoris terms. The karaoke description identifies the source as `Ochame Kinou` by Gojimaji P. | Still held for source / media review. Preserve their distinct original / karaoke roles. |
 
-Execution details: [N18 video metadata corrections](changes/2026-12-18-n18-video-metadata-corrections.md).
+Execution details: [N18 video metadata corrections](changes/2026-12-18-n18-video-metadata-corrections.md) · [Teto-only tag corrections](changes/2026-12-18-n18-teto-only-metadata-corrections.md).
 
 ## 7. Research limitations and rules
 
@@ -207,7 +207,7 @@ Execution details: [N18 video metadata corrections](changes/2026-12-18-n18-video
 
 1. The creator confirms that the approved 454-character Channel Keywords and four-tag identity-only Upload defaults values are now saved in Studio. The connector cannot independently read those two settings.
 2. The Kagamine Rin spelling correction and UTAU/Vocaloid terminology correction are applied and read-back verified. See [N18 video metadata corrections](changes/2026-12-18-n18-video-metadata-corrections.md).
-3. Keep `oEGjDnbaNYk`, `LqmzfxUYRPI`, and the Fukkireta original / karaoke pair unchanged until direct media / source review supports precise tag decisions.
+3. Keep the Fukkireta original / karaoke pair unchanged until direct source / media review supports precise tag decisions. The two creator-confirmed Teto-only videos are corrected and verified.
 4. Later, review the same architecture for experimental film, CGI, sound art, performance and archive / historical works—without forcing all of them into one taxonomy.
 
-**N18.1 settings proposals are creator-confirmed saved. Two video-level corrections are applied and verified; the remaining media-fit candidates are held.**
+**N18.1 settings proposals are creator-confirmed saved. Four video-level corrections are applied and read-back verified; only the Fukkireta original / karaoke source review remains held in this batch.**
