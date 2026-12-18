@@ -336,6 +336,19 @@ The connected integration cannot read or write channel homepage sections. Apply 
 
 ### N18.2 — non-Vocal-Synth catalogue family audit
 
+**Status:** fresh 119-public-video inventory, initial sample review and 32-video erroneous channel-name tag cleanup complete and read-back verified. Connected YouTube plugin inventory and a continuation prompt have been documented. The Showreel proposal remains pending exact approval.
+
+- Detailed report: [N18.2 non-Vocal-Synth catalogue audit](2026-12-18-n18-2-non-vocal-synth-catalogue-audit.md).
+- Global cleanup log: [Channel-name variant cleanup](changes/2026-12-18-n18-channel-name-variant-cleanup.md).
+- **Connected YouTube tools:** Windsor.ai YouTube account `220317` (catalogue read / video details, thumbnails, uploads, playlists and comments); Metricool brand `9017699` is connected to YouTube channel `UCHGQDGcefrKtPa1kgjX20xw` and offers YouTube analytics / scheduling. Use both where they add value.
+- **Excluded:** vidIQ is explicitly prohibited. Supermetrics is available but not installed; do not assume access. TubeBuddy did not appear as a separate available plugin. Ahrefs / OpenSEO are not in the connected YouTube tool stack; preserve the creator's free-first preference.
+- **Next-chat prompt:** [N18.2 YouTube continuation prompt — all connected integrations except vidIQ](../prompts/2026-12-18-n18-2-youtube-continuation-no-vidiq.md).
+- **Pending approval — Showreel 2024 `kUCLW8sF78U`:** current 8-tag list contains `controversial content`; a complete 20-tag factual replacement is in the report. No write until exact list is approved.
+- **Held for context:** W collage `5YdNlRgHuuk` (archive / collage context); Trurly Fierndship `B610CDVHkJY` (`mushorts` still unverified; do not guess); Triple Baka `MK1-yavSP3k` (source / character / CGI specificity; description names Teto, Miku and Neru, so keep distinct from Teto-only works).
+- **Next:** extend review across experimental film, CGI, sound art, performance and archive / historical records. Preserve provenance, and request approval for each exact public replacement.
+
+### N18.2 — non-Vocal-Synth catalogue family audit
+
 **Status:** fresh 119-public-video inventory and first-pass media-family scan complete. Removed erroneous channel-name tag variants from 32 public videos; all 32 read-back verified. Additional video-level corrections are pending exact creator approval / media verification.
 
 - Detailed report: [N18.2 non-Vocal-Synth catalogue audit](2026-12-18-n18-2-non-vocal-synth-catalogue-audit.md).
