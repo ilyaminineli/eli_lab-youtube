@@ -303,11 +303,9 @@ Before any public edit, secure approval for the exact video / field / complete r
 The two approved Shorts description links are already applied and verified; do not repeat them. The playlist shortlist remains separately approval-gated. Keep all N18.2 and N17 completed work. Creator handles subtitles and covers; do not ask for or attempt screenshot / caption / thumbnail work. N10 Batch 02 remains parked. Use Windsor.ai / Metricool as appropriate; never use vidIQ. Stay on `main`.
 
 
-### Exact legacy footer cleanup preview — 19 December 2026
+### Exact legacy footer cleanup preview — superseded by applied execution
 
-Read `audits/changes/2026-12-19-legacy-footer-cleanup-preview.md`. The 15 public descriptions with old promotional / payment footers were checked individually. Exact replacements are prepared for 12 videos by deleting only the generic footer and preserving all pre-footer artist / label / release / collaborator / source details. Three would become empty and remain held: `zmMRJ03uvOI`, `kzXCImPNeTk`, `LKpVG9MCpA8`. `WZVXwfq9-GM` is a distinct social / contact footer and is outside the batch.
-
-The preview also includes `xpfjvoySHk8` category Comedy → Music as a high-confidence candidate and `997vBAqNjm0` Comedy → Film & Animation as an editorial decision. All are approval-gated; no YouTube writes occurred. Do not treat "Continue" as approval for public changes. Request / rely on explicit approval of the exact set first, then use immediate pre-write reads and independent read-backs, one video at a time. Preserve all previous work and guardrails.
+The prior checkpoint's 12-item proposal was approved and executed. See the applied / verified section immediately below and `audits/changes/2026-12-19-legacy-footer-cleanup-execution.md`. The three boilerplate-only descriptions remain held; `WZVXwfq9-GM` remains separate. Category candidates are outside the approval and remain untouched.
 
 
 ### Legacy description footer cleanup — applied / verified (19 December 2026)
