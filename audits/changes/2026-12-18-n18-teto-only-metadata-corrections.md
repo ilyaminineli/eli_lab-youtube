@@ -119,6 +119,16 @@ multimedia art
 
 The first post-write read returned the previous 37-tag list. A second independent read with `data_fetched_at` = `2026-12-18T15:22:08` confirmed 25 tags and no Miku / Triple Baka variants. Privacy remained Public. The write was not replayed.
 
+
+## 3. Final targeted refresh after cache inconsistency
+
+A later combined four-video catalogue request returned an older cached snapshot, so it was not treated as evidence of rollback. Each Teto-only video was then requested independently with `data_fetched_at` and an additional video metric to obtain a fresh per-record read:
+
+- `oEGjDnbaNYk`: `2026-12-18T15:23:50`; 27 tags; zero Miku / Triple Baka terms.
+- `LqmzfxUYRPI`: `2026-12-18T15:23:51`; 25 tags; zero Miku / Triple Baka terms.
+
+These targeted reads confirm the tag replacements remain live. The earlier cached response was ignored; neither write was repeated.
+
 ## Verification and scope
 
 - Both update actions returned success.
