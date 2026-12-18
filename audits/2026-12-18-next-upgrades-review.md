@@ -5,6 +5,8 @@ Branch: `main`
 Scope: playlists, caption availability, legacy metadata and channel navigation.  
 Cover / thumbnail work remains creator-owned and out of scope.
 
+**Current status authority:** See [the milestone register and continuation handoff](2026-12-18-milestone-register-and-handoff.md). This file is a chronological work log; where older sections still say an item is pending, use the milestone register and its latest read-back reconciliation for the current status. Do not repeat writes recorded as applied and verified.
+
 ## 1. Shorts playlist organization — applied and verified
 
 The six Shorts were first matched to the thematic playlist memberships of their corresponding full videos. All 17 thematic placements succeeded. Each Short was also added to the existing `Shorts / Micro Works` playlist. Read-back verification confirmed every placement.
