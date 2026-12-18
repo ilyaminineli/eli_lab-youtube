@@ -1,6 +1,6 @@
 # Next upgrades review — 2026-12-18
 
-Channel: ELI LAB / @elilab  
+Channel: eli_lab / @elilab  
 Branch: `main`  
 Scope: playlists, caption availability, legacy metadata and channel navigation.  
 Cover / thumbnail work remains creator-owned and out of scope.
@@ -96,7 +96,7 @@ The existing playlist inventory already contains the main editorial categories: 
 
 Recommended homepage sequence:
 
-1. **Featured / start here** — one current representative work that communicates ELI LAB's audiovisual practice.
+1. **Featured / start here** — one current representative work that communicates eli_lab's audiovisual practice.
 2. **Original music and vocal synthesis** — Music / UTAU / Vocal Synth; make the Yubikiri, SPIDER, Eugene and Chis-A works easy to enter.
 3. **Shorts / Micro Works** — now includes the six Shorts in this batch; descriptions and native Related video links should lead onward to their full works.
 4. **Experimental films and video art** — Video Art / Experimental Film.

@@ -29,11 +29,11 @@ The tag set now has 23 targeted phrases, including title variants, Eugene / 友�
 
 **New title**
 ```
-銀河に紡ぐラブレター～ — Kasane Teto Cooking Performance | ELI LAB
+銀河に紡ぐラブレター～ — Kasane Teto Cooking Performance | eli_lab
 ```
 
 The new description:
-- Describes the upload as a Kasane Teto character / cooking performance, not as an original song by ELI LAB.
+- Describes the upload as a Kasane Teto character / cooking performance, not as an original song by eli_lab.
 - Includes Japanese and English summaries.
 - Clearly credits Ilya Minin (Eli) as Kasane Teto and artbasil as camera operator.
 - Preserves the music attribution to えぬぃ.

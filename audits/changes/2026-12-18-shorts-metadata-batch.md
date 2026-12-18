@@ -35,7 +35,7 @@ Vocal:
 ```
 
 **Verified tags:**
-`Chis-A`, `ELI LAB`, `Eli Minin`, `Ilya Minin`, `Japanese music`, `Japanese music video`, `Japanese original song`, `Japanese vocal synth`, `Sayounara mo Naku`, `VoiSona`, `VoiSona original song`, `Without Farewell`, `vocal synth`, `さよならもなく`, `さよならもなく MV`, `イリヤ・ミニン`, `知声`, `知声 オリジナル曲`.
+`Chis-A`, `eli_lab`, `Eli Minin`, `Ilya Minin`, `Japanese music`, `Japanese music video`, `Japanese original song`, `Japanese vocal synth`, `Sayounara mo Naku`, `VoiSona`, `VoiSona original song`, `Without Farewell`, `vocal synth`, `さよならもなく`, `さよならもなく MV`, `イリヤ・ミニン`, `知声`, `知声 オリジナル曲`.
 
 ## 2. さよならもなく Short — 5KgM4310Gp8
 
@@ -70,7 +70,7 @@ Vocal:
 ```
 
 **Verified tags:**
-`Chis-A`, `ELI LAB`, `Eli Minin`, `Ilya Minin`, `Japanese music`, `Japanese music video`, `Japanese original song`, `Japanese vocal synth`, `Sayounara mo Naku`, `VoiSona`, `VoiSona original song`, `Without Farewell`, `vocal synth`, `さよならもなく`, `イリヤ・ミニン`, `知声`.
+`Chis-A`, `eli_lab`, `Eli Minin`, `Ilya Minin`, `Japanese music`, `Japanese music video`, `Japanese original song`, `Japanese vocal synth`, `Sayounara mo Naku`, `VoiSona`, `VoiSona original song`, `Without Farewell`, `vocal synth`, `さよならもなく`, `イリヤ・ミニン`, `知声`.
 
 ## 3. くらやみのまちかどで Short — RsLUl5OTRu8
 
@@ -101,7 +101,7 @@ Voicebank setup & retouching: Eikton
 ```
 
 **Verified tags:**
-`At the Dark Street Corner`, `CVVC voicebank`, `ELI LAB`, `Eikton`, `Glass Spider`, `Ilya Minin`, `Japanese CVVC`, `Japanese UTAU`, `Japanese original song`, `SPIDER`, `SPIDER UTAU`, `UTAU`, `UTAU original song`, `creepy cute`, `dark children's song`, `experimental music video`, `spider song`, `vocal synth`, `くらやみのまちかどで`, `ガラス蜘蛛`.
+`At the Dark Street Corner`, `CVVC voicebank`, `eli_lab`, `Eikton`, `Glass Spider`, `Ilya Minin`, `Japanese CVVC`, `Japanese UTAU`, `Japanese original song`, `SPIDER`, `SPIDER UTAU`, `UTAU`, `UTAU original song`, `creepy cute`, `dark children's song`, `experimental music video`, `spider song`, `vocal synth`, `くらやみのまちかどで`, `ガラス蜘蛛`.
 
 ## Verification results
 

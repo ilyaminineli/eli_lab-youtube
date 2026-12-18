@@ -59,7 +59,7 @@ A short vocal-synth piece featuring Kaai Yuki (Vocaloid).
 #KaaiYuki #Vocaloid #VocalSynth #Shorts
 ```
 
-Tags now identify the title, Kaai Yuki, Vocaloid, vocal synth and ELI LAB. The prior `Ppp sounds` tag was retained, but not turned into a credit because its relationship to the video could not be verified. No matching full-length companion was found in the connected channel catalogue; no link was invented.
+Tags now identify the title, Kaai Yuki, Vocaloid, vocal synth and eli_lab. The prior `Ppp sounds` tag was retained, but not turned into a credit because its relationship to the video could not be verified. No matching full-length companion was found in the connected channel catalogue; no link was invented.
 
 ## 4. Happy birthday, Hatsune Miku! — sVuzaGUlmkY
 
@@ -72,7 +72,7 @@ Happy birthday, Hatsune Miku! — 初音ミク
 
 New description identifies the work as a birthday tribute featuring Hatsune Miku and Kasane Teto, credits Ilya Minin (Eli), and provides English and Japanese text.
 
-Tags now cover Hatsune Miku / 初音ミク, Kasane Teto / 重音テト, Vocaloid, UTAU, vocal synth, ELI LAB and the creator.
+Tags now cover Hatsune Miku / 初音ミク, Kasane Teto / 重音テト, Vocaloid, UTAU, vocal synth, eli_lab and the creator.
 
 No matching full-length companion was found in the connected channel catalogue. The 2:02 upload may itself be the complete birthday work; no separate destination was invented.
 
