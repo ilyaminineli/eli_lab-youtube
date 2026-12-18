@@ -5,7 +5,7 @@
 **Repository:** `ilyaminineli/eli_lab-youtube`  
 **Branch:** `main`  
 **YouTube account reference:** `220317`  
-**Status:** Batch 01 applied and verified: 21/21 successful write responses and 21/21 exact memberships confirmed by an independent playlist-centric read. The initial video-centric response was stale; no writes were replayed.
+**Status:** Batch 01 applied and verified: 21/21 successful write responses and 21/21 exact memberships confirmed by an independent playlist-centric read. The initial video-centric response was stale; no writes were replayed. Batch 02 exact proposal prepared: 40 additions across 27 videos; awaiting creator approval, with no Batch 02 writes.
 
 ## Why this milestone exists
 
@@ -77,9 +77,9 @@ The three companion full versions were re-read and their current playlist member
 
 The Short additions above deliberately mirror those exact memberships. A URL in a description is not being used as evidence for the native Shorts Related video field; that is N11 and remains a separate Studio-only check.
 
-## Follow-up placement candidates — next exact review, not yet proposed for writes
+## Follow-up placement candidates — reviewed in the Batch 02 proposal
 
-These 28 unplaced records have plausible existing-playlist fits. They are deliberately separated from Batch 01 because their full replacement / addition set should be reviewed as a separate tranche.
+These 28 records were reviewed as a separate tranche after Batch 01. The current candidate-filtered membership pull returned all 28 with no playlist membership. The exact, narrowed proposal is in [N10 Batch 02 exact playlist-add proposal](2026-12-18-n10-playlist-coverage-review-batch-02-proposal.md): 40 additions across 27 videos, with sVuzaGUlmkY deliberately deferred pending direct media review. This is a proposal only; no Batch 02 YouTube writes have been authorized or made. The candidate table below preserves the initial review evidence and possible fits.
 
 | Video ID | Work | Possible existing fit | Evidence / caution |
 |---|---|---|---|
@@ -192,3 +192,8 @@ Do not remove existing memberships in N10. Do not create new playlists merely to
 **Final result:** 21/21 write responses successful; 21/21 approved memberships confirmed by the playlist-centric read; all 11 videos remain public. No write calls were replayed.
 
 The 21 successful add calls used 1,050 YouTube API quota units at 50 units per addition. No existing memberships were removed. No new playlists were created. No titles, descriptions, tags, categories, privacy settings, captions, thumbnails or artwork were changed.
+
+
+## Batch 02 proposal checkpoint
+
+The exact Batch 02 proposal is documented in [2026-12-18-n10-playlist-coverage-review-batch-02-proposal.md](2026-12-18-n10-playlist-coverage-review-batch-02-proposal.md). Current candidate membership read: 28/28 returned with no playlist membership. Proposed scope: 40 adds across 27 videos; one of the 28 candidates is deliberately deferred. Approval remains pending. Revalidate current public status and every target membership immediately before any future write.
