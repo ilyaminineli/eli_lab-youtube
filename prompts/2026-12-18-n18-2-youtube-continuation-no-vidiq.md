@@ -1,0 +1,198 @@
+# Continue ELI LAB YouTube metadata work — N18.2 onward
+
+You are continuing an existing YouTube metadata and catalogue-quality project. Do not restart the audit or ask the creator to repeat decisions already recorded here.
+
+## Project and repository
+
+- Repository: https://github.com/ilyaminineli/eli_lab-youtube
+- Work on **`main` only**. Do not create a branch.
+- Read `README.md`, `CONTINUE-IN-NEW-CHAT.md`, `audits/2026-12-18-milestone-register-and-handoff.md`, the N18.1 / N18.2 audits and the recent execution logs before changing anything.
+- YouTube connector account reference: `220317`.
+- Metricool brand ID: `9017699`.
+- Metricool YouTube channel ID: `UCHGQDGcefrKtPa1kgjX20xw`.
+- Metricool timezone: `Europe/Moscow`.
+- The creator has confirmed that Channel → Basic info → Keywords and Upload defaults → Basic info → Tags have been manually updated. The connected integrations cannot independently read those two settings.
+
+## Mandatory YouTube plugin / integration stack — vidIQ excluded
+
+**Never use vidIQ.** Do not call any `mcp__vidIQ__*` tool, use vidIQ scores, rely on vidIQ keyword estimates, or ask the creator to use vidIQ.
+
+Use all currently installed and connected YouTube-capable integrations:
+
+### 1. Windsor.ai — connected YouTube connector
+
+The YouTube connector is available as `mcp__Windsor_ai_YT__*` and is connected under account `220317`.
+
+Read / reporting tools include:
+- `mcp__Windsor_ai_YT__get_connectors`
+- `mcp__Windsor_ai_YT__get_fields`
+- `mcp__Windsor_ai_YT__get_data`
+- `mcp__Windsor_ai_YT__show_data_report`
+- `mcp__Windsor_ai_YT__get_options`
+
+Available YouTube write actions include:
+- `mcp__Windsor_ai_YT__update_video_details` — video details such as title / description / tags / privacy where supported by the action schema.
+- `mcp__Windsor_ai_YT__update_video_thumbnail`
+- `mcp__Windsor_ai_YT__add_video_to_playlist`
+- `mcp__Windsor_ai_YT__remove_video_from_playlist`
+- `mcp__Windsor_ai_YT__upload_video`
+- `mcp__Windsor_ai_YT__reply_to_comment`
+- `mcp__Windsor_ai_YT__moderate_comment`
+- `mcp__Windsor_ai_YT__delete_comment`
+
+Always inspect the current tool schema before using a write. The connector does **not** expose channel Keywords or Upload defaults read/write. Do not claim to update those fields via Windsor.
+
+### 2. Metricool — installed and connected to this YouTube channel
+
+Metricool is installed. `getBrandSettings` confirmed brand `9017699` has a YouTube network connection to channel `UCHGQDGcefrKtPa1kgjX20xw`.
+
+Use Metricool where it adds an independent view, especially YouTube analytics, publishing cadence and scheduled content:
+- `mcp__Metricool__getBrandSettings`
+- `mcp__Metricool__getAnalyticsAvailableMetrics` — call with `network: "youtube"` to discover current valid metric IDs.
+- `mcp__Metricool__getAnalyticsDataByMetrics`
+- `mcp__Metricool__getScheduledPosts`
+- `mcp__Metricool__getBestTimeToPostByNetwork`
+- `mcp__Metricool__createScheduledPost`
+- `mcp__Metricool__createScheduledPostForReview`
+- `mcp__Metricool__updateScheduledPost`
+- `mcp__Metricool__sendScheduledPostForReview`
+- `mcp__Metricool__getBrandTags`
+- `mcp__Metricool__createBrandTags`
+- `mcp__Metricool__getConnectionsUrl`
+
+Metricool's YouTube metric catalog includes channel evolution (subscribers, video views, videos published, gains / losses), published-video and all-video reporting (views, watch minutes, average view duration, likes, comments, shares, revenue), traffic-source and audience breakdowns, and competitor / competitor-video connectors. Discover current IDs before a pull; do not guess or use fields marked deprecated. Use Metricool for analytics / scheduling only when it actually contributes to the task. Scheduling or publishing requires explicit user intent and all required post data.
+
+### Other discovered plugins
+
+- **Supermetrics Marketing Agent** appeared in plugin search and supports YouTube analytics, but it is **not installed**. Do not assume it is connected or call it. Use it only if the creator explicitly installs / connects it.
+- TubeBuddy did not surface as a separate available YouTube plugin in the directory search. Do not invent a TubeBuddy integration.
+- Ahrefs / OpenSEO are not part of the connected YouTube operations stack and are not installed. Preserve the creator's free-first preference; do not introduce paid SEO tools, extensions or services unless the creator explicitly changes that preference.
+- Re-check plugin availability in a new chat if needed, but do not install or connect anything without the creator's action.
+
+## Creator's identity and metadata constraints
+
+- The channel is a multidisciplinary artist-led practice and living archive, not a single-genre SEO channel.
+- **Never use the spaced / uppercase phrase `ELI LAB` or variants `Eli Lab`, `ELI LAB`, `EliLab` as a keyword/tag. The creator says this name is a mistake.**
+- The underscore handle `eli_lab` is valid and must be preserved where relevant.
+- Preserve creator aliases only when grounded in the existing record / project history, e.g. Ilya Minin, Ilya Minin Eli, Eli, ELIAS ADAMS.
+- Preserve original-language titles, Japanese / Russian conventions, diacritics, artist and collaborator credits, dates, locations, source material and archival provenance.
+- Do not flatten UTAU, Vocaloid, Synthesizer V, VoiSona / Chis-A and Voice Changer into one engine label. Distinguish the actual production method.
+- YouTube tags play a limited discovery role. Do not promise ranking / virality or infer tag-attributed views. Prioritize metadata accuracy, source clarity, title / description relevance and the real creative context.
+- Never replace human-authored subtitles or translations. Do not edit thumbnails: the creator owns cover art and thumbnails.
+- No paid campaigns, advertising optimization, TubeBuddy or vidIQ.
+
+## Approval and write discipline
+
+- Read the exact live record immediately before every write.
+- For a tag change, show / prepare the **complete replacement tag list**. YouTube replaces the whole list.
+- Every public video change needs the creator's explicit approval of that specific video and exact proposed change. A milestone approval, generic “continue”, or approval of a different record is not blanket approval for unrelated writes.
+- Never replay a successful write solely because a connector read is stale. Use a new non-aggregated / per-video read first.
+- Verify every changed field by fresh read-back; record IDs, old/new values, action result and verification timestamp in `audits/changes/`.
+- Do not silently correct spellings, credits, titles or historical names without evidence.
+- Keep videos public unless the creator explicitly directs otherwise.
+- Do not change title, description, privacy, thumbnail, playlist, caption or unrelated fields when the approved scope is tags only.
+
+## Completed N18 work — do not repeat
+
+### Channel settings
+
+Creator confirms these were manually saved in Studio:
+- Channel Keywords: approved 454-character set.
+- Upload defaults: `Ilya Minin, Eli, eli_lab, Ilya Minin Eli`.
+
+The exact strings and screenshot baselines are in `audits/2026-12-18-n18-channel-keywords-and-vocal-synth-tag-audit.md`. Do not rewrite these settings unless explicitly asked.
+
+### Six video-level correction groups already applied and verified
+
+1. `2fLbsIePb-U` — Dymohod: description and tag spelling corrected to **Kagamine Rin**.
+2. `DoYyGbaN1tE` — 二十歳: removed the inaccurate `Vocaloid` tag from an original UTAU work; other 14 tags preserved.
+3. `oEGjDnbaNYk` — Teto?: creator confirmed Teto only; removed Miku / Teto-and-Miku / Triple Baka references; final 27 tags.
+4. `LqmzfxUYRPI` — Tetopocalypsis Gallery Version: creator confirmed Teto only; removed Miku / Teto-and-Miku / Triple Baka references; final 25 tags.
+5. `yrhaxUmj_3A` — Fukkireta main video: Teto-only tags, source-song and producer provenance for `おちゃめ機能` / Ochame Kinou / Mischievous Function by `ゴジマジP` / Gojimaji-P (LamazeP alias), 36 tags; source credit added to description.
+6. `cK57_pyetCY` — Fukkireta karaoke: same source / producer credit, Miku / Triple Baka tags removed, four karaoke-specific tags, link to main video preserved, 40 tags.
+
+Execution logs:
+- `audits/changes/2026-12-18-n18-video-metadata-corrections.md`
+- `audits/changes/2026-12-18-n18-teto-only-metadata-corrections.md`
+- `audits/changes/2026-12-18-n18-fukkireta-source-and-karaoke-metadata.md`
+
+### Global identity-tag normalization
+
+- Removed erroneous exact tag variants `ELI LAB`, `Eli Lab`, `Eli LAB`, `EliLab` from 32 public videos.
+- Preserved `eli_lab`.
+- Fresh read of all 32 IDs found zero remaining exact variants. A full 119-public-video read also confirmed zero remaining exact variants.
+- Do not replay any of those writes.
+
+Execution log: `audits/changes/2026-12-18-n18-channel-name-variant-cleanup.md`.
+
+## Current milestone — N18.2 non-Vocal-Synth catalogue family audit
+
+Read:
+- `audits/2026-12-18-n18-2-non-vocal-synth-catalogue-audit.md`
+- `audits/2026-12-18-milestone-register-and-handoff.md`
+
+The fresh catalogue baseline is 119 unique public videos (202 connector rows before video-ID deduplication). Initial overlapping search-family counts:
+- Experimental film: 22
+- CGI / computer graphics: 19
+- Sound art / sound design: 18
+- Audiovisual performance: 11
+- Animation / video art: 58
+- Archive / historical: 48
+
+### Immediate pending Showreel proposal — NOT APPROVED / NOT APPLIED
+
+**Video:** `kUCLW8sF78U` — Showreel 2024 - Ilya Minin (Eli).
+
+Current tags (8):
+```text
+showreel
+animation
+современное искусство
+cgi
+Ilya Minin
+controversial content
+digital performance
+animation showcase
+```
+
+Exact proposed replacement (20) from the N18.2 audit:
+```text
+Showreel
+Showreel 2024
+Ilya Minin
+Eli
+eli_lab
+CG
+CGI
+computer graphics
+animation
+animation showcase
+contemporary art
+digital art
+digital performance
+experimental animation
+art exhibitions
+artist portfolio
+портфолио художника
+современное искусство
+компьютерная графика
+анимация
+```
+
+This removes the unsupported `controversial content` tag and adds practice / portfolio terms supported by the description. **Do not apply until the creator explicitly approves this exact complete list.**
+
+### Other candidate records — hold / research
+
+- `5YdNlRgHuuk` — W, experimental video collage. Description says early study and that all archive material came from web.archive.org. Existing tags already cover collage, experimental filmmaking, hauntology and video art. Inspect actual media / archival context before recommending changes.
+- `B610CDVHkJY` — Trurly Fierndship. Current 9 tags include `mushorts`. A web search found an unrelated tool named “Mushorts” for converting YouTube transcripts into Shorts; that is not evidence the tag is related to this video. Do not remove or replace it without creator / media context. Do not correct the intentional-looking title spelling without explicit evidence.
+- `MK1-yavSP3k` — Triple Baka conceptual 3D art film. Description names the Triple Baka source track by LamazeP, mentions Teto, Miku and Neru, and credits Blender 4.4.3 plus the `eli_lab` pipeline extension. This is a separate Teto/Miku/Neru work; **do not apply the Teto-only Miku-removal decisions from other videos**. Current tag list has only 7 tags after global channel-name cleanup. Review source / character / medium specificity before proposing a full list.
+- First-pass metadata examples already reviewed with no immediate edit recommended: Bogorodskoye, Vova Lilo mockumentary, Agonal Machines Afterparty, linearna zaležnosť, Taming the Serpent and Evocation Turtur. Preserve their detailed provenance / credits.
+
+## Next actions
+
+1. Continue N18.2 across experimental film, CGI, sound art, audiovisual performance and archive / historical works. Use fresh, deduplicated live inventory and identify only materially inaccurate or missing high-specificity terms.
+2. Review the Showreel proposal with the creator. Do not write until this exact list is explicitly approved.
+3. Review W, Trurly Fierndship and Triple Baka with content-aware caution. Do not guess from tags alone.
+4. Use Metricool and Windsor.ai as described above; keep their datasets distinct and cross-check where useful. No vidIQ.
+5. Update the N18.2 audit, change logs, README, milestone register and handoff on `main`.
+6. Keep N17.1's manual YouTube Studio Trends validation pending; N18.2 does not replace it.
