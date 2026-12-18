@@ -103,7 +103,7 @@ Preserve:
 
 ## 6. Recommended execution sequence
 
-1. **Creator decision:** approve or decline a description-only cleanup of the 15 legacy-footer records. The safe boundary is the old generic footer only; preserve all content-specific release / collaborator material.
+1. **Completed:** the creator approved and the assistant applied exact description-only footer cleanup to 12 of the 15 records. The other 3 would be left empty and remain held. See [execution log](2026-12-19-legacy-footer-cleanup-execution.md).
 2. Review `WZVXwfq9-GM` separately; do not bundle it into the 15-video payment-footer batch.
 3. Decide whether to expand `LqmzfxUYRPI` and `4iDHaZ6RXg4`; author context is needed.
 4. Decide whether to change `xpfjvoySHk8` category only from Comedy to Music.
@@ -122,6 +122,6 @@ All public changes remain approval-gated. For every approved write, reread the f
 
 ## 8. Exact footer-cleanup preview — 19 December 2026
 
-A per-video preview pass reread all 15 records at `2026-12-18T23:43:15Z` and tested removal beginning at the exact `Make yourself at home!` marker. Twelve descriptions retain meaningful content / release metadata after trimming and now have complete proposed replacement values in [legacy footer cleanup preview](2026-12-19-legacy-footer-cleanup-preview.md). Three records would become empty and are held for creator-authored copy or a deliberate delete decision: `zmMRJ03uvOI`, `kzXCImPNeTk`, `LKpVG9MCpA8`. The separate `WZVXwfq9-GM` contact footer is not included.
+A per-video preview pass reread all 15 records at `2026-12-18T23:43:15Z` and tested removal beginning at the exact `Make yourself at home!` marker. Twelve descriptions retained meaningful content / release metadata after trimming. The creator approved the exact full replacement set, and all 12 description-only writes are now applied and independently read-back verified. Their final exact values remain listed in [legacy footer cleanup preview](2026-12-19-legacy-footer-cleanup-preview.md); timestamps / quota are in [execution log](2026-12-19-legacy-footer-cleanup-execution.md). Three records would become empty and remain held for creator-authored copy or a deliberate delete decision: `zmMRJ03uvOI`, `kzXCImPNeTk`, `LKpVG9MCpA8`. The separate `WZVXwfq9-GM` contact footer is not included.
 
-The preview preserves the pre-footer content verbatim, including historical BAOS release data, label URLs, collaborators and the Muscarine instrument / source links. It is still **proposed only**; no YouTube description or category write was made. Exact category-only candidate `xpfjvoySHk8` Comedy → Music is included in the preview file's separate review section; `997vBAqNjm0` remains editorially held.
+Historical BAOS release data, label URLs, collaborator links and Muscarine instrument / source links were preserved. No category write was made. `xpfjvoySHk8` Comedy → Music remains a separate candidate; `997vBAqNjm0` remains editorially held.
