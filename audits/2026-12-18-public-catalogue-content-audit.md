@@ -63,7 +63,7 @@ The best next work is not a blanket rewrite. Prioritize clear factual correction
 - Description is generic: “It’s finally here! Watch the new music video on the channel.”
 - Tag set contains 31 phrases.
 
-**Recommendation:** add a concise description / direct route to the full release `K9z59T5WcG0`, accurately name the performer / voicebank and keep only relevant theme and format tags. Verify the precise credited voicebank naming before editing.
+**Applied on 2026-12-18:** the Short now has a bilingual description, direct link to `K9z59T5WcG0`, correct 友人 (Eugene) / UTAU attribution and 23 focused tags. See [content upgrade batch 03](changes/2026-12-18-content-upgrade-batch-03.md).
 
 **`指切りげんまん` Shorts**
 - `CLRwBV_G_l8` — 1,475 views, 15 seconds.
@@ -119,3 +119,9 @@ The connector's `video_has_captions` flag returned false for a number of short-f
 ## Approval boundary
 
 This report began as an observational audit. The three Shorts edits above were subsequently approved, applied and read-back verified. Remaining recommendations are not public edits until separately approved. **All thumbnails and cover artworks are supplied and managed by the channel owner; no cover generation, redesign, upload or replacement is part of this workflow.**
+
+
+## Subsequent content upgrades — 2026-12-18
+
+- [Content upgrade batch 03](changes/2026-12-18-content-upgrade-batch-03.md): `4VDlmj1DYJo` now links directly to the full `しあわせがこわい` release; `73vCFQFnsBs` now has a clearer Kasane Teto cooking-performance title, bilingual description, explicit music credit to えぬぃ and a reduced 21-tag set.
+- [Shorts navigation review](2026-12-18-shorts-navigation-review.md): native Related video assignments cannot be read or written by the connected connector. Six exact Short → full-video assignments are documented for manual Studio verification. A 30-day traffic baseline is also recorded.
