@@ -51,7 +51,7 @@ Current inventory: 202 classified videos (119 public, 44 unlisted, 39 private), 
 
 N09 is complete at the metadata level: all 47 high-tag public candidates were individually reviewed and all 13 approved tag updates (2 in batch 01, 8 in batch 02, 3 in batch 03) were read-back verified as exact full-list matches. Remaining media-dependent questions are not defects; they are carried into N13 and the archived review notes.
 
-N10 is active. The live inventory has 119 public videos, 55 without playlist membership and 13 established playlists. Review the 55 individually. Add only to an existing playlist that genuinely represents the work and provides a useful audience path. Do not create playlists simply to reduce the unplaced count or use Selected Works as a default catch-all. The first 11-video tranche contains 21 exact proposed additions, pending explicit creator approval. The full review is `audits/changes/2026-12-18-n10-playlist-coverage-review.md`.
+N10 is active. The live inventory has 119 public videos, 55 without playlist membership and 13 established playlists. Review the 55 individually. Add only to an existing playlist that genuinely represents the work and provides a useful audience path. Do not create playlists simply to reduce the unplaced count or use Selected Works as a default catch-all. The first 11-video tranche was explicitly approved and all 21 add calls returned success. Immediate read-back still returned old playlist memberships for all 11 videos, so final verification is pending. Do not replay any of the successful calls; see `audits/changes/2026-12-18-n10-playlist-coverage-review.md`. The full review is `audits/changes/2026-12-18-n10-playlist-coverage-review.md`.
 
 For each proposed tag change:
 1. Read the latest live tags.
@@ -60,6 +60,12 @@ For each proposed tag change:
 4. Apply only the approved update.
 5. Read back and verify the full tag list.
 6. Record the batch in `audits/changes/` and update the milestone register.
+
+
+
+### N10 — current execution checkpoint
+
+The creator approved the exact 21 additions in Batch 01. All 11 videos were validated as public and unplaced immediately before writing. All 21 playlist-add actions returned successful responses. The immediate catalogue read returned the old memberships for all 11 videos, so independent verification is still pending. Do not replay any successful add call merely because of the stale read. The full mapping and action log are in `audits/changes/2026-12-18-n10-playlist-coverage-review.md`.
 
 After N10, continue with N11 native Shorts Related video checks in YouTube Studio; N12 caption-track / lyric QA; N13 sparse descriptions and uncertain companion relationships; N14 rights / URL checks; N15 channel homepage; N16 measurement. Full definitions and boundaries are in the milestone register.
 
