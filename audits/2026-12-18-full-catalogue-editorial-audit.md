@@ -29,16 +29,16 @@ The review covered language and translation consistency; generic / inflated / re
 | All videos with empty descriptions | **22** — all unlisted / private |
 | Public descriptions under 100 characters | **13** |
 | Public videos in no detected playlist | **55 / 119** |
-| Public videos with 25 or more tags | **51 / 119** |
-| Public videos 60 seconds or shorter with no explicit YouTube watch link in the description | **12** |
+| Public videos with 25 or more tags | **47 / 119** |
+| Public videos 60 seconds or shorter with no explicit YouTube watch link in the description | **11** |
 | Public titles / descriptions containing Cyrillic | **17** |
-| Public descriptions matching at least one wording-pattern heuristic | **35** |
+| Public descriptions matching at least one wording-pattern heuristic | **31** |
 | Exact duplicate title groups | **4** |
 | Exact repeated-description groups | **7** |
 | YouTube URLs found in descriptions | **35** |
 | URL targets absent from this catalogue | **1** |
 
-The phrase-pattern count is a **manual-review signal, not an AI-authorship detector**. Words such as “memory”, “journey”, “explores”, “transformation”, “atmosphere” or “connection” can be appropriate in this archive. The supplied rubric explicitly warns against removing them mechanically.
+The phrase-pattern count is a **manual-review signal, not an AI-authorship detector**. Counts and candidate tables below were reconciled against the latest final catalogue read. Words such as “memory”, “journey”, “explores”, “transformation”, “atmosphere” or “connection” can be appropriate in this archive. The supplied rubric explicitly warns against removing them mechanically.
 
 ### Language and localization
 
@@ -191,16 +191,12 @@ Not resolved:
 51 public videos have 25 or more tags. Size alone is not a defect; the review looked for duplicated keywords, broad unrelated SEO blocks and tags that do not describe the named work.
 
 | Video ID | Title | Views | Tag count |
-|---|---|---:|---:|
 | `mGKYctn7TOo` | geztålt – Mudak — Experimental MV / Video Art \| Ilya Minin (Eli) | 1,583 | 26 |
 | `zHZmUDA9Yao` | nature (2019) — Experimental Video Art / Haiku Structure \| Ilya Minin (Eli) | 1,021 | 33 |
 | `yrhaxUmj_3A` | Kasane Teto - Fukkireta \| geztålt – 吹っ切れた | 845 | 38 |
 | `4Z-8Cek0qP4` | Evocation Turtur — The Great Turtle Summoning Ritual | 813 | 26 |
-| `LKpVG9MCpA8` | DVAR Was Drawn for the First Time! (DVAR БЫЛ ВПЕРВЫЕ НАРИСОВАН!) | 684 | 41 |
 | `qxnTJGDGPWc` | The Last Day of Kasane Teto — Experimental Animation \| Ilya Minin (Eli) | 608 | 27 |
-| `2fLbsIePb-U` | Kasane Teto - Dymohod \| geztålt (Official Video) | 473 | 38 |
 | `K9z59T5WcG0` | しあわせがこわい — I’m Afraid of Happiness \| Original UTAU feat. Eugene | 461 | 27 |
-| `yb2z2YfJYy8` | Khlopko's Uprising (Восстание Хлопка) | 388 | 46 |
 | `RgT3XGULiKA` | Man Depression — Ilya Minin & sasha e b \| Video Art | 310 | 25 |
 | `oEGjDnbaNYk` | Kasane Teto – Teto? (Official Video) | 294 | 39 |
 | `cKYk2ivIVfE` | elias adams -- estetish tape (single) | 289 | 40 |
@@ -218,7 +214,7 @@ Not resolved:
 | `wpBQbRItMnc` | 山は覚えている｜The Mountain Remembers — Experimental MV \| Ilya Minin (Eli) | 183 | 40 |
 | `ZmDWPp12Pak` | ELIAS ADAMS - 1nsects (Single) | 182 | 39 |
 | `_9U7qgEkcpA` | ELIAS ADAMS - Idiopathic (with age-dependent debut) | 175 | 39 |
-| `2hTLy8KKLQE` | 落ちる feat. 茜音イーライ・暁 (Official Video) | 166 | 29 |
+| `2hTLy8KKLQE` | 落ちる feat. 茜音イーライ・暁 (Short) | 166 | 29 |
 | `LqmzfxUYRPI` | Kasane Teto - Tetopocalypsis (Gallery Version) | 166 | 38 |
 | `sFDSXxvOOHw` | REBIRTH — Experimental CGI Film \| ELIAS ADAMS | 150 | 27 |
 | `cK57_pyetCY` | Kasane Teto - Fukkireta \| geztålt – 吹っ切れた \| Karaoke Version | 143 | 38 |
@@ -230,7 +226,6 @@ Not resolved:
 | `Z85lawGhz7c` | elias adams -- receiver (2019) | 90 | 35 |
 | `zLqJ2I8nlPg` | The Doshirak Thief 2 (Доширачный вор 2) | 87 | 49 |
 | `5YdNlRgHuuk` | W — Experimental Video Collage \| Ilya Minin (Eli) | 83 | 25 |
-| `GdSdsJz1VAc` | Micen — Breakfast (Завтрак) | 72 | 44 |
 | `m5F8hrWrmro` | elias adams -- m3adows (2018) | 69 | 48 |
 | `TJROlmgboT8` | だれかの声 (Someone's Voice) — feat. Akane Iirai (茜音イーライ) \| Original UTAU | 65 | 31 |
 | `O0JdFj6ZYUQ` | Fighting Postmodernism — A Surreal Journey \| Ilya Minin (Eli) | 62 | 25 |
@@ -257,10 +252,9 @@ Still requires contextual inspection:
 
 ### AI-style language and repetitive wording
 
-The phrase-pattern pass returned **35 public candidates**. This is not a claim that these descriptions were AI-generated.
+The reconciled phrase-pattern pass returned **31 public candidates**. This is not a claim that these descriptions were AI-generated.
 
 | Video ID | Title | Views | Wording that merits a human look |
-|---|---|---:|---|
 | `KpAnmELow2I` | Kagome Kagome — Iirai (UTAU) \| 20s Short | 2,219 | The full version explores the song’s circular melody and mysterious imagery through Iirai’s unusually deep bass voice. |
 | `zEs_ET6rTkk` | Kasane Teto — Mudak (Asshole) \| Experimental VocalSynth & Art Video | 1,893 | An experimental audiovisual exploration of identity, projection, and psychological distortion. |
 | `lVFrJuRRFgQ` | かごめかごめ — イーライ (Iirai) \| 20s Short | 1,031 | The full version explores the song’s circular melody and mysterious imagery through Iirai’s unusually deep bass voice. |
@@ -268,7 +262,6 @@ The phrase-pattern pass returned **35 public candidates**. This is not a claim t
 | `kUCLW8sF78U` | Showreel 2024 - Ilya Minin (Eli) | 683 |  🔺Experience in teaching and collaborations in computer-aided design, animation, and CG |
 | `qxnTJGDGPWc` | The Last Day of Kasane Teto — Experimental Animation \| Ilya Minin (Eli) | 608 | Through Kasane Teto's final journey, the film turns an iconic virtual character into a vessel for questions about connection, isolation, inner demons, suffering and trans |
 | `MK1-yavSP3k` | Triple Baka (LamazeP) \| Conceptual 3D Art Film by Ilya Minin | 544 | If you find yourself immersed, please like, comment, and share to support this creative journey. |
-| `2fLbsIePb-U` | Kasane Teto - Dymohod \| geztålt (Official Video) | 473 | "Dymohod" is not just a music video, but a statement about friendship, loyalty and the importance of appreciating loved ones, especially in difficult moments.  |
 | `K9z59T5WcG0` | しあわせがこわい — I’m Afraid of Happiness \| Original UTAU feat. Eugene | 461 | しあわせがこわい (I’m Afraid of Happiness) is an original UTAU song featuring 友人 (Eugene), an androgynous voicebank built from restored fragments, preserved phonemes, and heavily |
 | `4VDlmj1DYJo` | しあわせがこわい — I’m Afraid of Happiness \| UTAU feat. 友人 (Eugene) | 336 | “I’m Afraid of Happiness” is an original Japanese UTAU song featuring 友人 (Eugene), an androgynous voicebank built from restored fragments and heavily processed memory. |
 | `RgT3XGULiKA` | Man Depression — Ilya Minin & sasha e b \| Video Art | 310 | “Man Depression” (2022) is a video art work by Ilya Minin (Eli) and sasha e b about depression, emotional isolation, and the loss of connection with the world. / Rather t |
@@ -278,16 +271,13 @@ The phrase-pattern pass returned **35 public candidates**. This is not a claim t
 | `Z5YlhWNQC58` | かごめかごめ (Kagome Kagome) — イーライ (Iirai) \| UTAU / Experimental Music | 210 | Have you ever felt a voice penetrate your skin and touch not only your ears, but the deeper layers of your memory? / This work is part of the eli_lab exploration of Japan |
 | `ckv0rXGN2L0` | geztålt – Pjesma pro Ljubov (Official Video) | 200 | Love appears here as a delightful paradox: something deeply human that can feel simultaneously intimate and unreachable. Passion becomes routine, desire becomes uncertain |
 | `T4N2ELKcowI` | 子供の空 (Child's Sky) — Kasane Teto & Akane Iirai \| Original UTAU | 197 | The song moves through fragments of pain, voices, wind, fire, butterflies, white fingers, abandoned paths and a strange white trunk growing from a river. What begins as a |
-| `O6SqS3W7WIU` | geztålt – Story of One Temptation — Experimental Video Art \| Ilya Minin (Eli) | 197 | An experimental conceptual audiovisual work exploring liminal isolation, surreal narratives, and psychological atmosphere. |
 | `Bv-4aHjHbf0` | Kasane Teto's 2026 Manifesto \| Ilya Minin (Eli) | 193 | 0:00 — Intro & Atmosphere |
 | `wpBQbRItMnc` | 山は覚えている｜The Mountain Remembers — Experimental MV \| Ilya Minin (Eli) | 183 | 山は覚えている｜The Mountain Remembers is an experimental audiovisual work created from a journey through Mount Fuji, the Fuji Five Lakes, Aokigahara, and Lake Saiko. / The film  |
-| `5xEy5C2iNIY` | Industrial Sanitation and Occupational Hygiene — Experimental Video Art / Collage | 173 | To see the dynamics and spirituality of industrial sanitation and occupational hygiene, to understand the theme and realize the connection between industrial sanitation a |
 | `HSd6hCtQogI` | Performative Agonal Machines at Lachesis, Moscow 05.02.2023 | 171 | The concluding fragments of Agonal Machines at Lachesis Club, Moscow, on 5 February 2023. |
 | `sFDSXxvOOHw` | REBIRTH — Experimental CGI Film \| ELIAS ADAMS | 150 | “REBIRTH” is a visual exploration of the cycle of transformation. Through abstract forms and digital aesthetics, the work immerses the viewer in the destruction of an old |
 | `wvOA4AV6ytU` | linearna zaležnosť — Sound Art & CG Videoart \| Ilya Minin (Eli) | 110 | Understanding the concept of linear dependency allows sound artists to craft immersive experiences by controlling the progression, development, and interplay of sounds to |
 | `OcFF8Med9fQ` | 二十歳 (In Her 20-s) — Original UTAU / Experimental Video Art \| Ilya Minin (Eli) | 96 | The piece moves through fragments of hospitals, ambulances, two moons, medication, red throats, silence and a girl who has become impossible to reach. Rather than telling |
 | `InpJyuAuIyM` | Taming the Serpent — Live at Winzavod, 2022 \| Performance Art | 85 | The performance explores the boundary between the physical and the digital through movement, interaction, and the architecture of Winzavod’s “underground world.” The spac |
-| `5YdNlRgHuuk` | W — Experimental Video Collage \| Ilya Minin (Eli) | 83 | If you find yourself immersed, please like, comment, and share to support this creative journey. |
 | `YavJ8I_g74I` | Agonal Machines Afterparty — Lachesis, Moscow (2023) | 81 | Fragments: |
 | `TJROlmgboT8` | だれかの声 (Someone's Voice) — feat. Akane Iirai (茜音イーライ) \| Original UTAU | 65 | The song explores the quiet moment when your thoughts stop feeling like your own — when overthinking makes words lose their shape, your reflection begins to feel slightly |
 | `xM8jVXDDoa8` | RAVD Tower (Floor 211) — Surreal Video Art \| Ilya Minin (Eli) | 63 | A conceptual audiovisual gathering set on the 211th floor of RAVD Tower. A surreal journey through late-night dialogue, atmospheric urban liminality, and existential frag |
