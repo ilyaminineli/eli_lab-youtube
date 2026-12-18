@@ -475,7 +475,7 @@ The source-song title and album can be named accurately. Do not add instrumentat
 | Collaborator spellings | No additional collaborators or roles were confirmed in this submission. Do not infer credits from historical tags. |
 | Cross-links | The `Sergaj` relationship to the other upload still needs version / destination confirmation. No new links have been inserted into the drafts. |
 | Intentionally obscure / possibly hidden work | `4 июля 2022 г.` is a candidate for an unlisted / private decision. Current visibility remains unchanged pending explicit instruction. |
-| Titles | Preserve original titles and historical identities for now. Any title normalization is a separate proposal requiring review. |
+| Titles | Original work names and historical identities remain binding. See section 13 for the proposed N02 title replacements awaiting exact approval. |
 
 ## 11. N02 review and publishing gate
 
@@ -497,3 +497,35 @@ Before any public write:
 ## 12. Visibility update — 4 июля 2022 г.
 
 On 2026-12-18 the creator explicitly approved changing SzK9wA1_RqU from public to unlisted. The connector write returned success. An immediate read still showed a stale public value; a later read returned unlisted. The title and empty description were left unchanged, as were tags, category (Comedy), playlist, captions and thumbnail. The video was not made private or deleted. Exact execution record: [N02 corridor visibility update](changes/2026-12-18-n02-corridor-unlisted.md).
+
+
+---
+
+## 13. N02 YouTube title proposals — pending exact approval
+
+The creator clarified that “update all names in YouTube” means the **video title fields for the eight N02 legacy videos**, not the channel name or every upload on the channel.
+
+The following titles are editorial proposals based on the creator-confirmed context. **None has been written to YouTube.** The date-only corridor title is intentionally retained as an archive marker rather than replaced with an invented work title.
+
+| Video ID | Current YouTube title | Proposed title | Rationale |
+| --- | --- | --- | --- |
+| `a-ml9PY4dRg` | `Never meme #meme #mushorts` | `geztålt — Never (Unreleased Music Video)` | Removes Shorts / meme hashtags from the title and identifies the track / project. “Unreleased” reflects the creator’s note; exact fragment status remains unknown. |
+| `SzK9wA1_RqU` | `4 июля 2022 г.` | **Keep unchanged:** `4 июля 2022 г.` | It is unlisted and functions as a date-based archive label. The corridor description is optional; do not invent a more formal title. |
+| `xpfjvoySHk8` | `sergaj #meme #mushorts` | `geztålt — Sergaj (Music Video)` | Correctly identifies the work as a geztålt music video and removes generic hashtags. |
+| `6I0punPLvZE` | `Убить Нози` | `Убить Нози — Experimental Video Art` | Keeps the original Russian title while identifying the work type without turning DVAR connotations into an authorship credit. |
+| `oNOWJwHAuuo` | `elias adams - coryx tetraque` | `ELIAS ADAMS — coryx tetraque (Max/MSP Oscilloscope Video)` | Preserves period-correct artist styling and adds the confirmed visual technique. |
+| `5Zc2ybLKIzE` | `Bored of #contemporaryart` | `Bored of Contemporary Art` | Preserves the ironic title while removing hashtag formatting. |
+| `JchqmZXJ6vQ` | `Баронъ — Experimental Film / Digital Folklore | Ilya Minin (Eli)` | `Баронъ — Unfinished Video Art / Digital Folklore | Ilya Minin (Eli)` | Adds the creator-confirmed unfinished status while retaining the existing title language and creator attribution. |
+| `wPzSisEuKkY` | `Depeche Mode cover` | `Depeche Mode — A Pain That I'm Used To (Cover)` | Uses the creator-confirmed song title and makes the cover format explicit. The upload’s restriction status still needs Studio verification. |
+
+### Title batch constraints
+
+- Preserve original Japanese / Russian work titles and historical artist aliases.
+- Keep `geztålt` in its preferred lowercase styling.
+- Do not add performer, camera, sound, animation or production credits unless confirmed.
+- Do not use tags as a substitute for a title.
+- Do not change video descriptions, tags, playlists, privacy, captions, thumbnails or other settings as part of a title-only batch.
+- The corridor video remains unlisted; its title is proposed to stay unchanged.
+- Apply only after the creator approves this exact title table (or supplies corrections).
+
+**Status:** seven proposed title edits; one title intentionally unchanged; zero N02 title changes applied to YouTube.
