@@ -134,3 +134,10 @@ Record the Studio audience-interest level, Top searches / breakout results, sele
 - YouTube — [Aokigahara video by Exploring With Angelo, 2026-12-06](https://www.youtube.com/watch?v=FhNlQ5axRPE)
 - Rambler — [Кто такие офники и при чём здесь футбол, 2026-07-06](https://news.rambler.ua/otnosheniya/56701452-kto-takie-ofniki-pochemu-ih-vse-boyatsya-i-pri-chem-zdes-futbol/)
 - Memepedia — [На забив: term and cultural context](https://memepedia.ru/na-zabiv/)
+
+
+## Follow-up access check — 18 December 2026
+
+N17.1's first-party validation remains **open**. The available Windsor.ai YouTube connector fields do not include Studio Trends audience-interest levels, Top searches or breakout cards. Its `traffic_source_detail` is channel-wide Analytics search-term detail and is not a substitute for the channel-tailored Trends panel. Metricool's connected YouTube analytics does not expose the requested Studio UI data either. The logged-in YouTube Studio interface was not accessible through the available integrations in this session.
+
+No tag changes are recommended or made from this access check. To complete the outstanding validation, provide screenshots or transcribed values for the four query groups in the existing “Next verification needed” section, including country / language, date range, audience-interest level, Top searches and breakout results. Full access limitation and continuation details: [N18.2 media-access and N17.1 Studio Trends checkpoint](changes/2026-12-18-n18-2-media-access-and-n17-1-studio-trends-check.md).
