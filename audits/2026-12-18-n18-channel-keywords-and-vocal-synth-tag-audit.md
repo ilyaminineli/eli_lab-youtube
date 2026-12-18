@@ -4,7 +4,7 @@
 **Channel:** ELI LAB / @elilab (channel title returned by connector: `エリさん`)  
 **Repository:** `ilyaminineli/eli_lab-youtube`  
 **Branch:** `main`  
-**Status:** first-pass live metadata inventory and Vocal Synth taxonomy audit complete. Channel keywords still need a Studio-side baseline read. **No YouTube metadata changes were made.**
+**Status:** first-pass live metadata inventory and Vocal Synth taxonomy audit complete. Channel Keywords and Upload defaults baselines captured from creator screenshots; two separate proposals are ready for review. **No YouTube settings or video metadata changes were made.**
 
 ## Executive result
 
@@ -42,32 +42,94 @@ Across the 119 public videos:
 
 These are counts of existing tags across videos, not search-volume, impressions, view attribution, or ranking metrics. YouTube Analytics does not attribute views to individual tags.
 
-## 2. Channel-keyword proposal
+## 2. Channel keywords — screenshot baseline and proposal
 
-### What the live connector can and cannot read
+### Verified current baseline
 
-The connector exposes the channel title and channel description, but no channel-keywords field and no channel-keyword write action. It is therefore not possible to establish the exact current Keywords value through this integration. Do not replace an unknown baseline.
-
-YouTube Studio's current path is **Settings → Channel → Basic info → Keywords**. The official YouTube Data API documents the corresponding `brandingSettings.channel.keywords` property as a space-separated list, with quotation marks around multi-word phrases and a maximum total length of 500 characters. The connector used for this audit does not expose that property.
-
-### Candidate replacement — draft only
-
-The following is a proposed stable identity / practice vocabulary, not an approved replacement. It is **403 characters**, leaving room for a small number of confirmed archival aliases if needed.
+The creator supplied a screenshot of **Settings → Channel → Basic info → Keywords**. It shows these 13 current keywords and a Studio counter of **254/500**:
 
 ```text
-"ELI LAB" eli_lab "Ilya Minin" "Ilya Minin Eli" "Eli Minin" "ELIAS ADAMS" エリさん イリヤミニン "experimental film" "video art" "audiovisual art" "digital art" "experimental animation" CGI "computer graphics" "sound art" "experimental music" "electronic music" "vocal synthesis" "vocal synth" UTAU Vocaloid "Synthesizer V" VoiSona "field recordings" "performance art" folklore "digital mythology" "multimedia art"
+Ilya Minin
+eli_lab
+digital art
+experimental animation
+sound design
+multimedia art
+avant-garde animation
+contemporary digital artist
+audiovisual art
+computer graphics art
+abstract video art
+creative animation
+experimental sound art
 ```
 
-The set is deliberately balanced. It identifies the creator and archive, covers the principal media, and represents vocal synthesis as one important practice without implying that every upload is a Vocaloid video.
+This closes the previous baseline gap. The channel-level settings are now directly observed rather than inferred from the connected integration.
 
-**Not included yet:**
-- `Cakelink`: appears in 23 public video tag sets, but its role as a durable channel-level alias rather than a legacy identity attached to older works needs confirmation.
-- Individual voicebank / character names such as Kasane Teto, Akane Iirai, SPIDER, Eugene, Hatsune Miku or Kaai Yuki: these are video / series-level entities, not stable channel keywords.
-- Individual song titles, meme names, producers and current trend phrases: keep them on relevant uploads only.
+### Proposed revised channel keywords — draft only
 
-Do not paste the draft over the current value until the exact existing Keywords field has been captured and compared. The draft can then be shortened, extended or left unchanged.
+The revised proposal preserves the strongest current terms and adds stable identity aliases, media / discipline coverage, and the actual vocal-synthesis platforms represented in the archive. It removes two broad overlapping terms—`creative animation` and `avant-garde animation`—because `experimental animation` is already present and is a closer description of the practice.
 
-## 3. Video-tag taxonomy
+**Serialized length: 465 / 500 characters** using YouTube's documented space-separated format with quotation marks around multi-word phrases.
+
+```text
+"Ilya Minin" eli_lab "digital art" "experimental animation" "sound design" "multimedia art" "contemporary digital artist" "audiovisual art" "computer graphics art" "abstract video art" "experimental sound art" "ELI LAB" "Ilya Minin Eli" "Eli Minin" "ELIAS ADAMS" エリさん イリヤミニン "experimental film" "sound art" "experimental music" "electronic music" "vocal synth" UTAU Vocaloid "Synthesizer V" VoiSona "field recordings" "performance art" folklore "digital mythology"
+```
+
+**Preserved current terms:** `Ilya Minin`, `eli_lab`, `digital art`, `experimental animation`, `sound design`, `multimedia art`, `contemporary digital artist`, `audiovisual art`, `computer graphics art`, `abstract video art`, `experimental sound art`.
+
+**Removed from current set in this proposal:** `creative animation`, `avant-garde animation`. These are not inherently inaccurate, but add less distinct meaning beside `experimental animation`.
+
+**New terms:** `ELI LAB`, `Ilya Minin Eli`, `Eli Minin`, `ELIAS ADAMS`, `エリさん`, `イリヤミニン`, `experimental film`, `sound art`, `experimental music`, `electronic music`, `vocal synth`, `UTAU`, `Vocaloid`, `Synthesizer V`, `VoiSona`, `field recordings`, `performance art`, `folklore`, `digital mythology`.
+
+The additions reflect the channel description and the actual catalogue, rather than copying the supplied competitor tag list. Individual voicebank and character names remain video-level terms.
+
+**Not included:** `Cakelink` remains a possible archival alias, but should not be elevated to a channel keyword without confirming its role as a current, durable channel identity. Individual characters such as Kasane Teto, Akane Iirai, SPIDER, Eugene, Hatsune Miku or Kaai Yuki should remain video / series terms.
+
+YouTube's Data API documents `brandingSettings.channel.keywords` as a space-separated list, with quotation marks around multi-word keywords and a 500-character maximum. The connector still does not expose this field or a write action; the screenshots are the baseline source. No settings were edited.
+
+## 3. Upload defaults — separate baseline and proposal
+
+### Verified current baseline
+
+The second supplied screenshot is **Settings → Upload defaults → Basic info → Tags**, not the channel Keywords field. It shows 18 default tags and a Studio counter of **353/500**:
+
+```text
+Ilya Minin
+Eli
+eli_lab
+digital art
+computer graphics art
+experimental animation
+sound design art
+multimedia art
+contemporary digital artist
+avant-garde animation
+abstract video art
+audiovisual performance
+experimental visuals
+CG animation art
+digital soundscape
+art and animation
+creative animation
+experimental sound art
+```
+
+These are defaults for future web uploads through YouTube's browser upload flow. They do not retroactively modify existing videos, and YouTube says defaults do not apply to uploads made through mobile apps or video editors.
+
+### Proposed upload-default tag set — draft only
+
+Because ELI LAB uploads span music, UTAU, animation, experimental film, sound art, archive documents and other forms, default tags should avoid assigning a genre or medium to every new upload. The recommended baseline is identity-only:
+
+```text
+Ilya Minin, Eli, eli_lab, ELI LAB, Ilya Minin Eli
+```
+
+This keeps the creator / channel identity consistent while leaving all descriptive tags to the individual video. Remove `digital art`, `experimental animation`, `sound design art`, `multimedia art`, `avant-garde animation`, `abstract video art`, `audiovisual performance`, `experimental visuals`, `CG animation art`, `digital soundscape`, `art and animation` and `experimental sound art` from the default template—not from existing videos. Those terms can still be used on any upload where they fit.
+
+This is an operational recommendation, not an applied change. The creator should still check the tags after each upload and add the specific engine, voicebank, language, collaborator, source / song and medium as appropriate.
+
+## 4. Video-tag taxonomy
 
 Use the following distinction when reviewing or proposing complete tag lists:
 
@@ -84,7 +146,7 @@ Use the following distinction when reviewing or proposing complete tag lists:
 
 A single upload may legitimately combine several of these layers. For example, a Kasane Teto work can also be UTAU, Synthesizer V or Voice Changer depending on the actual production. The singer's character name does not by itself identify the synthesis engine.
 
-## 4. Review findings from the supplied competitor vocabulary
+## 5. Review findings from the supplied competitor vocabulary
 
 ### Terms already represented in the channel
 
@@ -108,7 +170,7 @@ These are **candidate terms only when the specific upload has the relevant conne
 - Add subtitle-related wording only when the target video actually has the relevant published subtitle track. The integration's caption-availability boolean does not establish language, timing, or whether a track is human-authored.
 - `ボカロ` may be worth testing for a genuinely relevant Japanese vocal-synth upload, but it should not be applied across all UTAU, SynthV and VoiSona work without evidence and a fit check.
 
-## 5. Record-level fit-check queue
+## 6. Record-level fit-check queue
 
 The live read reveals several items to resolve before proposing any public tag edits.
 
@@ -122,7 +184,7 @@ The live read reveals several items to resolve before proposing any public tag e
 
 This queue is not a write proposal. Each eventual tag change must include the exact current and complete proposed replacement list, followed by separate creator approval.
 
-## 6. Research limitations and rules
+## 7. Research limitations and rules
 
 - No per-tag views or tag-attributed discovery data is available. Tag frequency across uploads is not demand.
 - The current connector exposes video tags and channel description but not channel Keywords. It also cannot update channel Keywords.
@@ -140,11 +202,12 @@ This queue is not a write proposal. Each eventual tag change must include the ex
 - YouTube Culture & Trends Report — *In Search of Mainstream*, pp. 4–6: visibility, comprehension and participation are distinct cultural signals; niche communities can matter without becoming mainstream.
 - YouTube Culture & Trends Report — *Top Lists of the Year 2026*, p. 14: the Japan Top Lists are a country-specific snapshot, not video-tag search-volume evidence.
 
-## 7. Next actions
+## 8. Next actions
 
-1. Capture the exact current Keywords value from YouTube Studio → Settings → Channel → Basic info. Compare it against the 403-character draft; do not overwrite an unknown baseline.
-2. Resolve the four media / spelling fit checks in Section 5.
-3. Build exact, per-video full-list proposals only where the content supports a meaningful correction. Obtain approval for each public change before any write.
-4. Later, review the same architecture for experimental film, CGI, sound art, performance and archive / historical works—without forcing all of them into one taxonomy.
+1. Review and approve or revise the 465-character channel Keywords proposal against the captured 254/500 baseline.
+2. Review and approve or revise the identity-only Upload defaults proposal against the captured 353/500 baseline.
+3. Resolve the four media / spelling fit checks in Section 6.
+4. Build exact, per-video full-list proposals only where the content supports a meaningful correction. Obtain approval for each public change before any write.
+5. Later, review the same architecture for experimental film, CGI, sound art, performance and archive / historical works—without forcing all of them into one taxonomy.
 
-**No YouTube metadata was changed in N18.1.**
+**No YouTube settings, upload defaults or video metadata were changed in N18.1.**
