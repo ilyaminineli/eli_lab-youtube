@@ -207,13 +207,13 @@ N09 follows the project purpose: help viewers find the actual work while preserv
 
 ### N10 — playlist coverage and archive navigation
 
-**Status:** active; Batch 01 complete and independently verified (21/21 exact additions across 11 public videos). Batch 02 exact proposal prepared (40 additions across 27 videos), awaiting creator approval; no Batch 02 YouTube writes have been made. One candidate remains intentionally deferred pending direct media review.
+**Status:** paused after Batch 01 complete and independently verified (21/21 exact additions across 11 public videos). Batch 02 exact proposal (40 additions across 27 videos) is parked at creator direction; no Batch 02 YouTube writes have been made. One candidate remains intentionally deferred pending direct media review. Current priority has moved to N17 recent-upload SEO.
 
 Pre-write baseline: 119 unique public videos, 237 connector rows, 55 videos without playlist membership, and 13 existing playlists. All 11 Batch 01 videos were re-read immediately before writing; each remained public and all target memberships were absent.
 
 - **Batch 01:** 21/21 approved add actions returned success responses and 21/21 exact memberships were confirmed by the playlist-centric read. [Full proposal and execution log](changes/2026-12-18-n10-playlist-coverage-review.md).
 - **Batch 02 proposal:** [Exact proposal](changes/2026-12-18-n10-playlist-coverage-review-batch-02-proposal.md) contains 40 exact additions across 27 of the 28 follow-up candidates. The remaining candidate, Happy birthday, Hatsune Miku! (sVuzaGUlmkY), stays unplaced until the media confirms a vocal-synth pathway.
-- **Approval gate:** Batch 02 is proposed only. No YouTube playlist changes are authorized or made. If approved, re-read all 27 videos for public status and all 40 target memberships immediately before writing.
+- **Approval gate:** Batch 02 is parked, proposed only. No YouTube playlist changes are authorized or made. If later resumed, re-read all 27 videos for public status and all 40 target memberships immediately before writing.
 - **Hold:** 16 additional records remain unplaced pending stronger content, provenance or format context.
 - No existing playlist memberships were removed and no new playlists were created.
 - From the pre-write 55 unplaced videos, 11 are now placed by Batch 01; the 44 still unplaced comprise 28 Batch 02 candidates and 16 held records. If all 40 proposed Batch 02 additions are approved and applied, 17 would remain intentionally unplaced: one deferred candidate plus the 16 held records. Do not force placement where no existing playlist accurately fits.
@@ -300,6 +300,18 @@ The connected integration cannot read or write channel homepage sections. Apply 
 - Keep sample size and reporting window explicit. Do not attribute a change in views to metadata without an appropriate comparison.
 - Do not use thumbnail impressions / CTR if the connected connector does not return them.
 
+
+### N17 — recent-upload SEO and metadata quality
+
+**Status:** active; first read-only review and exact proposal prepared. Creator approval is required before any public metadata update.
+
+- Primary source: the 2026-12-18 creator export snapshot (119 public records). The 15 newest uploads in the snapshot date from 2026-09-01 to 2026-11-13.
+- The majority of that cohort is already covered by verified metadata batches; do not repeat those changes. The exact review identifies the remaining candidates and preserves completed work.
+- **N17 Batch 01 proposal:** three records — `LhG2-rGY2eY` (Ain't No Sunshine / Kasane Teto), `wpBQbRItMnc` (The Mountain Remembers), and `jAOHy_f2_mw` (ZABIVER CITY). Exact full tag sets and the one proposed description-lead edit are in [the recent-upload SEO review](2026-12-18-new-upload-seo-review.md). No title changes are proposed.
+- No N17 platform changes have been made. Before any approved write, re-read each exact record and full current tag set. The connector's recent metadata response was partial; do not infer absence from a missing row.
+- Focus title, first description lines, credits / provenance and useful links before tags. Tags are supporting metadata, not a count target. Preserve captions, human translations, artwork and the character of each work.
+- N10 Batch 02 remains parked. No playlist write is part of N17.
+
 ## 6. Verification and handoff protocol
 
 For every new YouTube change:
@@ -314,4 +326,4 @@ For every new YouTube change:
 
 For analytics, call `get_fields` before `get_data`; use exact returned field IDs. Connector rows may repeat per playlist membership, so deduplicate by video ID for video-level counts while preserving playlist memberships separately.
 
-The next chat should begin by reading this register, the linked full-catalogue audit and the creator CSV snapshot, then proceed with **N09 — contextual tag relevance audit**. Do not re-run already completed YouTube edits.
+The next chat should begin by reading this register, [N17 recent-upload SEO review](2026-12-18-new-upload-seo-review.md), the full-catalogue editorial audit and the creator CSV snapshot. Continue **N17 — recent-upload SEO and metadata quality**. Do not re-run completed N01–N10 updates or resume parked N10 Batch 02 without a new instruction.
