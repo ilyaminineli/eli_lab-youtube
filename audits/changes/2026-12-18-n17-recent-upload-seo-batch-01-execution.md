@@ -188,7 +188,7 @@ The revised candidates are below 450 characters and, for the Japanese-heavy Moun
 
 ## Next step
 
-Request renewed approval only for the two revised complete tag lists above. If approved, re-read both exact current tag lists immediately before one write per video, apply only the revised tags, and verify the final full lists. No further changes to ZABIVER CITY's description are needed; its approved opening sentence is already read-back verified.
+At this stage of the original rejection, renewed approval was the required next action. That approval was subsequently obtained; the final execution and read-back verification are documented below. No further changes to ZABIVER CITY's description were needed; its approved opening sentence was already read-back verified.
 
 
 ## Post-approval execution — revised tag replacements
