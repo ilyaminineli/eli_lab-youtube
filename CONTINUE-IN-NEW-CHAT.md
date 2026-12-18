@@ -53,22 +53,16 @@ N09 is complete at the metadata level: all 47 high-tag public candidates were in
 
 N10 Batch 01 is complete and independently verified: 21/21 playlist additions across 11 videos. N10 Batch 02 (40 proposed adds across 27 videos) is parked at the creator's direction; do not execute it or consume the potential 2,000 quota units while N17 is active.
 
-N17 is now the active priority. The first metadata batch is partially complete:
-- `LhG2-rGY2eY`: 19-tag replacement applied and read-back verified.
-- `jAOHy_f2_mw`: approved first description sentence applied and read-back verified; title and tags unchanged.
-- `wpBQbRItMnc` tag update and `jAOHy_f2_mw` tag update were rejected with HTTP 400 invalid-video-keywords errors. Do not replay these requests.
+N17 Batch 01 is complete and all approved metadata updates are applied and read-back verified:
+- `LhG2-rGY2eY`: 19-tag replacement applied / verified.
+- `wpBQbRItMnc`: revised 33-tag replacement applied / verified.
+- `jAOHy_f2_mw`: approved opening-description sentence and revised 26-tag replacement applied / verified.
 
-The shorter replacement tag sets (33 tags / 371 characters for The Mountain Remembers; 26 tags / 433 characters for ZABIVER CITY) are documented in `audits/2026-12-18-new-upload-seo-review.md` and require renewed creator approval. The exact execution log is `audits/changes/2026-12-18-n17-recent-upload-seo-batch-01-execution.md`.
+The two original longer tag writes were rejected; after the creator approved shorter replacement sets, each was applied once and verified. Do not replay successful writes. The exact execution log is `audits/changes/2026-12-18-n17-recent-upload-seo-batch-01-execution.md`.
 
-Read `audits/2026-12-18-new-upload-seo-review.md` for the complete cohort, exact proposed replacement tag lists and approval gate. **N17 has partial public metadata updates:** the cover's approved tags and the ZABIVER opening description are applied and read-back verified. The shorter Mountain Remembers and ZABIVER tag proposals are not approved or applied yet. The connector's recent metadata responses were partial; re-read exact current records and full tag sets before any new approved write.
+**Next active task: N17.1 — Organic Tag Demand & Trend Validation.** The applied tag sets have not yet been evaluated for search demand, trend direction or competition. Read `audits/2026-12-18-new-upload-seo-review.md` and its N17.1 protocol. Compare YouTube Studio Trends, Google Trends with YouTube Search selected, and TubeBuddy Keyword Explorer / Search Explorer estimates; inspect competing results and preserve source date, geography, language and confidence. Do not claim per-tag views or virality; use channel-level Search traffic evidence only where available. No further public metadata change until a measured report and separate exact approval exist.
 
-For each proposed tag change:
-1. Read the latest live tags.
-2. Show the entire proposed replacement list and explain removals.
-3. Obtain approval for the exact change.
-4. Apply only the approved update.
-5. Read back and verify the full tag list.
-6. Record the batch in `audits/changes/` and update the milestone register.
+Ahrefs is not part of the chosen workflow; the creator reports its integration did not work well. Paid-ad optimisation is outside the project's goal. N10 Batch 02 remains parked. Preserve creator-authored subtitles / translations and creator-owned cover artwork.
 
 
 
