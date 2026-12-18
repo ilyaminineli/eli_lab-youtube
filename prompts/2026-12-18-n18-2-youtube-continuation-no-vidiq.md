@@ -276,8 +276,13 @@ Current connector caption flags: Teto false, Mountain true, ZABIVER true. The AP
 Read `audits/changes/2026-12-18-public-playlist-coverage-review.md`. The current public membership read (2026-12-18T19:58:51) finds 44 of 119 public videos unplaylisted, down from the old 55; 11 previous candidates now have placements. Current full list and semantic shortlist are in the report. High-confidence placement candidates: nature (2019) → Video Art / Experimental Film; Evocation Turtur → Performance / Installation; Triple Baka → Video Art / Experimental Film + CGI / 3D / Computer Art; Kuleshov Effect and Kill Nozi → Video Art / Experimental Film; coryx tetraque → Sound Art / Experimental Audio; REBIRTH → Video Art + CGI; W → Video Art; Miku birthday tribute → Music / UTAU / Vocal Synth. None applied; exact playlist/video pairs require creator approval. No changes to titles/descriptions/tags/categories in this pass. Current channel About is coherent and should remain. Creator handles subtitles and covers personally; do not request/attempt captions or thumbnails. Preserve N18.2; N10 Batch 02 stays parked; exclude vidIQ.
 
 
-## No-screenshot continuation — playlist and Shorts companion links
+## Latest continuation checkpoint — 19 December 2026
 
-Read `audits/changes/2026-12-18-shorts-companion-link-recheck.md` and `audits/changes/2026-12-18-public-playlist-coverage-review.md`. Current public playlist audit is 44 / 119 unassigned; 11 of the previous 55 are now placed. Semantic recommendations are documented but none have been approved / applied. Two strong Shorts companion description links are proposed but not written: `_fpZ53gjZJ0` → `73vCFQFnsBs`, and `oEGjDnbaNYk` → `dMIQJYp796A`. Sergaj and Serval candidate pairs remain held. No public write was made.
+Read [Shorts companion-link execution](../audits/changes/2026-12-19-shorts-companion-links-execution.md) and [companion-link recheck](../audits/changes/2026-12-18-shorts-companion-link-recheck.md). The two approved description-only additions are complete and independently read-back verified:
 
-The creator handles subtitle tracks and covers personally. Remove caption and thumbnail work from the assistant queue. Preserve N18.2, the already verified Teto Video Art cross-placement and all other completed edits. N10 Batch 02 remains parked. Continue excluding vidIQ.
+- `_fpZ53gjZJ0` → `73vCFQFnsBs`: `Full performance: https://www.youtube.com/watch?v=73vCFQFnsBs`.
+- `oEGjDnbaNYk` → `dMIQJYp796A`: `Full music video: https://www.youtube.com/watch?v=dMIQJYp796A`.
+
+Both writes used immediate per-video pre-write reads and independent post-write reads. Only the description field changed; original text and credits are preserved. Total YouTube API quota: 100 units. Do not repeat the writes.
+
+The playlist-placement shortlist remains separately approval-gated and untouched. Sergaj remains held for creator confirmation; Serval remains unlinked. The creator handles subtitle tracks and covers; do not request or attempt caption / thumbnail work. Preserve completed N18.2 and the verified Teto Video Art playlist cross-placement. N10 Batch 02 remains parked. Always use Windsor.ai / Metricool as appropriate; never use vidIQ. Stay on `main`.
