@@ -60,9 +60,11 @@ N17 Batch 01 is complete and all approved metadata updates are applied and read-
 
 The two original longer tag writes were rejected; after the creator approved shorter replacement sets, each was applied once and verified. Do not replay successful writes. The exact execution log is `audits/changes/2026-12-18-n17-recent-upload-seo-batch-01-execution.md`.
 
-**Next active task: N17.1 — Free Organic Tag Demand & Trend Validation.** The applied tag sets have not yet been evaluated for search demand, trend direction or competition. Read `audits/2026-12-18-new-upload-seo-review.md` and its N17.1 protocol. Use YouTube Studio Trends, YouTube autocomplete, Google Trends and manual search-result review only; no TubeBuddy, vidIQ, Ahrefs, paid subscription or extension is required. Record source date, geography, language, time window, competition and confidence. Do not claim per-tag views or virality; use channel-level Search traffic evidence only where available. No public metadata change until a measured report and separate exact creator approval exist.
+**N17.1 first-pass audit is complete:** see `audits/2026-12-18-n17-1-free-tag-demand-audit.md`. The current 19 / 33 / 26 tag sets remain unchanged; no further public metadata changes are recommended from the public evidence gathered. Kasane Teto has the clearest current topic momentum; Mount Fuji is a crowded travel query; Aokigahara attention skews to haunted-forest / exploration content; ZABIVER's slang terms lack reliable public YouTube volume data in this pass.
 
-Future titles, descriptions and tags will be presented for individual approval before publishing. Paid-ad optimisation is outside the project's goal. N10 Batch 02 remains parked. Preserve creator-authored subtitles / translations and creator-owned cover artwork.
+**Next:** finish first-party validation in the creator's YouTube Studio → Analytics → Trends for the query groups in the audit. Windsor.ai's connected trial exposes only 30 days: the Teto cover returned 1 YouTube Search view in 2026-11-18–2026-12-18; Mountain and ZABIVER returned no Search rows. The 90-day analytics pull was blocked by the trial history limit. Do not infer per-tag attribution or call any tag viral from these small samples.
+
+Use free tools only: YouTube Studio Trends, autocomplete, Google Trends and manual YouTube results. No TubeBuddy, vidIQ, Ahrefs, paid extension or paid SEO plugin. Any future title / description / tag change requires an exact proposal and individual creator approval. N10 Batch 02 remains parked. Preserve creator-authored subtitles / translations and creator-owned cover artwork.
 
 
 
