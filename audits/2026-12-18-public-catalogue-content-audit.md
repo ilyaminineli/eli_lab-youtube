@@ -7,7 +7,7 @@
 **Unique video IDs:** 29  
 **Why rows exceed videos:** the connector can return one row per playlist membership. The audit deduplicated by video ID for per-video findings.
 
-**No public metadata or settings were changed during this audit.** Thumbnail / cover artwork is creator-owned and explicitly out of scope.
+**Changes after audit:** the three approved Shorts metadata records described below were updated on 2026-12-18 and read-back verified. Thumbnail / cover artwork is creator-owned and explicitly out of scope. See [Shorts metadata batch execution record](changes/2026-12-18-shorts-metadata-batch.md).
 
 ## Executive summary
 
@@ -17,7 +17,7 @@ The best next work is not a blanket rewrite. Prioritize clear factual correction
 
 ## Priority findings
 
-### P0 — factual metadata correction
+### P0 — factual metadata correction — resolved 2026-12-18
 
 **`さよならもなく` Shorts**
 - `J6QFkuIf070` — 376 views, 16 seconds.
@@ -26,7 +26,7 @@ The best next work is not a blanket rewrite. Prioritize clear factual correction
 - The full song uses `知声 (Chis-A) — VoiSona`; these platform terms are inaccurate for this release.
 - Their descriptions have a generic opening and say to watch the full video, but do not include a direct full-video URL in the retrieved description.
 
-**Recommendation:** remove the inaccurate platform labels, use a focused tag set aligned with the full release, preserve both Japanese / English song naming, and add a direct path to `rVqvWdMbQkU` (or use the relevant Shorts related-video feature if it is available in Studio). Keep the Shorts titles distinct only if the clips have materially different hooks; otherwise use a consistent naming system with a differentiating subtitle / excerpt label.
+**Applied:** removed the inaccurate platform labels, replaced tags with focused Chis-A / VoiSona terms, created distinct Japanese-first and English-first titles, and added direct links to `rVqvWdMbQkU` in both descriptions.
 
 ### P1 — missing description / weak content context
 
@@ -52,7 +52,7 @@ The best next work is not a blanket rewrite. Prioritize clear factual correction
 - Description is only: “It’s finally here! Watch the new music video on the channel.”
 - 31 tags returned.
 
-**Recommendation:** replace the generic description with a concise Japanese / English hook and direct full-video pathway to `yKywhBjlUKI`. Remove hashtags from the title and retain only accurate tags relevant to SPIDER, UTAU / CVVC, the song and its mood. The long-form companion already has a much richer description, so align the Short with that existing source rather than rewriting the story.
+**Applied:** removed title hashtags, rewrote the description in Japanese and English, linked directly to `yKywhBjlUKI`, and reduced the tag set to focused SPIDER / UTAU / CVVC / song terms.
 
 **`しあわせがこわい` Short — `4VDlmj1DYJo`**
 - 336 views, 29 seconds.
@@ -105,8 +105,8 @@ The connector's `video_has_captions` flag returned false for a number of short-f
 
 ## Recommended execution order
 
-1. Fix factual platform labels on the two Chis-A Shorts.
-2. Improve SPIDER and Yubikiri Shorts' routes to their corresponding full videos.
+1. Review the post-update performance of the two Chis-A Shorts and SPIDER Short; verify Shorts related-video links in Studio if available.
+2. Inspect the two Yubikiri Shorts and add a direct route to `8JsnPTdw2Gk` where appropriate.
 3. Write metadata for `Is this the real love?` and `Happy birthday, Miku!` only after identifying the exact source work / credits.
 4. Refine the `しあわせがこわい` Short and the Teto cooking video description / tags.
 5. Review playlist memberships and captions for the selected group.
@@ -114,4 +114,4 @@ The connector's `video_has_captions` flag returned false for a number of short-f
 
 ## Approval boundary
 
-This report is observational. It contains recommendations, not public edits. Before applying each batch, confirm the exact video IDs and fields. **All thumbnails and cover artworks are supplied and managed by the channel owner; no cover generation, redesign, upload or replacement is part of this workflow.**
+This report began as an observational audit. The three Shorts edits above were subsequently approved, applied and read-back verified. Remaining recommendations are not public edits until separately approved. **All thumbnails and cover artworks are supplied and managed by the channel owner; no cover generation, redesign, upload or replacement is part of this workflow.**
