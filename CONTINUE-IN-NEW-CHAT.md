@@ -63,4 +63,4 @@ For each proposed tag change:
 
 After N10, continue with N11 native Shorts Related video checks in YouTube Studio; N12 caption-track / lyric QA; N13 sparse descriptions and uncertain companion relationships; N14 rights / URL checks; N15 channel homepage; N16 measurement. Full definitions and boundaries are in the milestone register.
 
-Do not reapply N01–N08. Begin by inspecting current repository state and then continue N09 without asking the creator to repeat known context.
+Do not reapply N01–N09. Begin by inspecting current `main` state and continue N10. Preserve the project purpose above; do not ask the creator to repeat already documented context.
