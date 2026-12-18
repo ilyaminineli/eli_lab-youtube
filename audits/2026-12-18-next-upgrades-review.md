@@ -22,7 +22,7 @@ The new memberships mirror the existing thematic grouping of each full work; the
 
 Native YouTube Shorts “Related video” assignments remain a separate Studio-only step. The connected integration cannot read or write that property. Recommended destinations remain recorded in [the Shorts navigation review](2026-12-18-shorts-navigation-review.md). Verify those six assignments manually in YouTube Studio → Content → Short → Related video. YouTube requires advanced feature access and a public or unlisted destination: https://support.google.com/youtube/answer/14075157
 
-## 2. Captions and localization — availability checked, content not yet audited
+## 2. Captions — availability inventory complete; track inspection blocked
 
 The connected YouTube data reports a caption-availability flag, but does not expose track language, caption text, timestamps, or the distinction between manually uploaded and automatically generated tracks.
 
@@ -126,13 +126,13 @@ The exact before/after record is in [October vocal-synth Shorts metadata batch 0
 
 The live YouTube catalogue was rechecked on 2026-12-18. Eight videos had empty descriptions; seven remain public and the creator-approved corridor video (SzK9wA1_RqU) has since been changed to unlisted and read back. The creator supplied initial context for all eight entries on 2026-12-18, and first-pass factual description drafts are now recorded in the [N02 creator context worksheet](2026-12-18-empty-description-context-worksheet.md).
 
-The drafts preserve unresolved credits, dates, source relationships and rights status instead of filling them by inference. The corridor upload is flagged for a visibility decision; the Depeche Mode cover is flagged for Studio restriction review; and the Sergaj version relationship remains unresolved. The only N02 platform change so far is the creator-approved visibility change of SzK9wA1_RqU from public to unlisted; it was subsequently read back. The creator subsequently approved all seven proposed title changes and authorized descriptions / tags for all eight records. All eight update calls returned success; current connector read-back remains cached and shows old values, so fresh verification is outstanding. Exact submitted values: [N02 legacy metadata batch](changes/2026-12-18-n02-legacy-metadata-batch.md).
+The drafts preserve unresolved credits, dates, source relationships and rights status instead of filling them by inference. The corridor upload is flagged for a visibility decision; the Depeche Mode cover is flagged for Studio restriction review; and the Sergaj version relationship remains unresolved. The only N02 platform change so far is the creator-approved visibility change of SzK9wA1_RqU from public to unlisted; it was subsequently read back. The creator subsequently approved all seven title changes and authorized descriptions / tags for all eight records. All eight update calls returned success, and a later filtered read returned the submitted values for all eight. N02 is now read-back verified. Exact values: [N02 legacy metadata batch](changes/2026-12-18-n02-legacy-metadata-batch.md).
 
 ## Next sequence
 
-1. N02 — obtain fresh read-back of the eight submitted metadata updates when connector data refresh is available; then resolve the Sergaj companion-video link and inspect the Depeche Mode restriction in Studio.
-2. N03 — use the [caption availability inventory](2026-12-18-caption-availability-inventory.md) to inspect actual Studio tracks or compare exported SRT / VTT files. The connector exposes only a boolean availability flag.
-3. N04 — review the [legacy destination link audit](2026-12-18-legacy-link-audit.md). It identifies 20 public videos with legacy URL patterns, while separately retaining 4 unlisted and 22 private historical records.
+1. N02 — metadata is read-back verified. Remaining independent checks: determine whether the two Sergaj uploads are alternate cuts / companion versions; inspect the Depeche Mode copyright / restriction notice in Studio.
+2. N03 — caption availability inventory is complete, but actual track languages, provenance, text and sync cannot be inspected through the current connector. Use Studio exports or creator-supplied SRT / VTT.
+3. N04 — the approved two-line cleanup is complete: 14 public descriptions updated and read-back verified. The full catalogue scan found 49 records (22 public, 5 unlisted, 22 private); only the 14 public descriptions containing both confirmed targets were edited.
 4. Apply the proposed homepage section order in YouTube Studio and manually verify the six native Shorts Related video assignments.
 
 No thumbnail or cover work is part of these upgrades.
@@ -144,9 +144,45 @@ A catalogue read returned 202 unique videos: 36 report captions available and 16
 
 ## 8. N04 — legacy destination link audit prepared
 
-A current scan identified 46 records with legacy social / service URL patterns: 20 public, 4 unlisted and 22 private. The 20 public candidates and destination categories are listed in [legacy destination link audit](2026-12-18-legacy-link-audit.md). Google+ is confirmed obsolete; Yandex Passport /profile is an account-management route rather than proof of a public creator profile. VK, Facebook and Galactikka destinations remain unverified. No public descriptions were changed.
+A full-catalogue scan identified 49 records with legacy/social destination patterns: 22 public, 5 unlisted and 22 private. The 14 public descriptions containing both confirmed obsolete URLs have been edited and read-back verified. Other VK, Facebook and Galactikka routes remain unverified and untouched. See [legacy destination link audit](2026-12-18-legacy-link-audit.md).
 
 
 ## 9. N02 — legacy metadata requests submitted
 
 The creator approved the seven proposed title changes and authorized descriptions / tags for all eight N02 videos. All eight YouTube metadata update calls returned success. The subsequent catalogue read remained stale and returned old values; the current plan cannot force-refresh the connector cache. Exact submitted values and verification caveat are in [N02 legacy metadata batch](changes/2026-12-18-n02-legacy-metadata-batch.md). No fresh read-back is claimed yet.
+
+
+## 10. English metadata localization — public catalogue pass
+
+The creator requested English translations wherever Russian descriptive prose appeared in video titles or descriptions. A scan identified 45 public videos with Cyrillic in those fields. Their public-facing Russian prose was translated into English, including work statements, performance credits, artist descriptions, archive boilerplate and lyric text. Where a Russian title is part of the work's identity, the English translation was paired with the original name rather than erasing it. Artist names, group names, canonical release identifiers, and Russian slang terms retained as glossary terms were preserved. The unlisted corridor title was translated to `4 July 2022` while retaining its date-archive meaning.
+
+The catalogue read-back returned all 45 targeted public records. Remaining Cyrillic instances are original work names, collaborator / artist names, the stylized release code `R11Я`, and Russian source terms explicitly paired with English meanings—not untranslated descriptive paragraphs.
+
+Exact record: [English localization batch](changes/2026-12-18-english-localization-batch.md).
+
+## 11. N05 — five Shorts improved and playlisted
+
+Five public Shorts with placeholder descriptions or weak metadata were upgraded:
+- `oo4p0jtRk9c` — Get Hit Below, Synthesizer V, 8 seconds → `i-LO9ksv9MQ`
+- `ciWH5ykUfW8` — Get Hit Below, Synthesizer V, 10 seconds → `i-LO9ksv9MQ`
+- `j9xO-KKy3uU` — Get Hit Below, VoiceChanger, 8 seconds → `rXnb3Y-orC8`
+- `KpAnmELow2I` — Kagome Kagome, Iirai, 20 seconds → `Z5YlhWNQC58`
+- `lVFrJuRRFgQ` — Japanese-first Kagome Kagome, Iirai, 20 seconds → `Z5YlhWNQC58`
+
+Titles distinguish versions and duration; descriptions now identify the excerpt, the correct full-video destination, and known credits. The unrelated VTuber keyword set was removed from the SynthV Short. All five metadata updates were read-back verified. All five are in `Shorts / Micro Works`; each also mirrors only the relevant thematic playlists of its corresponding full video. Playlist read-back confirms the expected memberships.
+
+Exact record: [N05 Shorts enrichment batch](changes/2026-12-18-n05-shorts-enrichment-batch.md).
+
+## 12. N06 — full-version tag cleanup
+
+The full VoiceChanger version of `Get Hit Below` (`rXnb3Y-orC8`, 1,165 lifetime views at the current catalogue snapshot) contained a large unrelated tag block for VTuber channels and other vocal-synth works. A focused replacement tag set was submitted, limited to the actual track, performer, VoiceChanger method, project, creator and audiovisual technique. Title, description, lyrics, credits, category, visibility, playlists and thumbnail were not changed.
+
+The write action was accepted. The immediate read-back still returned a preceding tag-set value, so this correction is recorded as **write accepted, final read-back pending**, not fully verified. See [N06 tag cleanup](changes/2026-12-18-n06-get-hit-below-tags.md).
+
+## Next substantive video pass
+
+Prioritize videos where a concrete metadata issue is visible in the source:
+1. Inspect duplicate / alternate Get Hit Below uploads and distinguish original, SynthV, VoiceChanger and teaser variants without collapsing distinct edits.
+2. Review remaining high-view Shorts with placeholder descriptions or irrelevant keyword sets.
+3. Audit playlist pathways and native Shorts Related video settings in Studio.
+4. Keep thumbnails and cover artworks creator-owned; no generated or modified covers in this work.
