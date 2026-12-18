@@ -79,7 +79,7 @@ data/
 - Thumbnail artwork is creator-owned and outside assistant scope.
 - Next work: observe metadata performance, verify caption language / localization and review video navigation elements where tools allow.
 
-Approved metadata and playlist work is documented across N01–N08 and the earlier Shorts / localization batches. The current source of truth is the [2026-12-18 milestone register and continuation handoff](audits/2026-12-18-milestone-register-and-handoff.md), which reconciles the completed YouTube writes, read-back evidence, remaining Studio-only work and the next milestone sequence. The creator's 119-row export snapshot is preserved at [data/snapshots/2026-12-18-eli-lab-channel-export.csv](data/snapshots/2026-12-18-eli-lab-channel-export.csv). Use [CONTINUE-IN-NEW-CHAT.md](CONTINUE-IN-NEW-CHAT.md) to resume in another chat.
+Approved metadata and playlist work is documented across N01–N10 and the earlier Shorts / localization batches. N09 is metadata-level complete (13/13 approved tag updates verified); N10 Batch 01's 21 playlist-add actions have returned success, with independent membership read-back pending. The current source of truth is the [2026-12-18 milestone register and continuation handoff](audits/2026-12-18-milestone-register-and-handoff.md), which reconciles the completed YouTube writes, read-back evidence, remaining Studio-only work and the next milestone sequence. The creator's 119-row export snapshot is preserved at [data/snapshots/2026-12-18-eli-lab-channel-export.csv](data/snapshots/2026-12-18-eli-lab-channel-export.csv). Use [CONTINUE-IN-NEW-CHAT.md](CONTINUE-IN-NEW-CHAT.md) to resume in another chat.
 
 See [EXP-001](experiments/2026/EXP-001-sayonara-mo-naku/README.md).
 
