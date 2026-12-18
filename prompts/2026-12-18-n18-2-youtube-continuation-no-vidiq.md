@@ -286,3 +286,18 @@ Read [Shorts companion-link execution](../audits/changes/2026-12-19-shorts-compa
 Both writes used immediate per-video pre-write reads and independent post-write reads. Only the description field changed; original text and credits are preserved. Total YouTube API quota: 100 units. Do not repeat the writes.
 
 The playlist-placement shortlist remains separately approval-gated and untouched. Sergaj remains held for creator confirmation; Serval remains unlinked. The creator handles subtitle tracks and covers; do not request or attempt caption / thumbnail work. Preserve completed N18.2 and the verified Teto Video Art playlist cross-placement. N10 Batch 02 remains parked. Always use Windsor.ai / Metricool as appropriate; never use vidIQ. Stay on `main`.
+
+
+## Latest continuation checkpoint — older public catalogue metadata screen (19 December 2026)
+
+Read `audits/changes/2026-12-19-legacy-catalogue-metadata-screen.md`. The connector snapshot marker was `2026-12-18T23:40:42Z` and returned 202 records: 119 public, 44 unlisted, 39 private. Findings are restricted to public items. No screenshots or source media inspected; no YouTube writes.
+
+- 15 public videos contain a legacy generic promotional / payment footer. Proposed cleanup removes only this generic footer and preserves work-specific description text, label and release metadata, historical label links, collaborator credits and provenance. This batch is NOT approved for public edits yet.
+- `WZVXwfq9-GM` has a distinct smaller legacy contact / social footer without payment reference; handle separately.
+- Explicit placeholder candidates: `LqmzfxUYRPI` and `4iDHaZ6RXg4`; author context needed, do not write invented descriptions.
+- High-confidence category-only proposal: `xpfjvoySHk8` Comedy → Music (Sergaj music video; longer counterpart is Music). Not applied.
+- Medium-confidence `997vBAqNjm0` Comedy vs Film & Animation; leave for creator editorial judgment.
+
+Before any public edit, secure approval for the exact video / field / complete replacement set. Immediately reread each affected video's current full description or category before its write; edit one video at a time; independent read-back; never replay a successful write because a first read was stale. Do not modify historical ELIAS ADAMS identity, label-era metadata, collaborator/source links or deliberately poetic short descriptions by default.
+
+The two approved Shorts description links are already applied and verified; do not repeat them. The playlist shortlist remains separately approval-gated. Keep all N18.2 and N17 completed work. Creator handles subtitles and covers; do not ask for or attempt screenshot / caption / thumbnail work. N10 Batch 02 remains parked. Use Windsor.ai / Metricool as appropriate; never use vidIQ. Stay on `main`.
