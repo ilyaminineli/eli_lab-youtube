@@ -193,3 +193,8 @@ Read [N17 YouTube action summary](`audits/changes/2026-12-18-n17-youtube-action-
 - ZABIVER CITY: 26 tags, Film & Animation, `ELIAS ADAMS Archive` only, captions flag true. Preserve English-facing metadata and original Russian cultural vocabulary; do not target the Russian-speaking Vocaloid community. Verify actual English / Japanese subtitle tracks.
 
 Recent Studio source data: Search 40.5% of views, playlists 40.0% of watch time. This supports careful playlist navigation but does not prove a specific addition will increase views. N10 Batch 02 stays parked. No YouTube write was made. N17.1 still needs separate English / Japanese per-query Trends cards. N18.2 remains complete.
+
+
+### Latest N17 playlist action — Teto cross-placement applied
+
+Creator approved one additional playlist placement for `LhG2-rGY2eY` (Ain't No Sunshine / Kasane Teto). The write succeeded; independent per-video read-back confirms both `Video Art / Experimental Film` and the existing `Music / UTAU / Vocal Synth` memberships. No other fields or memberships changed. Exact pre-write / read-back times and playlist item ID: [execution log](audits/changes/2026-12-18-n17-teto-video-art-playlist-add-execution.md). This one-off action does not reactivate N10 Batch 02. Next: check Teto's captions in Studio (connector flag false), verify the published subtitle languages on The Mountain Remembers and ZABIVER, and continue separate English / Japanese Studio Trends cards. Preserve N18.2.
