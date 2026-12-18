@@ -90,7 +90,7 @@ This removes generic genre / medium tags from the default template. Add those se
 
 **Application limitation:** the connected Windsor.ai YouTube integration has no Channel Keywords or Upload defaults write action. Both settings proposals are approved but remain unsaved; the creator must paste them manually into the respective Studio settings screens.
 
-**Kagamine Rin correction:** the creator confirmed `Kagamine Rin`, not `Kagarime Rin`. One update call for `2fLbsIePb-U` changed the description's two occurrences and replaced the full tag list with `Kagamine Rin`; the action returned success. The following connector read-back still returned the old description and tags, so persistence is **unverified**. Do not replay the write; confirm the live record in Studio or with an independent fresh read first.
+**Kagamine Rin correction:** the creator confirmed that the correct spelling is `Kagamine Rin`. One update call for `2fLbsIePb-U` changed the description's two occurrences and replaced the full tag list with `Kagamine Rin`; the action returned success. The following connector read-back still returned the old description and tags, so persistence is **unverified**. Do not replay the write; confirm the live record in Studio or with an independent fresh read first.
 
 Three video-level fit checks remain: `DoYyGbaN1tE` (UTAU video carrying a Vocaloid tag), `oEGjDnbaNYk` (Teto video with Miku / Vocaloid tags), and `LqmzfxUYRPI` (Teto / Miku references). Inspect the media before changing them.
 
