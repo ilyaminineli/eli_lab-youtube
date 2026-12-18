@@ -209,3 +209,12 @@ Metricool remains connected. Its independent evolution query returned 30 rows / 
 2. Showreel tags are complete. Consider the separate `Music` category only as an independent review requiring explicit approval.
 3. Use Metricool and Windsor.ai only where their datasets add independent value; keep the datasets distinct. Never use vidIQ.
 4. Keep N17.1's manual YouTube Studio Trends validation pending; N18.2 does not replace it.
+
+
+## Latest continuation checkpoint — 18 December 2026
+
+Read `audits/changes/2026-12-18-n18-2-media-access-and-n17-1-studio-trends-check.md` before acting. The fresh per-video read for W / Trurly Fierndship / Triple Baka returned at `2026-12-18T17:56:21`; all three remain public and report no captions. The direct watch pages were inaccessible in that session, so media verification is still blocked. Do not claim visual inspection or use thumbnails as a substitute. Obtain playable source media / short excerpts or creator-supplied timestamped stills plus production notes.
+
+W's fresh tag count is 22 (not 23 in the older cached note) and its description explicitly cites `web.archive.org`; inspect how the source material is used before proposing tags. Trurly's `mushorts` and `karacal` remain unexplained; preserve title spelling. Triple Baka's description explicitly confirms Blender 4.4.3 and LamazeP source music, but whether Teto / Miku / Neru are visually depicted and whether the soundtrack merits the existing `Triple Baka Cover` term remain unverified. Keep separate from Teto-only uploads.
+
+N17.1's Studio Trends validation remains open. Neither Windsor.ai's connected fields nor Metricool exposes the logged-in Studio Trends cards. Request screenshots / transcribed values for the query groups in the N17.1 audit, including country / language, date window, audience-interest level, Top searches and breakout terms. Do not substitute channel-wide Analytics search terms. No YouTube writes are authorized by this checkpoint. Continue to exclude vidIQ.
