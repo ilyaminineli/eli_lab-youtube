@@ -5,7 +5,7 @@
 **Repository:** `ilyaminineli/eli_lab-youtube`  
 **Branch:** `main`  
 **YouTube account reference:** `220317`  
-**Status:** live inventory and 55-record metadata review complete; exact Batch 01 proposal awaits creator approval; no playlist writes issued.
+**Status:** live inventory and 55-record metadata review complete; creator-approved Batch 01 submitted (21/21 successful write responses); final membership verification pending because the immediate read-back returned stale pre-write memberships.
 
 ## Why this milestone exists
 
@@ -65,7 +65,7 @@ All 55 unplaced video IDs were queried directly. Each returned as public and cur
 | `DoYyGbaN1tE` | `二十歳 (In Her 20-s) — Akane Iirai (UTAU) \| Short` | Shorts / Micro Works (`PLK-ILTz1XT-w`); Sketches / Experiments (`PLbbmYzBQYasE`); Video Art / Experimental Film (`PLLDIWztQf_Co`); Music / UTAU / Vocal Synth (`PLdqz7NYK4oF4`) | 4 | Mirrors the exact three thematic playlists of its confirmed full version `OcFF8Med9fQ`, plus the Shorts collection. |
 | `5Zc2ybLKIzE` | `Bored of Contemporary Art` | Shorts / Micro Works (`PLK-ILTz1XT-w`) | 1 | 28-second ironic micro-work; this playlist already contains short-form works beyond a strict Shorts-only format. |
 
-**Total: 21 additions across 11 videos.** The proposed membership set does not add anything to Selected Works or to an unrelated thematic playlist.
+**Total: 21 additions across 11 videos.** The approved membership set does not add anything to Selected Works or to an unrelated thematic playlist.
 
 ### Companion relationship checks
 
@@ -137,15 +137,15 @@ No playlist add is proposed for these records in this pass.
 
 ## Execution protocol and approval gate
 
-The exact Batch 01 list above is a proposal only. **No playlist additions have been made.**
+The exact Batch 01 list above was approved and submitted. All 21 add actions returned success responses. The subsequent read-back still showed the pre-write memberships, so the additions are **submitted but not yet independently verified**; see the execution record below.
 
 Every add operation costs 50 units of YouTube API quota; 21 additions would use 1,050 units. Before applying an approved batch:
 
 1. Re-read the exact video and its current playlist memberships.
 2. Confirm it is still public and the proposed playlist is still absent.
-3. Obtain approval for the exact video-to-playlist map.
-4. Submit each approved add once; do not retry a successful action just to test it.
-5. Read back memberships and verify all 21 expected additions.
+3. The creator approved the exact video-to-playlist map.
+4. All 21 approved adds were submitted once and returned success responses; see the execution record below.
+5. The immediate read-back returned stale pre-write memberships; obtain a genuinely fresh read before declaring completion. Do not retry successful calls merely to test them.
 6. Record exact results in this file and the milestone register.
 
 Do not remove existing memberships in N10. Do not create new playlists merely to place more videos. A video may properly remain unplaced when no existing playlist is an accurate fit.
@@ -159,3 +159,35 @@ Do not remove existing memberships in N10. Do not create new playlists merely to
 - **N15:** apply and verify channel homepage navigation in Studio.
 - **N16:** measure discovery and viewer pathways with accurate reporting windows and sample-size caveats.
 
+
+
+## Execution record — creator-approved Batch 01
+
+**Approval:** explicit creator approval received for the exact 21 additions across the 11 videos listed above.
+
+**Pre-write validation:** all 11 target videos were re-read immediately before writing; all remained public and all 21 target playlist memberships were absent. No unrelated playlist was modified.
+
+**Write actions:** 21/21 add actions returned successful responses from the connected YouTube integration (account `220317`). The calls were submitted once each.
+
+| Video ID | Approved playlist additions | Write responses |
+|---|---|---:|
+| `_fpZ53gjZJ0` | Shorts / Micro Works | 1/1 success |
+| `f6sq_xcMmpQ` | Shorts / Micro Works; Music / UTAU / Vocal Synth | 2/2 success |
+| `a-ml9PY4dRg` | Shorts / Micro Works; geztålt | 2/2 success |
+| `pqX2p3AFLTM` | Shorts / Micro Works | 1/1 success |
+| `ypP4UKUWvpw` | Shorts / Micro Works | 1/1 success |
+| `oEGjDnbaNYk` | Shorts / Micro Works | 1/1 success |
+| `xpfjvoySHk8` | Shorts / Micro Works; geztålt | 2/2 success |
+| `cigN6qriaNU` | Shorts / Micro Works; Video Art / Experimental Film; Music / UTAU / Vocal Synth | 3/3 success |
+| `2hTLy8KKLQE` | Shorts / Micro Works; Video Art / Experimental Film; Music / UTAU / Vocal Synth | 3/3 success |
+| `DoYyGbaN1tE` | Shorts / Micro Works; Sketches / Experiments; Video Art / Experimental Film; Music / UTAU / Vocal Synth | 4/4 success |
+| `5Zc2ybLKIzE` | Shorts / Micro Works | 1/1 success |
+| **Total** | **21 exact additions** | **21/21 success** |
+
+**Immediate read-back:** the subsequent catalogue query returned all 11 videos but still showed their pre-write playlist memberships; none of the 21 additions was visible in that read. The connector did not provide a useful cache-age value. This is therefore **not yet independently verified**; the read-back does not establish that the writes failed.
+
+**Replay policy:** do not replay any of the 21 successful add calls merely because the immediate read-back is stale. A repeated add could spend another 50 quota units per request. Verify through a genuinely fresh YouTube catalogue read or YouTube Studio first. If a fresh read proves an individual approved membership is absent, reconcile only that specific membership before considering any further write.
+
+No existing playlist memberships were removed. No new playlists were created. No titles, descriptions, tags, categories, privacy settings, captions, thumbnails or artwork were changed.
+
+**Status:** 21/21 add actions submitted successfully; 0/21 immediately visible in the stale read-back; final membership verification pending.
