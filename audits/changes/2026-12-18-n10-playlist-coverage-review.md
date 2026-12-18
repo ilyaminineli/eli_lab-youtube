@@ -5,7 +5,7 @@
 **Repository:** `ilyaminineli/eli_lab-youtube`  
 **Branch:** `main`  
 **YouTube account reference:** `220317`  
-**Status:** Batch 01 applied and verified: 21/21 successful write responses and 21/21 exact memberships confirmed by an independent playlist-centric read. The initial video-centric response was stale; no writes were replayed. Batch 02 exact proposal prepared: 40 additions across 27 videos; awaiting creator approval, with no Batch 02 writes.
+**Status:** Batch 01 applied and verified: 21/21 successful write responses and 21/21 exact memberships confirmed by an independent playlist-centric read. The initial video-centric response was stale; no writes were replayed. Batch 02 exact proposal (40 additions across 27 videos) is parked at creator direction; no Batch 02 writes.
 
 ## Why this milestone exists
 
@@ -197,3 +197,8 @@ The 21 successful add calls used 1,050 YouTube API quota units at 50 units per a
 ## Batch 02 proposal checkpoint
 
 The exact Batch 02 proposal is documented in [2026-12-18-n10-playlist-coverage-review-batch-02-proposal.md](2026-12-18-n10-playlist-coverage-review-batch-02-proposal.md). Current candidate membership read: 28/28 returned with no playlist membership. Proposed scope: 40 adds across 27 videos; one of the 28 candidates is deliberately deferred. Approval remains pending. Revalidate current public status and every target membership immediately before any future write.
+
+
+## Priority change — 2026-12-18
+
+The creator has redirected active work toward recent-upload SEO and metadata improvements in N17. N10 Batch 02 remains documented for possible later resumption but is not the current execution queue. Do not spend its potential 2,000 quota units unless the creator explicitly returns to playlist coverage.
