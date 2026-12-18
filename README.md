@@ -4,6 +4,16 @@ A versioned research and optimization workspace for the eli_lab YouTube channel.
 
 This repository tracks video content, metadata, discoverability, channel navigation, analytics, audience behavior and controlled publishing experiments. **All cover artwork and thumbnail design are owned by the channel creator.** This workspace does not generate, edit or replace thumbnails.
 
+## Project purpose — why this work exists
+
+ELI LAB is an artist-led, multidisciplinary practice and a living archive, not a single-genre SEO channel. The purpose of this work is to make each piece easier to find, understand and enter, then create honest routes between related works, versions, projects, collaborators, places, techniques and periods of the practice.
+
+Discoverability is useful when it helps the right audience encounter the actual work. It must not turn the work into generic keyword bait, flatten distinct media into one genre, rewrite the artist's voice, or erase historical context. Metadata, playlists and channel navigation are an index into the practice—not a substitute for the work itself.
+
+Protect the things that make the archive meaningful: canonical titles and aliases; Japanese, Russian and other source-language forms; collaborators and credits; dates, provenance and archive identifiers; genuine influences and cultural references; deliberate poetic language and fictional worlds; experimental methods and unfinished states. Where context is not known, leave it unresolved instead of inventing an answer.
+
+The creator owns artistic judgement, visual identity and every cover / thumbnail. This workspace supports the research, metadata, structure, navigation and measurement around the work. Growth is a useful outcome, but not the governing purpose: optimize for accurate discovery, meaningful audience pathways and a coherent record of the practice.
+
 ## Working split
 
 ### Channel creator owns
