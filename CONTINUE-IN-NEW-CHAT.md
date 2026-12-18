@@ -92,9 +92,9 @@ This removes generic genre / medium tags from the default template. The creator 
 
 **Kagamine Rin correction:** the creator confirmed that the correct spelling is `Kagamine Rin`. The description's two occurrences and full tag list have now been read back with `Kagamine Rin`; the correction is applied and verified.
 
-`DoYyGbaN1tE` is now corrected: its inaccurate `Vocaloid` tag was removed while the other 14 tags were preserved, and a non-aggregated read-back confirmed the new 14-tag set. Two Teto/Miku cases remain held: `oEGjDnbaNYk` and `LqmzfxUYRPI`. The Fukkireta original / karaoke pair also remains held for source / media review.
+`DoYyGbaN1tE` is corrected: its inaccurate `Vocaloid` tag was removed while the other 14 tags were preserved, and a non-aggregated read-back confirmed 14 tags. The creator clarified that `oEGjDnbaNYk` (Teto?) and `LqmzfxUYRPI` (Tetopocalypsis Gallery Version) each feature Kasane Teto only, with no Miku. Removed 12 Miku / Teto-and-Miku / Triple Baka references from each complete tag set; preserved the other 27 and 25 tags respectively. Fresh reads confirm both sets have no Miku or Triple Baka terms. Execution log: `audits/changes/2026-12-18-n18-teto-only-metadata-corrections.md`. The Fukkireta original / karaoke pair remains held for source / media review.
 
-The two completed corrections are documented in `audits/changes/2026-12-18-n18-video-metadata-corrections.md`. Do not repeat successful writes. Any new video tag replacement still requires a complete exact list and approval.
+The four completed video corrections are documented in `audits/changes/2026-12-18-n18-video-metadata-corrections.md` and `audits/changes/2026-12-18-n18-teto-only-metadata-corrections.md`. Do not repeat successful writes. Any new video tag replacement still requires a complete exact list and approval.
 
 
 ### N10 — parked execution checkpoint
