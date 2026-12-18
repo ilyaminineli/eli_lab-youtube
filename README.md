@@ -111,3 +111,6 @@ See [EXP-001](experiments/2026/EXP-001-sayonara-mo-naku/README.md).
 
 
 **N17 YouTube action summary:** no title, description, tag or category changes are recommended for the three N17.1 videos. The Teto cover is a candidate for one additional `Video Art / Experimental Film` playlist placement and requires a Studio Subtitles check (connector reports no captions); The Mountain Remembers already has five relevant playlists; ZABIVER remains correctly indexed in ELIAS ADAMS Archive and should not be shifted toward a Russian-language target audience. No YouTube writes were made. See [N17 YouTube action summary](audits/changes/2026-12-18-n17-youtube-action-summary.md). N17.1's English / Japanese Studio Trends validation remains open.
+
+
+**N17 approved playlist action:** Ain't No Sunshine / Kasane Teto (`LhG2-rGY2eY`) was added to `Video Art / Experimental Film` after explicit approval. Independent read-back confirms it remains in `Music / UTAU / Vocal Synth` as well. No other field or playlist changed. See [execution log](audits/changes/2026-12-18-n17-teto-video-art-playlist-add-execution.md). N10 Batch 02 remains parked; N17.1 Studio Trends / subtitles validation remains open.
