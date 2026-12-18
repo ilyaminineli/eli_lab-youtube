@@ -207,18 +207,17 @@ N09 follows the project purpose: help viewers find the actual work while preserv
 
 ### N10 — playlist coverage and archive navigation
 
-**Status:** active; first 21-add batch across 11 public videos was approved and submitted successfully (21/21 write responses). The immediate catalogue read still returned old memberships, so independent verification remains pending. No add calls are to be replayed merely to test the connector.
+**Status:** active; Batch 01 complete and independently verified (21/21 exact additions across 11 public videos). The initial video-centric read was stale; an independent playlist-centric read filtered to the five destination playlists returned all 21 approved video-to-playlist pairs. No writes were replayed.
 
-Live pre-write baseline: 119 unique public videos, 237 connector rows, 55 videos with no playlist membership, 13 existing playlists. All 11 candidate videos were re-read immediately before writing; each was public and all 21 target memberships were absent.
+Pre-write baseline: 119 unique public videos, 237 connector rows, 55 videos without playlist membership, and 13 existing playlists. All 11 Batch 01 videos were re-read immediately before writing; each remained public and all target memberships were absent.
 
-- **Batch 01:** 21/21 approved add actions returned success responses. The subsequent read returned pre-write memberships for all 11 videos; exact membership verification is therefore pending. Do not replay. [Full proposal and execution log](changes/2026-12-18-n10-playlist-coverage-review.md).
+- **Batch 01:** 21/21 approved add actions returned success responses and 21/21 exact memberships were confirmed by the playlist-centric read. [Full proposal and execution log](changes/2026-12-18-n10-playlist-coverage-review.md).
 - **Follow-up:** 28 additional records have plausible existing-playlist fits and remain deferred for a separate exact proposal / review.
 - **Hold:** 16 records remain unplaced pending stronger content, provenance or format context.
 - No existing playlist memberships were removed and no new playlists were created.
-- The pre-write count of 55 unplaced videos must not be updated until a fresh read verifies the 21 additions. Do not treat an unplaced video as a defect when no existing playlist accurately fits.
+- From the pre-write 55 unplaced videos, 11 are now placed by this verified batch; 44 remain for the 28-record follow-up review and 16 held records. Do not force placement where no existing playlist accurately fits.
 
-The 21 successful add calls have consumed the expected 1,050 quota units. A second submission would spend quota again and is prohibited unless a genuinely fresh read proves a specific membership is absent and that exact item is reconciled.
-
+The 21 successful add calls used 1,050 YouTube API quota units (50 per add). The initial video-centric query returned stale memberships, but the subsequent playlist-centric query confirmed all exact target pairs; no call was replayed.
 ### N11 — native Shorts Related video settings
 
 **Status:** six assignments documented; manual Studio verification required.
