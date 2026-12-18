@@ -53,10 +53,12 @@ N09 is complete at the metadata level: all 47 high-tag public candidates were in
 
 N10 Batch 01 is complete and independently verified: 21/21 playlist additions across 11 videos. N10 Batch 02 (40 proposed adds across 27 videos) is parked at the creator's direction; do not execute it or consume the potential 2,000 quota units while N17 is active.
 
-N17 is now the active priority. The 2026-12-18 creator export snapshot contains 15 newest uploads from 2026-09-01 through 2026-11-13. Previously optimized videos are explicitly excluded from repeat work. The current exact proposals cover:
-- `LhG2-rGY2eY` — Ain't No Sunshine / Kasane Teto: add specific performer and spelling-variant tags.
-- `wpBQbRItMnc` — The Mountain Remembers: replace two weak tags with precise field-recording / location terms; keep the title and description.
-- `jAOHy_f2_mw` — ZABIVER CITY: refine only the opening description sentence and replace three broad overlapping tags; preserve its canonical series title, terminology, credits and 2018 provenance.
+N17 is now the active priority. The first metadata batch is partially complete:
+- `LhG2-rGY2eY`: 19-tag replacement applied and read-back verified.
+- `jAOHy_f2_mw`: approved first description sentence applied and read-back verified; title and tags unchanged.
+- `wpBQbRItMnc` tag update and `jAOHy_f2_mw` tag update were rejected with HTTP 400 invalid-video-keywords errors. Do not replay these requests.
+
+The shorter replacement tag sets (33 tags / 371 characters for The Mountain Remembers; 26 tags / 433 characters for ZABIVER CITY) are documented in `audits/2026-12-18-new-upload-seo-review.md` and require renewed creator approval. The exact execution log is `audits/changes/2026-12-18-n17-recent-upload-seo-batch-01-execution.md`.
 
 Read `audits/2026-12-18-new-upload-seo-review.md` for the complete cohort, exact proposed replacement tag lists and approval gate. **No N17 YouTube metadata changes have been published.** The connector's recent metadata responses were partial; re-read exact current records and full tag sets before any approved write.
 
