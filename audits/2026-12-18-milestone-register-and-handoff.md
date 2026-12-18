@@ -317,18 +317,19 @@ The connected integration cannot read or write channel homepage sections. Apply 
 
 ### N18 — channel keywords and video-tag architecture
 
-**Status:** N18.1 catalogue audit complete. The creator confirms both approved Studio settings have been saved. Two YouTube video-level corrections are applied and read-back verified. Two Teto/Miku records and the Fukkireta pair remain held for direct media/source review.
+**Status:** N18.1 catalogue audit complete. The creator confirms both approved Studio settings have been saved. Four YouTube video-level corrections are applied and read-back verified. The Fukkireta original / karaoke pair remains held for source / media review.
 
 - Detailed audit: [N18.1 channel keywords and Vocal Synth tag audit](2026-12-18-n18-channel-keywords-and-vocal-synth-tag-audit.md).
-- Execution log: [N18 video metadata corrections](changes/2026-12-18-n18-video-metadata-corrections.md).
+- Execution logs: [Kagamine / UTAU corrections](changes/2026-12-18-n18-video-metadata-corrections.md) · [Teto-only corrections](changes/2026-12-18-n18-teto-only-metadata-corrections.md).
 - Live catalogue baseline: 119 public videos; N18.1 identified 43 public Vocal Synth-related candidates.
-- Existing public tag families remain heterogeneous: UTAU, Vocaloid / character, Synthesizer V, VoiSona / Chis-A and Voice Changer must not be treated as interchangeable.
 - **Channel Keywords:** creator confirms the approved 454-character set is saved in Studio. The connector cannot independently read Channel Keywords.
 - **Upload defaults:** creator confirms the approved four-tag identity-only set `Ilya Minin, Eli, eli_lab, Ilya Minin Eli` is saved in Studio. The connector cannot independently read Upload defaults.
-- **Dymohod `2fLbsIePb-U`:** description plot line and Credits now both say `Kagamine Rin`; current 14-tag set includes `Kagamine Rin`. Fresh live read verified the correction after earlier stale reads. No write was replayed.
-- **二十歳 `DoYyGbaN1tE`:** removed only the inaccurate `Vocaloid` tag from an original UTAU work. Preserved other 14 tags. First read-back was stale; non-aggregated `data_fetched_at` read at 2026-12-18 15:15:35 UTC confirmed 14 tags and no `Vocaloid`.
-- **Held, unchanged:** `oEGjDnbaNYk` and `LqmzfxUYRPI` (Teto / Miku references need direct visual review); Fukkireta original / karaoke pair (source / media review). Do not infer those tags are wrong from metadata alone.
-- No title, thumbnail, category, privacy, playlist, caption or unrelated description fields were changed in these two verified corrections.
+- **Dymohod `2fLbsIePb-U`:** description plot line and Credits now both say `Kagamine Rin`; current 14-tag set includes `Kagamine Rin`. Fresh live read verified the correction after earlier stale reads.
+- **二十歳 `DoYyGbaN1tE`:** removed only the inaccurate `Vocaloid` tag from an original UTAU work. Preserved other 14 tags. Non-aggregated read-back confirmed 14 tags and no `Vocaloid`.
+- **Teto? `oEGjDnbaNYk`:** creator clarified only Kasane Teto appears. Removed 12 Miku / Teto-and-Miku / Triple Baka aliases, preserved other 27 tags. Fresh read confirms zero Miku / Triple Baka tags.
+- **Tetopocalypsis Gallery Version `LqmzfxUYRPI`:** creator clarified only Kasane Teto appears. Removed 12 Miku / Teto-and-Miku / Triple Baka aliases, preserved other 25 tags. Fresh read confirms zero Miku / Triple Baka tags.
+- **Held, unchanged:** Fukkireta original / karaoke pair `yrhaxUmj_3A` / `cK57_pyetCY`, pending direct source / media review. Do not infer relevance from metadata alone.
+- No title, thumbnail, category, privacy, playlist, caption or unrelated description fields were changed in these four verified corrections.
 
 ## 6. Verification and handoff protocol
 
