@@ -1,0 +1,305 @@
+# ELI LAB YouTube — milestone register and continuation handoff
+
+**As of:** 2026-12-18  
+**Channel:** ELI LAB / @elilab  
+**Repository:** `ilyaminineli/eli_lab-youtube`  
+**Working branch:** `main`  
+**Connected YouTube account reference:** `220317`  
+**Status authority:** this document supersedes older “pending” wording in earlier chronological roadmap sections where a later batch log or current read-back confirms completion.
+
+## 1. Working rules
+
+This is an artist-led archive and channel, not a single-genre SEO project. Metadata should make each work easier to identify without flattening its artistic identity.
+
+- Follow the creator's editorial rubric in `remove_ai(20261218-022928).txt`: remove generic, inflated, repetitive or formulaic copy only when it is actually present; inspect the surrounding context; make the smallest effective change.
+- Preserve the artist's voice, deliberate poetic / abstract / experimental language, lyrics, first-person text, fictional lore, canonical work titles, collaborators, dates, historical aliases and credits.
+- Do not invent content, provenance, roles, links, credits, motivations or relationships between versions.
+- Translate Russian descriptive prose into English. Preserve original Russian titles and proper names where canonical, adding an English gloss when useful. This rule does not authorize translating Japanese or other source languages.
+- Tags must be relevant to the actual work. A high tag count is a review signal, not an automatic defect. Preserve legitimate influences, archive identifiers, historical aliases and collaborator terms unless their irrelevance is established.
+- Do not use blind global replacements. Record exact before / after changes and verify them.
+- Never generate, alter, upload or replace thumbnails / covers. All artwork belongs to the creator.
+- Do not use vidIQ for this work; the creator previously reported that its credits were exhausted.
+- New public YouTube changes require exact review / approval before writing. Never replay successful updates just to test the connector: video-detail and playlist operations spend YouTube API quota.
+
+## 2. Current-state reconciliation
+
+A fresh YouTube connector read on 2026-12-18 returned 321 rows because playlist memberships create multiple rows per video.
+
+| Current inventory item | Result |
+| --- | ---: |
+| Classified videos | 202 |
+| Public | 119 |
+| Unlisted | 44 |
+| Private | 39 |
+| Playlist-membership rows | 321 |
+| Public videos with an empty description | 0 |
+| Empty descriptions among classified unlisted / private videos | 22 |
+| Public descriptions shorter than 100 characters | 12 |
+| Public videos with no detected playlist | 55 |
+| Public videos with 25 or more tags | 47 |
+| Public videos 60 seconds or shorter without an explicit YouTube watch URL in the description | 11 |
+| Public records with Cyrillic remaining in title / description | 17 |
+| Public descriptions flagged by wording-pattern heuristics | 31 |
+
+The connector also returned one incomplete record, `t9g0gDa5-AE`, with no usable title, description or privacy state. It is excluded from the 202 classified-video counts. Including that incomplete record yields 203 distinct non-empty ID values in the connector response and 23 blank descriptions in raw rows; 22 blanks belong to classifiable unlisted / private videos, and the remaining blank belongs to the incomplete record.
+
+The 31 phrase-pattern flags are a manual-review queue, **not an AI-authorship verdict**. Likewise, the 47 tag-heavy records and 55 playlistless records are queues, not instructions for automatic edits. Twelve short descriptions are intentionally concise or may need media inspection; brevity alone is not a defect.
+
+Other reconciled findings from the full-catalogue audit:
+- No exact duplicate-title group remains among public videos.
+- Two exact duplicate-title groups remain in unlisted / private archive material.
+- Seven repeated-description groups remain; do not rewrite without understanding whether they are deliberate companion descriptions or archive boilerplate.
+- 35 YouTube URLs were found in descriptions. One target, `fvtQYsckLxk`, is absent from this connector catalogue; this does not prove that it is broken (it may be private, unlisted, deleted or otherwise unindexed).
+- The 17 remaining public Cyrillic cases are canonical work / artist / track names, release codes or Russian source terms paired with English. They are not a queue for indiscriminate translation.
+- The connector's caption boolean does not expose caption language, text, timing, or human / automatic provenance. Actual caption tracks remain a Studio / source-file task.
+
+### Creator-provided CSV snapshot
+
+The creator's export is stored in both ChatGPT Library and this repository:
+
+- Repository: `data/snapshots/2026-12-18-eli-lab-channel-export.csv`
+- Library: `/YouTube/ELI-LAB-channel-snapshot-2026-12-18.csv`
+
+It contains 119 video rows and 17 columns, including titles, IDs, URLs, publish dates, duration, views, descriptions, thumbnail URLs, availability, tags, likes, comment count and category. Two comment-count cells are blank. The export does not include privacy status and is not a substitute for the 202-video connector inventory. Treat it as an immutable historical creator-export snapshot; use live YouTube reads for current state.
+
+## 3. YouTube edit reconciliation — no duplicate writes needed
+
+The creator asked to push all edits. The recorded, previously approved metadata and playlist batches were reconciled against the connected channel on 2026-12-18.
+
+- The 50 video IDs from the selected Shorts, N02, N04, N05, N06, N07 and full-catalogue correction batches were all present in the filtered current read-back (`missing: 0`).
+- The read-back showed the approved title / description / tag values and the expected playlist memberships for those records.
+- The 14 N04 legacy-link targets were checked separately. None of the 14 descriptions still contains either of the two removed destinations: the deprecated Google+ URL or the Yandex Passport profile URL.
+- The eight N02 records are now read-back verified; the corridor video `SzK9wA1_RqU` remains unlisted.
+- The relevant Shorts companion links in descriptions are present where the matching full work was confirmed.
+- These successful edits were already live. **No duplicate YouTube writes were issued during this reconciliation.** Replaying them would spend quota without changing channel state.
+- The connector cannot read or write YouTube's native Shorts “Related video” property, actual caption tracks, channel homepage sections, thumbnail impressions or CTR. Those are not claimed as completed.
+
+## 4. Completed milestones
+
+### N01 — October vocal-synth Shorts metadata
+
+**Status:** applied and read-back verified.
+
+- `2hTLy8KKLQE` — 落ちる feat. 茜音イーライ・暁: title clarified as a Short and description links to the full video `T50f0zznDXk`.
+- `cigN6qriaNU` — まだ笑える feat. 友人RE: title clarified as a Short and description links to the full video `Zu42BeA9NsE`.
+- `DoYyGbaN1tE` was subsequently clarified as a 15-second Short and linked to the confirmed full work `OcFF8Med9fQ` in the full-catalogue correction pass.
+
+Execution record: [October vocal-synth Shorts batch](changes/2026-12-18-october-vocal-synth-shorts-batch.md).
+
+### N02 — legacy empty-description records
+
+**Status:** 8/8 metadata records read-back verified; corridor visibility change verified.
+
+Records: `a-ml9PY4dRg`, `SzK9wA1_RqU`, `xpfjvoySHk8`, `6I0punPLvZE`, `oNOWJwHAuuo`, `5Zc2ybLKIzE`, `JchqmZXJ6vQ`, `wPzSisEuKkY`.
+
+- Titles, factual descriptions and focused tags were applied from creator-provided context.
+- The date-based corridor label is now `4 July 2022`; the creator-approved visibility is Unlisted.
+- Historical aliases and original titles were preserved.
+- The Depeche Mode cover's copyright / restriction status still requires Studio inspection.
+- The relationship between the 55-second and 90-second Sergaj uploads remains unresolved; do not assume they are alternate cuts.
+
+Execution records: [N02 metadata batch](changes/2026-12-18-n02-legacy-metadata-batch.md) · [corridor visibility](changes/2026-12-18-n02-corridor-unlisted.md).
+
+### N03 — caption availability inventory
+
+**Status:** availability inventory complete; actual caption-track inspection blocked by connector scope.
+
+- The 202-video inventory reported 36 caption-availability flags as true and 166 as false.
+- No captions were changed.
+- The connector does not expose track language, actual text, timing or manual / automatic provenance.
+- Use Studio or creator-supplied SRT / VTT files. Never overwrite a human-authored lyric or translation track based only on the boolean flag.
+
+Execution record: [caption availability inventory](2026-12-18-caption-availability-inventory.md).
+
+### N04 — legacy destination cleanup
+
+**Status:** 14/14 approved public descriptions updated; current read-back confirms zero residual matches for either target URL.
+
+- Removed exactly the deprecated Google+ destination and Yandex Passport `/profile` destination from the 14 descriptions that contained both.
+- Kept all other lines and links untouched, including collaborator, BAOS, KNOB TECH, QIWI, archive and social destinations.
+- No titles, tags, categories, playlists, privacy, captions or artwork were changed by this operation.
+
+Execution records: [N04 proposal / reconciliation](changes/2026-12-18-n04-legacy-link-cleanup-proposal.md) · [N04 execution](changes/2026-12-18-n04-legacy-link-cleanup-execution.md).
+
+### N05 — five Shorts enriched and routed
+
+**Status:** metadata and playlist memberships applied and read-back verified.
+
+- `oo4p0jtRk9c` — Get Hit Below / SynthV, 8 seconds → `i-LO9ksv9MQ`.
+- `ciWH5ykUfW8` — Get Hit Below / SynthV, 10 seconds → `i-LO9ksv9MQ`.
+- `j9xO-KKy3uU` — Get Hit Below / VoiceChanger, 8 seconds → `rXnb3Y-orC8`.
+- `KpAnmELow2I` and `lVFrJuRRFgQ` — Kagome Kagome / Iirai, 20 seconds → `Z5YlhWNQC58`.
+- Each was placed in Shorts / Micro Works and only in matching thematic playlists. The SynthV, VoiceChanger and Japanese-first / English-first variants remain distinct.
+
+Execution record: [N05 Shorts enrichment](changes/2026-12-18-n05-shorts-enrichment-batch.md).
+
+### N06 — Get Hit Below VoiceChanger tag cleanup
+
+**Status:** applied and read-back verified.
+
+- Replaced the irrelevant VTuber / agency / unrelated creator tag block on `rXnb3Y-orC8` with a focused 21-tag set describing the work, performer, method and project.
+- Title, description, lyrics, credits, privacy, category, playlists and thumbnail were left unchanged.
+
+Execution record: [N06 tag cleanup](changes/2026-12-18-n06-get-hit-below-tags.md).
+
+### N07 — real TETSTER description
+
+**Status:** applied and read-back verified.
+
+- Polished the 25-second `_fpZ53gjZJ0` description.
+- Preserved the stylized title and existing performer, camera and music credits.
+
+Execution record: [N07 TETSTER description](changes/2026-12-18-n07-real-tetster-description.md).
+
+### N08 — full-catalogue editorial audit and correction tranche
+
+**Status:** audit complete; 14 targeted public records corrected and read-back verified.
+
+The creator's editorial rubric was applied to the complete indexed catalogue, not just popular uploads. This was a metadata / editorial audit; it did not involve watching every audiovisual work or inspecting every caption track.
+
+The 14-record correction tranche:
+- `2hTLy8KKLQE`, `cigN6qriaNU`, `DoYyGbaN1tE`: distinguished short excerpts from full works and added confirmed destinations.
+- `pqX2p3AFLTM`, `oEGjDnbaNYk`: replaced generic launch copy with factual descriptions.
+- `2fLbsIePb-U`: rewrote Dymohod description and reduced tags 38 → 14.
+- `5xEy5C2iNIY`: tightened Industrial Sanitation description and tags 24 → 14.
+- `O6SqS3W7WIU`: removed unsupported generic phrasing while retaining credits and chapter labels.
+- `5YdNlRgHuuk`: removed generic CTA, preserved archive provenance and links.
+- `GdSdsJz1VAc`: reduced Micen — Breakfast tags 44 → 13.
+- `LKpVG9MCpA8`: reduced DVAR drawing tags 41 → 13.
+- `yb2z2YfJYy8`: reduced Khlopko's Uprising tags 46 → 17, retaining the historical framing.
+- `YavJ8I_g74I`: removed duplicated Agonal Machines event / credit text.
+- `qsCjrhffYjY`: removed generic subscription boilerplate while preserving Interslavic lyrics.
+
+The full catalogue audit also documented 45 public records that were localized from Russian descriptive prose into English, while preserving canonical original titles, artist names, lyrics and proper names. The English-localization batch was read back across all 45 targets.
+
+Other completed, separately logged batches include the initial three-Short correction, the Yubikiri / Kaai Yuki / Hatsune Miku batch, and content upgrade batch 03:
+- [Shorts metadata batch](changes/2026-12-18-shorts-metadata-batch.md)
+- [Yubikiri / Kaai Yuki / Miku batch](changes/2026-12-18-next-shorts-metadata-batch.md)
+- [Content upgrade batch 03](changes/2026-12-18-content-upgrade-batch-03.md)
+- [English localization batch](changes/2026-12-18-english-localization-batch.md)
+
+Full audit: [2026-12-18 full-catalogue editorial audit](2026-12-18-full-catalogue-editorial-audit.md).
+
+## 5. Remaining milestones — proposed execution order
+
+These are the next work packages, **not completed edits**. Do not turn review queues into blanket changes.
+
+### N09 — contextual tag relevance audit
+
+**Status:** queued.
+
+Review the 47 public videos with 25+ tags one by one. Start with clear mismatches, not high counts alone:
+- `zLqJ2I8nlPg` — Doshirak Thief 2 (49 tags).
+- `m5F8hrWrmro` — m3adows (48).
+- `qn902QYS6ik` — 35 / ELIAS ADAMS (49).
+- `QR332-HNIPU` — arctic (47).
+- `155inL5YMjI` — HEHD (49).
+- `55Hi5qjUAto` — Fight With Demon (44).
+- `Vs-0XkFOY_c` — PTICESS (42).
+- `nWsUhtZun9g` — FRR (43).
+- `oEGjDnbaNYk` — Kasane Teto / Teto? (39).
+
+Preserve accurate ELIAS ADAMS period credits and release context. Do not remove DVAR, Dogme 95, Ringu, ASMR, queer-culture or other influence terms without content-based justification. Do not remove the five 32-character hexadecimal values on `4iDHaZ6RXg4` until confirming whether they are archive identifiers. For `25iX75ntROo`, preserve the KNOB TECH and collaborator links / credits.
+
+### N10 — playlist coverage and archive navigation
+
+**Status:** queued.
+
+Review the 55 public videos without detected playlist memberships. Add only where an existing playlist is a genuine fit. Prefer the current established categories; do not create new playlists merely to eliminate the count. Keep Shorts / full versions together only when the work relationship is confirmed. Re-read playlist memberships before every playlist write.
+
+### N11 — native Shorts Related video settings
+
+**Status:** six assignments documented; manual Studio verification required.
+
+The description URL is not the same as YouTube's native Related video selector. Verify in YouTube Studio → Content → Shorts → Details → Related video:
+
+| Short | Intended full-video destination |
+| --- | --- |
+| `J6QFkuIf070` | `rVqvWdMbQkU` |
+| `5KgM4310Gp8` | `rVqvWdMbQkU` |
+| `CLRwBV_G_l8` | `8JsnPTdw2Gk` |
+| `035UFa0JQvI` | `8JsnPTdw2Gk` |
+| `RsLUl5OTRu8` | `yKywhBjlUKI` |
+| `4VDlmj1DYJo` | `K9z59T5WcG0` |
+
+The connected integration cannot read or write this property. The destinations above are recommendations, not verified native assignments.
+
+Reference: [Shorts navigation review](2026-12-18-shorts-navigation-review.md).
+
+### N12 — actual caption-track and lyric QA
+
+**Status:** Studio / source-file review required.
+
+For full videos and companion Shorts, record:
+- exact track language;
+- manual vs automatic provenance;
+- whether the track is published;
+- source SRT / VTT;
+- Japanese lyric accuracy and line breaks;
+- English translation accuracy, register and timing.
+
+Prioritize Yubikiri, SPIDER, しあわせがこわい and the creator's authored lyric tracks. Some subtitles were prepared or translated by the creator or collaborators; do not replace them with generated captions. Never infer that `video_has_captions=true` means the desired language or lyric track is present.
+
+### N13 — sparse descriptions and uncertain companion relationships
+
+**Status:** context / media review queued.
+
+Inspect the actual content and supporting project context before writing for:
+- `P-SJO5ZmFTo` — A Winter Fairy Tale (currently very short description).
+- `xTysVDBJwpE` — A Spring Fairy Tale.
+- `55Hi5qjUAto` — Fight With Demon.
+- `4iDHaZ6RXg4` — Experimental Video Study.
+- `-0PSfYzfCto` — tensh1.
+- `c9MV8CoR-Ls` and `xpfjvoySHk8` — clarify the 90-second and 55-second Sergaj relationship.
+- `f6sq_xcMmpQ` — no confirmed full Kaai Yuki version found.
+- `a-ml9PY4dRg` — “Never” is described as unreleased; do not invent a full-video link.
+
+### N14 — external destination and rights checks
+
+**Status:** Studio / external verification queued.
+
+- Check `fvtQYsckLxk`, which is linked from `ZT5Ay9JY_gA` but absent from the connector catalogue. Do not label it broken before checking its actual availability.
+- Inspect the Depeche Mode cover `wPzSisEuKkY` in Studio for copyright / restriction status. The connector metadata does not expose the full restriction notice.
+
+### N15 — channel homepage and navigation structure
+
+**Status:** proposed; not applied.
+
+Proposed order:
+1. Featured / start here.
+2. Original music and vocal synthesis.
+3. Shorts / Micro Works.
+4. Experimental films and video art.
+5. CGI / 3D / computer art.
+6. Sound art and experimental audio.
+7. Performance and installation.
+8. Voicebank / UTAU projects, if the catalogue supports a useful dedicated collection.
+9. Selected works and deeper project archives, including Geztålt and ELIAS ADAMS Archive.
+
+The connected integration cannot read or write channel homepage sections. Apply only in YouTube Studio and verify the result there.
+
+### N16 — measurement and experiment review
+
+**Status:** ongoing / measurement only.
+
+- Continue EXP-001 for `rVqvWdMbQkU` (さよならもなく).
+- Compare videos at comparable publication ages, not raw lifetime views alone.
+- Use available impressions, CTR only if genuinely exposed by a valid source, views, engaged views, average view duration, retention, traffic source, playlist traffic and subscribers.
+- Keep sample size and reporting window explicit. Do not attribute a change in views to metadata without an appropriate comparison.
+- Do not use thumbnail impressions / CTR if the connected connector does not return them.
+
+## 6. Verification and handoff protocol
+
+For every new YouTube change:
+1. Read the current record and its playlist memberships.
+2. Confirm the exact current title, description, tags, privacy, category and relevant links.
+3. Draft the complete replacement value. For tags, show the entire replacement list because the API replaces the whole set.
+4. Obtain approval for the specific change.
+5. Apply one approved change at a time or one explicitly approved batch.
+6. Read back the updated record and verify every changed field.
+7. Record video ID, date, old value, new value, action result and read-back result in `audits/changes/`.
+8. Never claim success from an update response alone if a read-back is possible.
+
+For analytics, call `get_fields` before `get_data`; use exact returned field IDs. Connector rows may repeat per playlist membership, so deduplicate by video ID for video-level counts while preserving playlist memberships separately.
+
+The next chat should begin by reading this register, the linked full-catalogue audit and the creator CSV snapshot, then proceed with **N09 — contextual tag relevance audit**. Do not re-run already completed YouTube edits.
