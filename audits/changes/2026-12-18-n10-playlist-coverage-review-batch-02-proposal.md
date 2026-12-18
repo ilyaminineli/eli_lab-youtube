@@ -24,7 +24,7 @@ This is an archive-navigation proposal, not a playlist-coverage exercise. Playli
 | Video ID | Work | Exact proposed destination(s) | Adds | Editorial reason |
 |---|---|---|---:|---|
 | oNOWJwHAuuo | ELIAS ADAMS — coryx tetraque (Max/MSP Oscilloscope Video) | Archive (PLaxbt4XxsbdY)<br>Sound Art (PLTqyN8Eyoqjs)<br>Video Art (PLLDIWztQf_Co) | 3 | The Max/MSP oscilloscope is both the track’s visualization and a programmed moving-image work; the track is an ELIAS ADAMS release. |
-| sFDSXxvOOHw | REBIRTH — Experimental CGI Film | ELIAS ADAMS | Archive (PLaxbt4XxsbdY)<br>Video Art (PLLDIWztQf_Co)<br>CGI / 3D (PLOhCOszzwHGo) | 3 | The debut ELIAS ADAMS short film is explicitly a CGI / digital visual work. |
+| sFDSXxvOOHw | REBIRTH — Experimental CGI Film \| ELIAS ADAMS | Archive (PLaxbt4XxsbdY)<br>Video Art (PLLDIWztQf_Co)<br>CGI / 3D (PLOhCOszzwHGo) | 3 | The debut ELIAS ADAMS short film is explicitly a CGI / digital visual work. |
 | C3VIPDPRKlg | Insomnia — Experimental Video / Digital Folklore | Video Art (PLLDIWztQf_Co) | 1 | The work is explicitly an experimental video. Its fictional folklore text is not Japanese folklore. |
 | B610CDVHkJY | Trurly Fierndship (Official Video) | CGI / 3D (PLOhCOszzwHGo) | 1 | The video’s cat animation / CGI form is established; the geztaltlab hashtag alone does not prove a geztålt project relationship. |
 | 73vCFQFnsBs | Kasane Teto Cooking Performance | Performance / Installation (PLZz8HOB0uCSA) | 1 | The description credits Ilya performing as Teto and explicitly frames cooking and dancing as a character performance. The credited music is by えぬぃ, so Teto’s presence alone does not justify Music / UTAU. |
