@@ -27,13 +27,13 @@ The review covered language and translation consistency; generic / inflated / re
 |---|---:|
 | Public videos with empty descriptions | **0 / 119** |
 | All videos with empty descriptions | **22** — all unlisted / private |
-| Public descriptions under 100 characters | **13** |
+| Public descriptions under 100 characters | **12** |
 | Public videos in no detected playlist | **55 / 119** |
 | Public videos with 25 or more tags | **47 / 119** |
 | Public videos 60 seconds or shorter with no explicit YouTube watch link in the description | **11** |
 | Public titles / descriptions containing Cyrillic | **17** |
 | Public descriptions matching at least one wording-pattern heuristic | **31** |
-| Exact duplicate title groups | **4** |
+| Exact duplicate title groups | **2** |
 | Exact repeated-description groups | **7** |
 | YouTube URLs found in descriptions | **35** |
 | URL targets absent from this catalogue | **1** |
