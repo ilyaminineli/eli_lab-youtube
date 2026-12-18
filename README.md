@@ -114,3 +114,6 @@ See [EXP-001](experiments/2026/EXP-001-sayonara-mo-naku/README.md).
 
 
 **N17 approved playlist action:** Ain't No Sunshine / Kasane Teto (`LhG2-rGY2eY`) was added to `Video Art / Experimental Film` after explicit approval. Independent read-back confirms it remains in `Music / UTAU / Vocal Synth` as well. No other field or playlist changed. See [execution log](audits/changes/2026-12-18-n17-teto-video-art-playlist-add-execution.md). N10 Batch 02 remains parked; N17.1 Studio Trends / subtitles validation remains open.
+
+
+**N17.1 current Research / subtitle gate:** YouTube's updated desktop experience now calls the old Trends destination **Research**. Continue with separate English / Japanese query lanes and the `Watched by my viewers` filter; the visible Language filter constrains result language, not the audience. The current connector reports caption flags Teto=false, The Mountain Remembers=true, ZABIVER=true, but cannot identify track languages / status. Studio Subtitles screenshots or SRT/VTT downloads are still needed. See [Research and caption-status review](audits/changes/2026-12-18-n17-1-research-and-caption-status-review.md). No metadata change recommended; preserve completed N18.2.
