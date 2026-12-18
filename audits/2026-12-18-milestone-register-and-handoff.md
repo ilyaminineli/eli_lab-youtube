@@ -309,8 +309,8 @@ The connected integration cannot read or write channel homepage sections. Apply 
 - Exact execution record: [N17 Batch 01 execution](changes/2026-12-18-n17-recent-upload-seo-batch-01-execution.md).
 - The revised 33-tag Mountain list and 26-tag ZABIVER list were applied after renewed approval and both complete lists were read-back verified. Batch 01 has four accepted field writes across three records; the two earlier rejected attempts remain documented and were not replayed.
 - No titles, categories, privacy settings, playlists, captions, thumbnails or unrelated descriptions were changed. N10 Batch 02 remains parked.
-- **Next: N17.1 — Organic Tag Demand & Trend Validation.** Evaluate every applied Batch 01 tag for YouTube search interest, trend direction, competition and semantic fit. Compare YouTube Studio Trends, Google Trends with the YouTube Search property and TubeBuddy's estimated keyword metrics. Record date, country, language, time window and confidence. Do not equate third-party scores with virality or claim per-tag attribution from video analytics.
-- Research only: any proposed tag replacement requires a complete exact creator-approved list before a YouTube write. Preserve human-authored subtitles / translations and creator-owned visual artwork.
+- **Next: N17.1 — Free Organic Tag Demand & Trend Validation.** Evaluate every applied Batch 01 tag for YouTube search interest, trend direction, competition and semantic fit using YouTube Studio Trends, YouTube autocomplete, Google Trends and manual YouTube search-result review. No paid extension, subscription or additional plugin is required. Do not equate relative trend indices with search volume or claim per-tag attribution from video analytics.
+- Research only: any proposed tag replacement requires a complete exact creator-approved list before a YouTube write. The creator will approve future public metadata edits individually. Preserve human-authored subtitles / translations and creator-owned visual artwork.
 
 ## 6. Verification and handoff protocol
 
