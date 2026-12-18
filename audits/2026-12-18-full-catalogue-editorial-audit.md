@@ -73,11 +73,10 @@ These are review candidates, not automatic failures. Several are short-form clip
 | Video ID | Title | Views | Duration | Current description |
 |---|---|---:|---:|---|
 | `a-ml9PY4dRg` | geztålt — Never (Unreleased Music Video) | 833 | 0:00:15 | An unreleased music-video work for “Never”, a track by geztålt. |
-| `pqX2p3AFLTM` | Fighting Postmodernism (Official Basil Anniversary Video) | 451 | 0:00:10 | It’s finally here! Watch the new video on the channel! |
+| `pqX2p3AFLTM` | Fighting Postmodernism (Official Basil Anniversary Video) | 451 | 0:00:10 | A short anniversary video for Basil, titled “Fighting Postmodernism”. |
 | `c9MV8CoR-Ls` | geztålt — Sergaj (Official Video) | 399 | 0:01:30 | Serval? Margaj? Sergaj! |
-| `oEGjDnbaNYk` | Kasane Teto – Teto? (Official Video) | 294 | 0:00:12 | New video uploaded! Watch it on the channel! |
+| `oEGjDnbaNYk` | Kasane Teto – Teto? (Official Video) | 294 | 0:00:12 | A 12-second video featuring Kasane Teto. |
 | `xpfjvoySHk8` | geztålt — Sergaj (Music Video) | 233 | 0:00:55 | A music video for “Sergaj”, a track by geztålt. |
-| `DoYyGbaN1tE` | 20-s (二 十 歳) \| Akane Iirai \| UTAU Original #vocaloid #haveitoldyoulatelythatiloveyou #歌ってみた | 155 | 0:00:15 | It’s finally here! Watch the new music video on the channel. |
 | `P-SJO5ZmFTo` | A Winter Fairy Tale (Зимняя Сказка) | 132 | 0:01:33 | Eli 2021 |
 | `xTysVDBJwpE` | A Spring Fairy Tale (Весенняя Сказка) | 118 | 0:01:33 | Eli 2022 |
 | `55Hi5qjUAto` | GEZTÅLT - Fight With Demon | 117 | 0:02:21 | I'm scared |
@@ -95,7 +94,7 @@ Editorial judgement:
 
 ### Playlist coverage
 
-**55 public uploads have no detected playlist membership.** This is a navigation gap, not proof that every item needs a playlist; some works are deliberately isolated, private in spirit, short-lived or standalone.
+**55 public uploads have no detected playlist membership.** This is a navigation gap, not proof that every item needs a playlist; some works are deliberately isolated, short-lived or standalone.
 
 | Video ID | Title | Views | Duration |
 |---|---|---:|---:|
@@ -114,13 +113,13 @@ Editorial judgement:
 | `25iX75ntROo` | Muscarine 421N Synthesizer Review & Unboxing | 285 | 0:11:40 |
 | `XKdVkUc8q80` | The Kuleshov Effect (Эффект Кулешовой) | 239 | 0:03:32 |
 | `xpfjvoySHk8` | geztålt — Sergaj (Music Video) | 233 | 0:00:55 |
-| `cigN6qriaNU` | まだ笑える feat. 友人RE (Official Video) | 228 | 0:00:17 |
+| `cigN6qriaNU` | まだ笑える feat. 友人RE (Short) | 228 | 0:00:17 |
 | `6I0punPLvZE` | Kill Nozi (Убить Нози) — Experimental Video Art | 188 | 0:04:42 |
 | `ZmDWPp12Pak` | ELIAS ADAMS - 1nsects (Single) | 182 | 0:04:04 |
 | `_9U7qgEkcpA` | ELIAS ADAMS - Idiopathic (with age-dependent debut) | 175 | 0:04:54 |
-| `2hTLy8KKLQE` | 落ちる feat. 茜音イーライ・暁 (Official Video) | 166 | 0:00:18 |
+| `2hTLy8KKLQE` | 落ちる feat. 茜音イーライ・暁 (Short) | 166 | 0:00:18 |
 | `oNOWJwHAuuo` | ELIAS ADAMS — coryx tetraque (Max/MSP Oscilloscope Video) | 165 | 0:02:47 |
-| `DoYyGbaN1tE` | 20-s (二 十 歳) \| Akane Iirai \| UTAU Original #vocaloid #haveitoldyoulatelythatiloveyou #歌ってみた | 155 | 0:00:15 |
+| `DoYyGbaN1tE` | 二十歳 (In Her 20-s) — Akane Iirai (UTAU) \| Short | 155 | 0:00:15 |
 | `sFDSXxvOOHw` | REBIRTH — Experimental CGI Film \| ELIAS ADAMS | 150 | 0:20:43 |
 | `OJjkh9s5bpw` | Creative Search for ELIAS ADAMS | 147 | 0:04:16 |
 | `sVuzaGUlmkY` | Happy birthday, Hatsune Miku! — 初音ミク | 133 | 0:02:02 |
@@ -166,12 +165,11 @@ A short duration alone does not prove that a full version exists. This is a navi
 | `_fpZ53gjZJ0` | ｒｅａｌ　ＴＥＴＳＴＥＲ | 1,816 | 0:00:25 | A short cosplay video featuring Ilya Minin (Eli) as Kasane Teto (重音テト).  Camera: artbasil Music: “銀河 |
 | `f6sq_xcMmpQ` | Is this the real love? — Kaai Yuki (Vocaloid) | 1,380 | 0:00:18 | Is this the real love?  A short vocal-synth piece featuring Kaai Yuki (Vocaloid).  #KaaiYuki #Vocalo |
 | `a-ml9PY4dRg` | geztålt — Never (Unreleased Music Video) | 833 | 0:00:15 | An unreleased music-video work for “Never”, a track by geztålt. |
-| `pqX2p3AFLTM` | Fighting Postmodernism (Official Basil Anniversary Video) | 451 | 0:00:10 | It’s finally here! Watch the new video on the channel! |
+| `pqX2p3AFLTM` | Fighting Postmodernism (Official Basil Anniversary Video) | 451 | 0:00:10 | A short anniversary video for Basil, titled “Fighting Postmodernism”. |
 | `ypP4UKUWvpw` | Serval Man – Ilya Minin (Eli), servaldays (Official Reel) | 428 | 0:00:53 | #officialmusicvideo #serval #geztalt 🔥🎶🔥🎶🔥🎶🔥🎶🔥🎶🔥🎶🔥🎶🔥🎶🔥🎶🔥🎶🔥🎶🔥🎶🔥🎶🔥  Leptail |
 | `yb2z2YfJYy8` | Khlopko's Uprising (Восстание Хлопка) | 388 | 0:00:22 | Khlopko's Uprising is a term used in Soviet historiography, and still used today, to describe a wave |
-| `oEGjDnbaNYk` | Kasane Teto – Teto? (Official Video) | 294 | 0:00:12 | New video uploaded! Watch it on the channel! |
+| `oEGjDnbaNYk` | Kasane Teto – Teto? (Official Video) | 294 | 0:00:12 | A 12-second video featuring Kasane Teto. |
 | `xpfjvoySHk8` | geztålt — Sergaj (Music Video) | 233 | 0:00:55 | A music video for “Sergaj”, a track by geztålt. |
-| `DoYyGbaN1tE` | 20-s (二 十 歳) \| Akane Iirai \| UTAU Original #vocaloid #haveitoldyoulatelythatiloveyou #歌ってみた | 155 | 0:00:15 | It’s finally here! Watch the new music video on the channel. |
 | `NpxvC5esJHI` | When Fulfilled Wishes Disappoint Us | 99 | 0:00:30 | Sometimes our fulfilled wishes can leave us disappointed. |
 | `5Zc2ybLKIzE` | Bored of Contemporary Art | 74 | 0:00:28 | An old, ironic short about getting bored with contemporary art and deciding to try something else. |
 | `-0PSfYzfCto` | ↹➑∑∷ᆰ⇝ tensh1 | 71 | 0:00:23 | Countdown 9 |
@@ -188,9 +186,10 @@ Not resolved:
 
 ### Tag relevance and size
 
-51 public videos have 25 or more tags. Size alone is not a defect; the review looked for duplicated keywords, broad unrelated SEO blocks and tags that do not describe the named work.
+**47 public videos have 25 or more tags.** Size alone is not a defect; the review looked for duplicated keywords, broad unrelated SEO blocks and tags that do not describe the named work.
 
 | Video ID | Title | Views | Tag count |
+|---|---|---:|---:|
 | `mGKYctn7TOo` | geztålt – Mudak — Experimental MV / Video Art \| Ilya Minin (Eli) | 1,583 | 26 |
 | `zHZmUDA9Yao` | nature (2019) — Experimental Video Art / Haiku Structure \| Ilya Minin (Eli) | 1,021 | 33 |
 | `yrhaxUmj_3A` | Kasane Teto - Fukkireta \| geztålt – 吹っ切れた | 845 | 38 |
@@ -252,9 +251,10 @@ Still requires contextual inspection:
 
 ### AI-style language and repetitive wording
 
-The reconciled phrase-pattern pass returned **31 public candidates**. This is not a claim that these descriptions were AI-generated.
+The phrase-pattern pass returned **31 public candidates**. This is not a claim that these descriptions were AI-generated. The phrases are manual-review signals, not proof of authorship.
 
 | Video ID | Title | Views | Wording that merits a human look |
+|---|---|---:|---|
 | `KpAnmELow2I` | Kagome Kagome — Iirai (UTAU) \| 20s Short | 2,219 | The full version explores the song’s circular melody and mysterious imagery through Iirai’s unusually deep bass voice. |
 | `zEs_ET6rTkk` | Kasane Teto — Mudak (Asshole) \| Experimental VocalSynth & Art Video | 1,893 | An experimental audiovisual exploration of identity, projection, and psychological distortion. |
 | `lVFrJuRRFgQ` | かごめかごめ — イーライ (Iirai) \| 20s Short | 1,031 | The full version explores the song’s circular melody and mysterious imagery through Iirai’s unusually deep bass voice. |
@@ -296,10 +296,8 @@ Editorial decisions:
 
 No public exact-title collision remains after the Short-title corrections. The remaining exact-title groups are archive-only:
 
-- `2hTLy8KKLQE` 落ちる feat. 茜音イーライ・暁 (Official Video) (public, 0:00:18); `T50f0zznDXk` 落ちる feat. 茜音イーライ・暁 (Official Video) (public, 0:03:18)
-- `cigN6qriaNU` まだ笑える feat. 友人RE (Official Video) (public, 0:00:17); `Zu42BeA9NsE` まだ笑える feat. 友人RE (Official Video) (public, 0:06:09)
-- `wF6ZJOejkt0` Happy New Year! (unlisted, 0:03:11); `vujTlLgsP-w` Happy New Year! (unlisted, 0:02:56); `Kc2H8_F-qaw` Happy New Year (unlisted, 0:03:51); `qlAJTTFCdhE` Happy New Year! (unlisted, 0:03:52); `lNwHvr4mgug` Happy New Year! (unlisted, 0:03:59)
-- `D277PaNCYRs` 4 июля 2022 г. (unlisted, 0:00:45); `alNXs-P0jJE` 4 июля 2022 г. (unlisted, 0:00:28); `KjQANhm6Rn0` 4 июля 2022 г. (private, 0:00:44); `YyF0NBUhh8E` 4 июля 2022 г. (private, 0:00:24)
+- `wF6ZJOejkt0` — Happy New Year! [unlisted, 0:03:11]; `vujTlLgsP-w` — Happy New Year! [unlisted, 0:02:56]; `Kc2H8_F-qaw` — Happy New Year [unlisted, 0:03:51]; `qlAJTTFCdhE` — Happy New Year! [unlisted, 0:03:52]; `lNwHvr4mgug` — Happy New Year! [unlisted, 0:03:59]
+- `D277PaNCYRs` — 4 июля 2022 г. [unlisted, 0:00:45]; `alNXs-P0jJE` — 4 июля 2022 г. [unlisted, 0:00:28]; `KjQANhm6Rn0` — 4 июля 2022 г. [private, 0:00:44]; `YyF0NBUhh8E` — 4 июля 2022 г. [private, 0:00:24]
 
 These were left unchanged:
 - Five unlisted “Happy New Year” versions with different durations and publish times.
@@ -307,13 +305,13 @@ These were left unchanged:
 
 Repeated descriptions are a separate signal; some are archive boilerplate or parallel releases:
 
-- `JGa2pfoiXMM` Das Geschick (unlisted); `VRd9Dh6FRrc` Die Mutter (unlisted)
-- `hTRcCMXkBrs` САНАТОРИЙ 2. ЧАСТЬ 1 (private); `0lyHd0E2YW8` Дать Уважения Каравайчуку (private); `05u0eJ2BHpg` СПАСИБО ЗА ВАШИ 100 ПОДПИСЧИКОВ! (private)
-- `wF6ZJOejkt0` Happy New Year! (unlisted); `eE0GsvP0Xl4` Happy New 2024, Rodchenko! (unlisted)
-- `kzXCImPNeTk` ASMR Nuggets (АСМР НАГГЕТСЫ) (public); `LKpVG9MCpA8` DVAR Was Drawn for the First Time! (DVAR БЫЛ ВПЕРВЫЕ НАРИСОВАН!) (public)
-- `Kc2H8_F-qaw` Happy New Year (unlisted); `qlAJTTFCdhE` Happy New Year! (unlisted); `lNwHvr4mgug` Happy New Year! (unlisted)
-- `6vnZK2D4fkg` IDIOTS' VLOG: Часть 0 - "Сон Робота" (private); `E1eQS9ifqrA` IDIOTS' VLOG: Часть 2 - "За час до смерти Робота. Про любовь" (private); `wvcZE6jYHW4` IDIOTS' VLOG: Часть 3 - "За два часа до смерти Робота. Знакомство" (private)
-- `KpAnmELow2I` Kagome Kagome — Iirai (UTAU) \| 20s Short (public); `lVFrJuRRFgQ` かごめかごめ — イーライ (Iirai) \| 20s Short (public)
+- `JGa2pfoiXMM` — Das Geschick [unlisted]; `VRd9Dh6FRrc` — Die Mutter [unlisted]
+- `hTRcCMXkBrs` — САНАТОРИЙ 2. ЧАСТЬ 1 [private]; `0lyHd0E2YW8` — Дать Уважения Каравайчуку [private]; `05u0eJ2BHpg` — СПАСИБО ЗА ВАШИ 100 ПОДПИСЧИКОВ! [private]
+- `wF6ZJOejkt0` — Happy New Year! [unlisted]; `eE0GsvP0Xl4` — Happy New 2024, Rodchenko! [unlisted]
+- `kzXCImPNeTk` — ASMR Nuggets (АСМР НАГГЕТСЫ) [public]; `LKpVG9MCpA8` — DVAR Was Drawn for the First Time! (DVAR БЫЛ ВПЕРВЫЕ НАРИСОВАН!) [public]
+- `Kc2H8_F-qaw` — Happy New Year [unlisted]; `qlAJTTFCdhE` — Happy New Year! [unlisted]; `lNwHvr4mgug` — Happy New Year! [unlisted]
+- `6vnZK2D4fkg` — IDIOTS' VLOG: Часть 0 - "Сон Робота" [private]; `E1eQS9ifqrA` — IDIOTS' VLOG: Часть 2 - "За час до смерти Робота. Про любовь" [private]; `wvcZE6jYHW4` — IDIOTS' VLOG: Часть 3 - "За два часа до смерти Робота. Знакомство" [private]
+- `KpAnmELow2I` — Kagome Kagome — Iirai (UTAU) \| 20s Short [public]; `lVFrJuRRFgQ` — かごめかごめ — イーライ (Iirai) \| 20s Short [public]
 
 No records were merged or deleted. The two Kagome Shorts share the same full-version description but may benefit from Japanese-first / English-first ordering in a future pass. The Sergaj versions remain unresolved.
 
