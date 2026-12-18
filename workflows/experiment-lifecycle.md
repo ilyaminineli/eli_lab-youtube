@@ -1,46 +1,62 @@
-# YouTube Experiment Lifecycle
+# YouTube Content Change & Experiment Lifecycle
+
+This workflow covers video content, metadata, settings, channel navigation and analytics. Thumbnail artwork is entirely creator-owned and out of scope: do not generate, edit, upload or replace covers.
 
 ## 1. Intake
-- Identify video ID, current title, description, tags, thumbnail, language, category, playlist and audience settings.
-- Retrieve baseline analytics and timestamp the reporting period.
-- Confirm whether the experiment concerns thumbnail, title, metadata, audience navigation or channel-wide visual identity.
+- Identify video ID and retrieve its current title, description, tags, language, category, captions availability, playlist membership, cards / end screens and audience settings where supported.
+- Inspect the video's actual subject, credits and context. Do not infer genre, voice platform, rights or audience designation.
+- Retrieve a dated baseline, including views, watch time, average view duration, average percentage viewed, subscribers gained, search terms and traffic sources where supported.
+- Check current title / thumbnail test status read-only when appropriate. Thumbnail creative remains with the owner.
 
-## 2. Hypothesis
-Write:
-- current problem observed;
-- evidence and sample size;
-- one proposed intervention;
-- expected measurable result;
-- risks to artistic integrity / audience expectation.
+## 2. Content assessment
+Review:
+- Identity accuracy: title, artist, collaborators, performer / voicebank and work type.
+- Search clarity: Japanese and English naming, romanization and natural query phrases.
+- Description: opening lines, synopsis, credits, links, related works and limited hashtags.
+- Tags: exact identity and relevant topic coverage; no filler or misleading platform / genre labels.
+- Language / subtitles: video language, caption availability, source language and translation quality.
+- Navigation: playlist placement, end screens, cards and channel homepage paths.
+- Viewer journey: title promise versus video opening, retention shape and next relevant work.
 
-## 3. Prepare
-- Create variants using original assets wherever possible.
-- Keep image text editable until final export.
-- Check Japanese glyphs and correct performer / platform naming.
-- Save current public metadata and thumbnail for restoration.
-- Record asset filenames, dimensions, source frames and hashes when possible.
+## 3. Hypothesis
+Record:
+- observed issue and supporting evidence;
+- reporting window, traffic source and sample size;
+- one intervention or a clearly bounded change batch;
+- intended audience behavior / measurable outcome;
+- risks to accuracy, audience expectation and artistic integrity.
 
-## 4. Approval
-No public changes without explicit owner approval for the exact assets and fields to be changed. "Full access" authorizes inspection and preparation, not automatic publication.
+## 4. Prepare
+- Retrieve and preserve the current public values.
+- Draft exact replacement text before applying it.
+- Verify Japanese spelling, names, credits, project links and platform terminology.
+- Check tag character constraints and field-specific limitations.
+- Separate fields that can be randomized in a platform test from fields that require before / after analysis.
+- Do not prepare or alter thumbnail artwork; request the creator's supplied cover only when needed for a platform action the creator explicitly asks to make.
 
-## 5. Apply
-- Use Studio / connected YouTube write action where available.
+## 5. Approval
+No public changes without explicit approval for the exact video and fields. General channel access or a broad instruction to improve the channel does not authorize every possible public edit.
+
+## 6. Apply
+- Use the connected YouTube write action when available.
 - Apply only approved fields.
 - Record success response, UTC timestamp and exact final values.
-- If a platform write fails, do not assume partial success.
+- Read the video back and verify all changed fields.
+- If a write fails, do not assume partial success.
 
-## 6. Measure
-- Use comparable windows.
+## 7. Measure
+- Use comparable windows and clearly state overlapping / incomplete periods.
 - Separate Search, Suggested / Related, Browse, Channel, Playlist and External sources where available.
-- Report impressions with CTR.
+- Include impressions with CTR and all relevant sample sizes.
 - Include watch time, average view duration, average percentage viewed and subscribers gained.
-- Do not overinterpret very small samples or compare different traffic mixes as if equivalent.
+- Distinguish native A/B test results from simple before / after observation.
+- Do not overinterpret very small samples or compare different traffic mixes as equivalent.
 
-## 7. Decide
-- Keep winner only when the evidence supports it and it still fits the artwork.
-- Treat inconclusive as inconclusive.
-- Record what did not work and why.
-- Turn reusable insights into visual-system / metadata guidance.
+## 8. Decide
+- Preserve changes that improve clarity and measured outcomes without misrepresenting the work.
+- Treat inconclusive data as inconclusive.
+- Record failed hypotheses and reusable lessons.
+- Convert recurring findings into channel-wide metadata and content standards.
 
 ## Status vocabulary
 proposed → approved → applied → measuring → concluded → archived
