@@ -14,4 +14,4 @@ A focused 21-tag list was submitted for the track, performer, VoiceChanger metho
 
 ## Verification caveat
 
-The update endpoint returned success. Immediate connector read-back still showed a preceding tag-set value, including the old `Shorts companion` tag, rather than the latest submitted set. The current catalogue may be stale for this field. Therefore the state is **write accepted; final tag read-back pending**, not confirmed complete. Recheck after the connector data refresh becomes available.
+The update endpoint returned success. A subsequent filtered read returned the final 21-tag set, with no unrelated VTuber channels, agencies, or stale `Shorts companion` tag. **N06 is read-back verified.**
