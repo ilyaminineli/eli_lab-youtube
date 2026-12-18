@@ -4,7 +4,7 @@
 **Prepared:** 2026-12-18  
 **Repository:** `ilyaminineli/eli_lab-youtube`, branch `main`  
 **Source:** fresh Windsor.ai YouTube catalogue read, account 220317  
-**Scope:** the 20 public records identified in `audits/2026-12-18-legacy-link-audit.md`.
+**Scope:** all 22 public records identified in the reconciled full-catalogue scan. The exact two-line edit remains limited to the 14 descriptions containing both targets.
 
 ## Proposed change — tightly scoped
 
@@ -40,8 +40,10 @@ No other line, paragraph, tag, title, category, playlist, visibility setting, or
 |---|---|---|
 | `zmMRJ03uvOI` | CAKELINK! | VK / email / support block has no Google+ or Yandex Passport line; review support details separately. |
 | `HSd6hCtQogI` | Performative Agonal Machines at Lachesis, Moscow 05.02.2023 | VK destination is a project subscription link; preserve as historical project context. |
+| `5YdNlRgHuuk` | W — Experimental Video Collage | Contains the creator's Instagram and Telegram routes; no Google+ or Yandex Passport targets. Preserve. |
 | `m5F8hrWrmro` | elias adams -- m3adows (2018) | BAOS / ELIAS ADAMS release destination is distinct from generic boilerplate. |
 | `QR332-HNIPU` | elias adams -- arctic (2019) | BAOS / artist destination is distinct from generic boilerplate. |
+| `MK1-yavSP3k` | Triple Baka (LamazeP) | Contains the creator's Instagram and Telegram routes; no Google+ or Yandex Passport targets. Preserve. |
 | `WZVXwfq9-GM` | elias adams -- balance 2020 | Personal VK and email references are unverified; no confirmed obsolete URL. |
 | `vT8eT6heVfg` | БЄZTДLT — Ї₴HTAЯ | Project-specific VK / geztaltlab references; do not classify as generic boilerplate. |
 
@@ -49,20 +51,26 @@ No other line, paragraph, tag, title, category, playlist, visibility setting, or
 
 - `vk.com/eliasadams`, `vk.com/idminish`, Facebook and Galactikka destinations remain pending direct verification. Browser access failures are not evidence that these destinations are dead.
 - BAOS / label, project and collaborator URLs remain intact.
-- The Muscarine 421N description keeps both the hardware collaborator / shop reference and its related track link.
+- **Muscarine 421N (`25iX75ntROo`) is included in the 14-video edit set, but only the two exact boilerplate lines are removed.** Preserve the TL Records Bandcamp track link, ELIAS ADAMS group link, Knob Tech collaborator/shop link, original thanks, and all other text. The generic QIWI support line is not modified.
 - No automatic blanket insertion of a new artist link is included.
 
 ## Verified current artist destination (optional follow-on, not part of this patch)
 
-The creator-supplied `https://eliasadams.bandcamp.com/` is currently reachable and identifies the artist page as **Ilya Minin (Eli)**, with the user's music catalog visible. It is a viable present-day artist destination for selected ELIAS ADAMS / music-release descriptions, but adding it to older videos should be a separate, selective decision. It is not added by this proposal.
+The creator-supplied `https://eliasadams.bandcamp.com/` is a possible present-day artist destination for selected ELIAS ADAMS / music-release descriptions. Adding it to older videos should be a separate, selective decision; it is not added by this proposal.
 
 ## Preconditions / validation
 
-- Fresh read returned 20 rows; all candidates must still be public before applying.
-- IDs missing from the fresh read: none.
+- Fresh unfiltered catalogue read returned 202 rows; 22 matched records are public. All affected IDs and public visibility must be rechecked immediately before applying.
+- Two Instagram-only public records were added to the inventory after the first pass: `5YdNlRgHuuk` and `MK1-yavSP3k`. Both are explicitly excluded from this two-line cleanup.
 - Records not currently public: none.
 - Affected records missing one or both exact removal targets: none.
 - After approval, update only the 14 affected descriptions, then re-read each video and compare the full description to the expected result. Do not treat a successful write response as read-back verification.
+
+## Full-catalogue reconciliation
+
+The first N04 list contained 20 public records because its scan did not include Instagram-only links. The unfiltered catalogue contains 202 video rows; an expanded URL scan found 49 records: 22 public, 5 unlisted and 22 private. The two added public records (`5YdNlRgHuuk`, `MK1-yavSP3k`) use the creator's Instagram and Telegram routes and are excluded from this two-line patch.
+
+The 10-year historical analytics request was blocked by the connector plan, but the unfiltered account catalogue read did return all 202 indexed video rows. No claim is made that external destinations were verified live solely from their appearance in descriptions.
 
 ## Approval boundary
 
