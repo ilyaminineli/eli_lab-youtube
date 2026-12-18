@@ -317,19 +317,20 @@ The connected integration cannot read or write channel homepage sections. Apply 
 
 ### N18 — channel keywords and video-tag architecture
 
-**Status:** N18.1 first-pass live metadata audit complete; current channel Keywords baseline and four individual fit checks require Studio / creator review. **No YouTube metadata changes have been made.**
+**Status:** N18.1 first-pass catalogue audit and Studio baseline capture complete. Two proposed settings revisions and four video-level fit checks are ready for creator review. **No YouTube settings, upload defaults or video metadata were changed.**
 
 - Detailed report: [N18.1 channel keywords and Vocal Synth tag audit](2026-12-18-n18-channel-keywords-and-vocal-synth-tag-audit.md).
-- Live inventory: 202 classified records, 119 public. The N18.1 search identified 43 public Vocal Synth-related candidates across titles, descriptions and tags.
+- Live catalogue: 202 classified records, 119 public. The N18.1 scan identified 43 public Vocal Synth-related candidates across titles, descriptions and tags.
 - Existing public-tag families include `vocal synth` / `vocal synthesis` umbrella terms on 32 videos, UTAU-specific terms on 23, Vocaloid / Teto / Miku-related terms on 23, Synthesizer V on 6, VoiSona / Chis-A on 3, and Voice Changer on 3. The families overlap; they are not interchangeable.
-- Compared with the creator's supplied list: only `Vocaloid` (case-insensitive, 6 videos) and `初音ミク` (5 videos) already occur in current public tags among 66 distinct source terms. Do not add unrelated song / producer / meme tags just because they appear on competitor uploads.
-- Draft channel Keywords string: 403 characters, prioritizing ELI LAB / Ilya Minin aliases, experimental film, video art, audiovisual art, digital art, CGI, sound art, experimental music, UTAU, Vocaloid, Synthesizer V, VoiSona, field recordings, performance art, folklore and digital mythology.
-- **Baseline gate:** the Windsor.ai YouTube connector does not expose the current channel Keywords field or a channel-keyword write action. Capture the exact current value in YouTube Studio → Settings → Channel → Basic info before considering the draft. YouTube's Data API documents channel keywords as space-separated terms, quoted multi-word phrases, with a 500-character overall maximum.
-- **Media / spelling fit checks:** `DoYyGbaN1tE` is described as an original UTAU work but carries a `Vocaloid` tag; `oEGjDnbaNYk` is described as a Teto-only short but carries Miku / Vocaloid tags; `2fLbsIePb-U` uses `Kagarime Rin` in the description, credits and tag; `LqmzfxUYRPI` carries Teto / Miku-related tags with insufficient description context. Do not silently correct or remove these without checking the media or obtaining creator confirmation.
-- All public tag replacements still require exact complete-list proposals and individual creator approval. N18.1 was research and documentation only.
+- Compared with the creator's supplied competitor list, only `Vocaloid` (case-insensitive; 6 videos) and `初音ミク` (5 videos) already occur in current public tags among 66 distinct terms. Do not copy unrelated song / producer / meme tags onto channel-wide metadata.
+- **Captured channel Keywords baseline:** 13 terms, Studio counter 254/500. Current value: `Ilya Minin`, `eli_lab`, `digital art`, `experimental animation`, `sound design`, `multimedia art`, `avant-garde animation`, `contemporary digital artist`, `audiovisual art`, `computer graphics art`, `abstract video art`, `creative animation`, `experimental sound art`.
+- **Channel Keywords proposal:** 465 characters using YouTube's documented space-separated representation with quotes around multi-word terms. It retains 11 existing entries, proposes removing `creative animation` and `avant-garde animation` as broad / overlapping, and adds creator identity variants plus experimental film, sound art, experimental / electronic music, vocal synthesis, UTAU, Vocaloid, Synthesizer V, VoiSona, field recordings, performance art, folklore and digital mythology. Full exact string is in the detailed report.
+- **Captured Upload defaults baseline:** 18 default tags, Studio counter 353/500. These are not Channel Keywords. They prefill future web uploads through youtube.com/upload and do not modify existing videos or uploads through mobile / video-editor paths.
+- **Upload defaults proposal:** identity-only list `Ilya Minin, Eli, eli_lab, ELI LAB, Ilya Minin Eli`. The existing genre / medium terms should be added selectively to each actual video instead of automatically inheriting them for every upload.
+- **Media / spelling fit checks:** `DoYyGbaN1tE` is described as an original UTAU work but carries a `Vocaloid` tag; `oEGjDnbaNYk` is described as a Teto-only short but carries Miku / Vocaloid tags; `2fLbsIePb-U` uses `Kagarime Rin` in the description, credits and tag; `LqmzfxUYRPI` carries Teto / Miku-related tags with insufficient description context. Do not silently correct or remove these without media review or creator confirmation.
+- **Approval gate:** neither settings proposal has been applied. Creator approval is required for both channel Keywords and Upload defaults. All future video tag replacements still require complete exact lists and individual approval.
 
-**Next N18 step:** compare the Studio Keywords baseline to the 403-character candidate and resolve the four fit checks. Then prepare only the exact video-specific changes supported by the actual work. N17.1's first-party Studio Trends validation remains separately pending; this does not close or replace it.
-
+**Next N18 step:** review the 465-character Channel Keywords proposal and the identity-only Upload defaults proposal, then resolve the four video-level fit checks. N17.1's first-party Studio Trends validation remains separately pending and is not closed by N18.1.
 ## 6. Verification and handoff protocol
 
 For every new YouTube change:
