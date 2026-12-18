@@ -80,7 +80,7 @@ Use free tools only: YouTube Studio Trends, autocomplete, Google Trends and manu
 ```text
 "Ilya Minin" eli_lab "digital art" "experimental animation" "sound design" "multimedia art" "contemporary digital artist" "audiovisual art" "computer graphics art" "abstract video art" "experimental sound art" "Ilya Minin Eli" "Eli Minin" "ELIAS ADAMS" エリさん イリヤミニン "experimental film" "sound art" "experimental music" "electronic music" "vocal synth" UTAU Vocaloid "Synthesizer V" VoiSona "field recordings" "performance art" folklore "digital mythology"
 ```
-This preserves 11 current terms, removes `creative animation` and `avant-garde animation`, and excludes the mistaken uppercase `ELI LAB` term.
+This preserves 11 current terms, removes `creative animation` and `avant-garde animation`, and excludes the erroneous uppercase brand keyword.
 
 **Approved Upload defaults (four tags):**
 ```text
