@@ -102,6 +102,10 @@ The six completed video corrections are documented in `audits/changes/2026-12-18
 
 Continue N18.2 across experimental film, CGI, sound art, performance and archive / historical works. Preserve provenance and project-specific language; use fresh metadata reads and exact individually approved replacements.
 
+**Plugin rule for the next chat:** use both connected YouTube tools—Windsor.ai YouTube account `220317` and Metricool brand `9017699` / YouTube channel `UCHGQDGcefrKtPa1kgjX20xw`—but never use vidIQ. Metricool is connected and exposes YouTube analytics / scheduling; Windsor.ai is the primary video catalogue and direct metadata editor. Supermetrics appears in the plugin directory but is not installed; do not assume access. TubeBuddy did not surface as a separate plugin. Do not introduce paid SEO tools against the creator's free-first preference.
+
+Copy / read the full prompt: `prompts/2026-12-18-n18-2-youtube-continuation-no-vidiq.md`.
+
 
 ### N10 — parked execution checkpoint
 
