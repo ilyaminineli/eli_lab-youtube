@@ -166,3 +166,12 @@ Current N17.1 records remain public and their tag counts remain 19 / 33 / 26. Th
 3. `офник`, `забив`, `околофутбол`, `Russian football hooligan`.
 
 For each search, capture any displayed country / language, date window, qualitative Audience interest, Top searches / Searched on YouTube, and useful Breakout videos / Recent videos. Record missing cards as “not shown”. YouTube Help states Trends' Top searches uses the channel audience and saved searches over 28 days; Audience interest is based on videos watched more than 1,000 times a week during the last 28 days and may be unavailable for some countries, languages or devices. Direct numerical Google Trends and signed-out autocomplete could not be independently retrieved in this session, and Studio cards are not available via Windsor.ai or Metricool. Do not call N17.1 complete without Studio evidence. Do not change any metadata without a separate exact proposal / approval. Never use vidIQ.
+
+
+### Latest N17.1 checkpoint — Studio Analytics exports reviewed
+
+Read [Studio Analytics export review](audits/changes/2026-12-18-n17-1-studio-analytics-export-review.md) and the updated [N17.1 audit](audits/2026-12-18-n17-1-free-tag-demand-audit.md). Creator supplied a 119-row current snapshot and several Analytics ZIP exports. Key recent channel-level figures (20 Nov–18 Dec): 306 views; YouTube Search 124 views / 40.5%, 1,943 impressions and 2.57% CTR; playlists 44 views / 14.4% but 40% of watch time. Search term detail shows 9 phrases / 37 views, dominated by Yubikiri Genman variants; remaining 87 Search views are not in visible term rows. None of the disclosed terms matches N17.1's three query groups.
+
+Studio content records show Teto cover 3 views / 53 impressions / 1.89% CTR, The Mountain Remembers 5 views / 39 impressions / 2.56% CTR, and ZABIVER is not listed in the recent content rows. Those samples are too small and have no per-video traffic-source attribution. The latest 119-row CSV confirms completed N18.2 tags remain present: W 24, Trurly 8, Triple Baka 17, Showreel 20.
+
+**N17.1 remains partially validated / Studio Trends gate open.** The supplied ZIPs are Analytics exports, not Trends cards. Obtain Studio → Analytics → Trends values or screenshots for the three query groups: Audience interest, Top searches / Searched on YouTube, and breakout / recent videos, with any visible country / language and date range. Do not infer hidden Search queries or re-open completed N18.2 changes. Never use vidIQ.
