@@ -155,3 +155,18 @@ The public recheck confirms the directional findings but does not replace Studio
 No tag change is recommended. Detailed sources, dates, views, limits and current Studio UI documentation are logged in [N17.1 public trend recheck](changes/2026-12-18-n17-1-public-trend-recheck.md).
 
 **N17.1 remains open.** Direct numerical Google Trends Explore pages, YouTube autocomplete / search endpoints and the logged-in Studio Trends cards could not be retrieved in this session. Studio is the remaining authoritative channel-audience gate; the exact query groups and requested card values remain in the “Next verification needed” section. Do not infer absent cards as zero demand. No metadata write was made.
+
+
+## First-party Studio Analytics export review — 18 December 2026
+
+The creator supplied a new 119-row channel CSV snapshot and Studio Analytics ZIP exports. The full review is recorded in [N17.1 Studio Analytics export review](changes/2026-12-18-n17-1-studio-analytics-export-review.md). These are Analytics exports, not Analytics → Trends card exports. They substantially improve the channel-level traffic baseline, but they do not complete the Trends query validation.
+
+Key corrections / additions:
+- Studio's 20 November–18 December source report records 306 channel views, with **124 YouTube Search views (40.5%)**, 1,943 Search impressions and **2.57% Search CTR**. Search generated 16.4% of watch time; playlists generated 40.0% of watch time from 14.4% of views. This supports both Search and playlist navigation as meaningful channel discovery routes.
+- A fresh channel-wide Search Traffic Details read exposes nine terms with 37 views: the Yubikiri Genman family (27), Fukkireta karaoke (4), Chis-A (2), who is vova (2), Kagome Kagome (1), and Ko Ki Ki (1). The other **87 of 124 Search views are not represented in visible term rows**. None of the visible terms matches the N17.1 candidate groups. Hidden / absent terms must not be assigned to any candidate query.
+- The current Content report lists Teto cover `LhG2-rGY2eY` at 3 views / 53 impressions / 1.89% CTR, and The Mountain Remembers `wpBQbRItMnc` at 5 views / 39 impressions / 2.56% CTR. ZABIVER CITY `jAOHy_f2_mw` is not listed in the recent content rows. These small denominators are not conclusive and do not include per-video Search breakdowns.
+- The new 119-row snapshot confirms that the completed N18.2 tags for W, Trurly Fierndship, Triple Baka and Showreel remain present. N18.2 remains intact.
+- Audience / growth exports show 116 monthly viewers on 17 December (90 new, 22 casual, 4 regular) and 328 subscribers. The monthly audience series is rolling 28-day data; two step-downs align with the 28-day rollover of the 31 October and 13 November upload cohorts, not a same-day collapse.
+- The age / gender, geography and Chis-A retention exports are documented with date / scope limitations in the review log. They are broad audience or work-specific context, not keyword-demand evidence.
+
+**Status:** N17.1 is now **partially validated with first-party Studio Analytics**, but the actual Trends Top searches / Audience interest / breakout cards remain outstanding. The earlier Windsor.ai per-video Search sample and the new Studio channel-wide Search totals are different scopes, not contradictory measurements. No tag replacements or other YouTube metadata changes are recommended or made by this review.
