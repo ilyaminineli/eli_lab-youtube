@@ -227,3 +227,8 @@ Read `audits/changes/2026-12-18-n18-2-creator-supplied-media-review.md` first. T
 W: preserve current 22 tags, add `archival footage` and `Internet Archive` (24 total). Trurly: remove `mushorts`, retain `karacal` verbatim as the creator-identified model label, preserve title spelling (8 total); do not change the description's `#frienship` typo in this tags-only step. Triple Baka: preserve current 7, add `Triple Baka`, Kasane Teto / Hatsune Miku / Akita Neru in Latin and Japanese, `ambient cover`, `ambient music` and `Blender 4.4.3` (17 total). Do not conflate the blue-haired in-story character with Miku or publish private contextual identity as a tag.
 
 The Telegram posts at 482 / 503 / 485 could not be opened by the available web session; use the creator's directly stated context in this conversation and do not fabricate content from those links. All public metadata writes remain approval-gated; N17.1 Studio Trends screenshots / transcribed cards remain outstanding. Continue to exclude vidIQ.
+
+
+## Latest checkpoint — N18.2 media tag execution completed
+
+All three complete replacements approved by the creator were applied as tags-only writes and independently verified by alternate per-video reads: W `5YdNlRgHuuk` 24/24, Trurly Fierndship `B610CDVHkJY` 8/8, Triple Baka `MK1-yavSP3k` 17/17. First post-write reads returned stale pre-write snapshots; no successful action was repeated. No other YouTube field was changed. Total quota cost: 150 units. See `audits/changes/2026-12-18-n18-2-media-tag-replacements-execution.md` for exact lists, pre-write and read-back timestamps, and quota details. N18.2's three held media cases are complete at the metadata level. N17.1 Studio Trends validation remains the open next milestone. Continue to exclude vidIQ.
