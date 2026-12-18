@@ -303,13 +303,16 @@ The connected integration cannot read or write channel homepage sections. Apply 
 
 ### N17 — recent-upload SEO and metadata quality
 
-**Status:** N17 Batch 01 complete and read-back verified. `LhG2-rGY2eY` has its approved 19-tag set; `wpBQbRItMnc` has the approved 33-tag set; `jAOHy_f2_mw` has the approved 26-tag set and approved opening-description sentence. N17.1 — organic tag demand / trend validation — is the next research-only pass.
+**Status:** N17 Batch 01 complete and read-back verified. N17.1 first-pass public-evidence research is complete; manual Studio Trends validation remains pending. No tag edits are recommended at this stage.
 
 - Full cohort review and revised proposals: [N17 recent-upload SEO review](2026-12-18-new-upload-seo-review.md).
 - Exact execution record: [N17 Batch 01 execution](changes/2026-12-18-n17-recent-upload-seo-batch-01-execution.md).
 - The revised 33-tag Mountain list and 26-tag ZABIVER list were applied after renewed approval and both complete lists were read-back verified. Batch 01 has four accepted field writes across three records; the two earlier rejected attempts remain documented and were not replayed.
 - No titles, categories, privacy settings, playlists, captions, thumbnails or unrelated descriptions were changed. N10 Batch 02 remains parked.
-- **Next: N17.1 — Free Organic Tag Demand & Trend Validation.** Evaluate every applied Batch 01 tag for YouTube search interest, trend direction, competition and semantic fit using YouTube Studio Trends, YouTube autocomplete, Google Trends and manual YouTube search-result review. No paid extension, subscription or additional plugin is required. Do not equate relative trend indices with search volume or claim per-tag attribution from video analytics.
+- **N17.1 first-pass audit:** complete in [N17.1 free tag-demand report](2026-12-18-n17-1-free-tag-demand-audit.md). Current tag sets remain unchanged. Teto / 重音テト has the strongest current niche-demand signal; Mount Fuji has measurable but crowded travel-topic demand; Aokigahara attention is active but often tied to haunted-forest / exploration intent; ZABIVER's exact slang tags have no reliable public YouTube volume series in this pass.
+- The Windsor.ai analytics trial exposes only the latest 30 days. For 2026-11-18–2026-12-18 the Teto cover returned 1 YouTube Search view; no Search row was returned for Mountain or ZABIVER. Channel-wide top search terms do not map to individual videos or tags. The 90-day analytics pull was blocked by the trial history restriction.
+- **Pending first-party validation:** manually inspect YouTube Studio → Analytics → Trends for the query groups in the N17.1 report. Direct numerical Google Trends charts and logged-in Studio Trends were not available through this connector session; no numeric Google Trends index or per-tag virality claim is made.
+- Free-only stack: YouTube Studio Trends, YouTube autocomplete, Google Trends and manual YouTube results. No TubeBuddy, vidIQ, Ahrefs, paid subscriptions or ad tools.
 - Research only: any proposed tag replacement requires a complete exact creator-approved list before a YouTube write. The creator will approve future public metadata edits individually. Preserve human-authored subtitles / translations and creator-owned visual artwork.
 
 ## 6. Verification and handoff protocol
