@@ -262,3 +262,10 @@ Studio Analytics shows YouTube Search 40.5% of recent views and playlists 40% of
 ## Latest N17 playlist action — Teto Video Art placement verified
 
 Creator approved adding `LhG2-rGY2eY` (Ain't No Sunshine / Kasane Teto) to `Video Art / Experimental Film`. The action succeeded and independent per-video read-back confirms the new membership alongside the original `Music / UTAU / Vocal Synth`. No other field / placement changed. Read `audits/changes/2026-12-18-n17-teto-video-art-playlist-add-execution.md`. Do not treat this as reactivation of N10 Batch 02. N17.1 remains open for Studio subtitle-track inspection and English / Japanese per-query Trends cards. Preserve N18.2. Continue excluding vidIQ.
+
+
+## N17.1 latest — Research UI and subtitle-track gate
+
+Read `audits/changes/2026-12-18-n17-1-research-and-caption-status-review.md`. YouTube's updated desktop destination is **Research** (Studio → Insights → Research), replacing the older Trends layout. Use separate English / Japanese query lanes and the `Watched by my viewers` filter (audience overlap), with Videos / Shorts and result-language views separate. The Language filter is not an audience-language selector. Public Teto / Japanese Vocaloid and Fuji environmental-video context was refreshed; no N17 tags changes are recommended.
+
+Current connector caption flags: Teto false, Mountain true, ZABIVER true. The API only exposes a Boolean. No Studio track lists or SRT/VTT supplied, direct watch pages inaccessible. Obtain Studio → Subtitles screenshots or exported track files for all three, record language / status / provenance and review timing. Teto first. Do not modify existing human-authored / creator-translated subtitles without inspection and explicit approval. The approved Teto Video Art playlist addition is already complete and verified. N18.2 remains intact. N17.1 remains partially validated. Continue excluding vidIQ.
