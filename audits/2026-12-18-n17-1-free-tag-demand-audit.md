@@ -170,3 +170,14 @@ Key corrections / additions:
 - The age / gender, geography and Chis-A retention exports are documented with date / scope limitations in the review log. They are broad audience or work-specific context, not keyword-demand evidence.
 
 **Status:** N17.1 is now **partially validated with first-party Studio Analytics**, but the actual Trends Top searches / Audience interest / breakout cards remain outstanding. The earlier Windsor.ai per-video Search sample and the new Studio channel-wide Search totals are different scopes, not contradictory measurements. No tag replacements or other YouTube metadata changes are recommended or made by this review.
+
+
+## Studio Trends landing-page screenshots — 18 December 2026
+
+The creator supplied two screenshots of the Studio Trends landing page. The images show the New videos in your niche / New Shorts in your niche and above-usual-performing video / Shorts recommendation modules. The Language filter is visible but closed; its selection cannot be identified. The Studio interface is Russian-localized, while the recommendation cards are mixed English / Japanese / Russian.
+
+The creator clarified that ELI LAB is **not oriented toward the Russian-speaking community**. Do not treat Russian-language cards as the target competitor benchmark or infer the audience language from the localized Studio UI. Use separate **English and Japanese** comparison lanes for Vocal Synth / Teto and Japan / audiovisual-art topics. Benchmark ZABIVER CITY first in English / international context (`Russian football culture`, `Russian football hooligan`, `offnik`, `Zabiver City`); preserve Russian cultural terms as accurate work metadata without treating Russian-language community content as the desired audience.
+
+The overview recommendations are useful niche-discovery cards, but they are not per-query search evidence. The screenshots do not show Audience interest, Searched on YouTube / Top searches or search-specific Breakout results for our target terms. See [Studio Trends landing-page review](changes/2026-12-18-n17-1-studio-trends-landing-review.md) for the revised capture procedure and separate English / Japanese query lists.
+
+**Status:** N17.1 remains partially validated / per-query Studio Trends review open. Existing N17 tag sets remain unchanged. No public write was made; preserve completed N18.2 changes.
