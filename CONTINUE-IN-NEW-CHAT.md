@@ -47,11 +47,18 @@ The creator asked to push all approved edits. As of the 2026-12-18 reconciliatio
 
 Current inventory: 202 classified videos (119 public, 44 unlisted, 39 private), 321 playlist rows, 12 public descriptions under 100 characters, 55 public videos without playlists, 47 public videos with 25+ tags, 11 short videos without an explicit watch URL in the description, 31 wording-pattern review candidates, and 17 public records retaining canonical Cyrillic. One incomplete connector record `t9g0gDa5-AE` has no usable metadata and is excluded. The creator CSV is a separate 119-row historical snapshot; it is not the full inventory.
 
-### Current milestone: N10 — playlist coverage and archive navigation
+### Current milestone: N17 — recent-upload SEO and metadata quality
 
-N09 is complete at the metadata level: all 47 high-tag public candidates were individually reviewed and all 13 approved tag updates (2 in batch 01, 8 in batch 02, 3 in batch 03) were read-back verified as exact full-list matches. Remaining media-dependent questions are not defects; they are carried into N13 and the archived review notes.
+N09 is complete at the metadata level: all 47 high-tag public candidates were individually reviewed and all 13 approved tag updates were read-back verified as exact full-list matches.
 
-N10 is active. The live inventory baseline was 119 public videos, 55 without playlist membership and 13 established playlists. Batch 01 is applied and verified: 21/21 exact playlist memberships across 11 videos were confirmed by an independent playlist-centric read; the earlier video-centric response was stale and no successful write was replayed. Batch 02 now has an exact proposal: 40 additions across 27 of the 28 follow-up candidates. The Miku birthday tribute (sVuzaGUlmkY) remains unplaced pending direct media review. A current candidate-filtered membership pull returned 28/28 with no memberships. Batch 02 is awaiting creator approval; no playlist changes have been made. Keep the separate 16-record hold group out of scope. See `audits/changes/2026-12-18-n10-playlist-coverage-review.md` and `audits/changes/2026-12-18-n10-playlist-coverage-review-batch-02-proposal.md`.
+N10 Batch 01 is complete and independently verified: 21/21 playlist additions across 11 videos. N10 Batch 02 (40 proposed adds across 27 videos) is parked at the creator's direction; do not execute it or consume the potential 2,000 quota units while N17 is active.
+
+N17 is now the active priority. The 2026-12-18 creator export snapshot contains 15 newest uploads from 2026-09-01 through 2026-11-13. Previously optimized videos are explicitly excluded from repeat work. The current exact proposals cover:
+- `LhG2-rGY2eY` — Ain't No Sunshine / Kasane Teto: add specific performer and spelling-variant tags.
+- `wpBQbRItMnc` — The Mountain Remembers: replace two weak tags with precise field-recording / location terms; keep the title and description.
+- `jAOHy_f2_mw` — ZABIVER CITY: refine only the opening description sentence and replace three broad overlapping tags; preserve its canonical series title, terminology, credits and 2018 provenance.
+
+Read `audits/2026-12-18-new-upload-seo-review.md` for the complete cohort, exact proposed replacement tag lists and approval gate. **No N17 YouTube metadata changes have been published.** The connector's recent metadata responses were partial; re-read exact current records and full tag sets before any approved write.
 
 For each proposed tag change:
 1. Read the latest live tags.
@@ -63,12 +70,12 @@ For each proposed tag change:
 
 
 
-### N10 — current execution checkpoint
+### N10 — parked execution checkpoint
 
 The creator approved the exact 21 additions in Batch 01. All 11 videos were validated as public and unplaced immediately before writing. All 21 playlist-add actions returned successful responses, and an independent playlist-centric read confirmed all 21 exact memberships. The earlier video-centric read remained stale; no successful add was replayed. The full mapping and execution record are in `audits/changes/2026-12-18-n10-playlist-coverage-review.md`.
 
-Batch 02 proposal: 40 exact additions across 27 videos, one candidate intentionally deferred. The 28-candidate membership read returned no current memberships. Approval is pending; do not execute any Batch 02 write. Revalidate privacy and memberships immediately before any future approved operation. See `audits/changes/2026-12-18-n10-playlist-coverage-review-batch-02-proposal.md`.
+Batch 02 proposal: 40 exact additions across 27 videos, one candidate intentionally deferred. The 28-candidate membership read returned no current memberships. The proposal is now parked; do not execute any Batch 02 write unless the creator later reactivates N10.
 
-After N10, continue with N11 native Shorts Related video checks in YouTube Studio; N12 caption-track / lyric QA; N13 sparse descriptions and uncertain companion relationships; N14 rights / URL checks; N15 channel homepage; N16 measurement. Full definitions and boundaries are in the milestone register.
+After the N17 review, resume other queued work only when reprioritized by the creator. N11–N16 remain documented in the milestone register.
 
-Do not reapply N01–N09 or replay successful N10 Batch 01 writes. Begin by inspecting current `main` state. N10 Batch 02 is proposed but not approved: review the exact 40-pair proposal first. Preserve the project purpose above; do not ask the creator to repeat already documented context.
+Do not reapply N01–N10 or replay successful writes. Begin by inspecting current `main` state and continue N17. Preserve the project purpose above; do not ask the creator to repeat already documented context.
