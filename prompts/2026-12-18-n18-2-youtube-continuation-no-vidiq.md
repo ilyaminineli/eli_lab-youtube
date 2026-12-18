@@ -188,11 +188,24 @@ This removes the unsupported `controversial content` tag and adds practice / por
 - `MK1-yavSP3k` — Triple Baka conceptual 3D art film. Description names the Triple Baka source track by LamazeP, mentions Teto, Miku and Neru, and credits Blender 4.4.3 plus the `eli_lab` pipeline extension. This is a separate Teto/Miku/Neru work; **do not apply the Teto-only Miku-removal decisions from other videos**. Current tag list has only 7 tags after global channel-name cleanup. Review source / character / medium specificity before proposing a full list.
 - First-pass metadata examples already reviewed with no immediate edit recommended: Bogorodskoye, Vova Lilo mockumentary, Agonal Machines Afterparty, linearna zaležnosť, Taming the Serpent and Evocation Turtur. Preserve their detailed provenance / credits.
 
+## Latest N18.2 follow-up — 2026-12-18
+
+A read-only second pass across the public catalogue is complete and documented in `audits/changes/2026-12-18-n18-2-catalogue-family-follow-up-review.md`. The returned public inventory contained 119 rows / 119 unique video IDs. Its latest `data_fetched_at` was `2026-12-18T16:36:03Z`, but the result was cached: this Windsor.ai trial does not support on-demand refresh. Do not use it as an immediate pre-write baseline. Actual source-video / frame inspection could not be completed in that session.
+
+The original first-pass family counts in the N18.2 audit remain authoritative. A narrower secondary text screen produced 19 experimental-film, 21 CGI, 17 sound-art, 3 audiovisual-performance, 60 animation / video-art and 24 archive / historical candidates; these are not directly comparable and must not replace the initial counts.
+
+- **Showreel 2024 `kUCLW8sF78U`:** exact 20-tag list remains pending explicit approval; no write. Current record also reports category `Music`; treat that as a separate review item, not included in the tags-only proposal.
+- **W `5YdNlRgHuuk`:** web.archive.org provenance in description; existing tags already cover collage / experimental filmmaking / hauntology. Hold for frame-level source-use review.
+- **Trurly Fierndship `B610CDVHkJY`:** retain all 9 tags including unexplained `mushorts`; do not alter title spelling without evidence.
+- **Triple Baka `MK1-yavSP3k`:** description identifies LamazeP source, Teto / Miku / Neru and Blender 4.4.3; current 7 tags. Source song's canonical trio does not prove depiction in the creator's video. Keep separate from Teto-only records; await visual verification before a replacement proposal.
+- Additional holds: DVAR – Ko Ki Ki `N0LQomFjYAY` (dance / animation distinction); Fighting Postmodernism anniversary `pqX2p3AFLTM` (medium not established); REBIRTH and Minin-Serval software tags (verify production provenance).
+- No change recommended from metadata alone for Industrial Sanitation, RAVD Tower, Bored of Contemporary Art, Baron, Bogorodskoye, Vova Lilo, linearna zaležnosť and Taming the Serpent.
+
+Metricool remains connected. Its independent evolution query returned 30 rows / 289 summed video views, subscriber snapshot 328 on 2026-12-17, 2 gained / 1 lost; traffic-source query returned zero rows. These are channel-level figures, not per-video / per-tag attribution.
+
 ## Next actions
 
-1. Continue N18.2 across experimental film, CGI, sound art, audiovisual performance and archive / historical works. Use fresh, deduplicated live inventory and identify only materially inaccurate or missing high-specificity terms.
-2. Review the Showreel proposal with the creator. Do not write until this exact list is explicitly approved.
-3. Review W, Trurly Fierndship and Triple Baka with content-aware caution. Do not guess from tags alone.
-4. Use Metricool and Windsor.ai as described above; keep their datasets distinct and cross-check where useful. No vidIQ.
-5. Update the N18.2 audit, change logs, README, milestone register and handoff on `main`.
-6. Keep N17.1's manual YouTube Studio Trends validation pending; N18.2 does not replace it.
+1. Obtain playable source videos or creator-provided stills / production notes for the held records before proposing character, archival, animation or software tag changes.
+2. Review the Showreel proposal with the creator. Do not write until the complete 20-tag list is explicitly approved; any category adjustment requires separate approval.
+3. Use Metricool and Windsor.ai only where their datasets add independent value; keep the datasets distinct. Never use vidIQ.
+4. Keep N17.1's manual YouTube Studio Trends validation pending; N18.2 does not replace it.
