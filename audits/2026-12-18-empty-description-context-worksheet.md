@@ -1,11 +1,11 @@
 # N02 — Empty-description legacy videos: creator context worksheet
 
-**Status:** creator context received 2026-12-18; first factual description drafts prepared; awaiting creator review  
+**Status:** metadata update requests submitted 2026-12-18; connector read-back is stale; awaiting fresh verification  
 **Prepared:** 2026-12-18  
 **Channel:** eli_lab / @elilab  
 **YouTube account:** connected channel account 220317  
 **Scope:** eight videos whose description field was empty in the 2026-12-18 live catalogue read-back; seven remain public and one has since been made unlisted  
-**Public metadata changes:** none in N02; drafts below are not approved or published  
+**Public metadata changes:** eight N02 metadata update requests submitted (seven title changes plus descriptions and tags); write actions returned success, but the current connector read-back is cached and still shows old values  
 **Thumbnails / covers:** creator-owned; not part of this work
 
 This file is an editable hand-off and the working source of truth for the eight legacy videos. The creator supplied initial context for all eight entries on 2026-12-18. See section 9 for the incorporated notes, draft descriptions and remaining unknowns. The original intake tables below are retained as historical prompts; section 9 supersedes them where answers have now been supplied. Drafts are proposals only: do not publish, change titles, add tags or alter visibility until the creator approves the exact changes.
@@ -479,7 +479,7 @@ The source-song title and album can be named accurately. Do not add instrumentat
 
 ## 11. N02 review and publishing gate
 
-N02 has moved from **awaiting initial context** to **drafts prepared / awaiting creator review**. This does not mean the descriptions are approved.
+N02 has moved from **awaiting initial context** through creator review to **metadata requests submitted / awaiting fresh verification**. The creator approved seven title changes and authorized descriptions and tags for all eight records.
 
 Before any public write:
 
@@ -491,7 +491,7 @@ Before any public write:
 - [ ] Approve exact title, description, tag or visibility fields individually or as one clearly specified batch.
 - [ ] Apply only the approved fields and read them back from YouTube.
 
-**N02 visibility exception:** the creator approved making 4 июля 2022 г. (SzK9wA1_RqU) unlisted. That visibility change was applied and subsequently read back as unlisted; see [N02 corridor visibility update](changes/2026-12-18-n02-corridor-unlisted.md). No title, description, tag, playlist, caption or thumbnail change was made for the eight N02 records. The other seven videos retain their existing visibility.
+**N02 visibility exception:** the creator approved making 4 июля 2022 г. (SzK9wA1_RqU) unlisted. That visibility change was applied and subsequently read back as unlisted; see [N02 corridor visibility update](changes/2026-12-18-n02-corridor-unlisted.md). Subsequently, title / description / tag update requests were submitted for the eight N02 records; the exact values and cache-verification caveat are recorded in [N02 legacy metadata batch](changes/2026-12-18-n02-legacy-metadata-batch.md). The other seven videos retain their existing public visibility.
 
 
 ## 12. Visibility update — 4 июля 2022 г.
@@ -529,3 +529,8 @@ The following titles are editorial proposals based on the creator-confirmed cont
 - Apply only after the creator approves this exact title table (or supplies corrections).
 
 **Status:** seven proposed title edits; one title intentionally unchanged; zero N02 title changes applied to YouTube.
+
+
+## 14. N02 metadata update request execution
+
+On 2026-12-18 the creator approved the seven proposed title changes and authorized descriptions and tags for all eight records. All eight YouTube update calls returned success. The next catalogue read still returned the old cached titles, empty descriptions and previous tags for all eight records. The current Windsor plan does not support on-demand cache refresh, so fresh read-back remains outstanding. Exact before / after submission values are preserved in [N02 legacy metadata batch](changes/2026-12-18-n02-legacy-metadata-batch.md). No thumbnails, captions, playlists or categories were touched.
