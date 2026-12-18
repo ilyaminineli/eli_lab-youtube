@@ -1,7 +1,7 @@
-# N04 — proposed legacy-link cleanup (public descriptions)
+# N04 — approved legacy-link cleanup (public descriptions)
 
 **Milestone:** N04 — legacy destination cleanup  
-**Prepared:** 2026-12-18  
+**Prepared and executed:** 2026-12-18  
 **Repository:** `ilyaminineli/eli_lab-youtube`, branch `main`  
 **Source:** fresh Windsor.ai YouTube catalogue read, account 220317  
 **Scope:** all 22 public records identified in the reconciled full-catalogue scan. The exact two-line edit remains limited to the 14 descriptions containing both targets.
@@ -72,6 +72,8 @@ The first N04 list contained 20 public records because its scan did not include 
 
 The 10-year historical analytics request was blocked by the connector plan, but the unfiltered account catalogue read did return all 202 indexed video rows. No claim is made that external destinations were verified live solely from their appearance in descriptions.
 
-## Approval boundary
+## Execution result
 
-This is a proposal only. **No YouTube descriptions were changed.** Apply only after the creator approves this exact two-line / 14-video patch.
+The creator approved the exact two-line / 14-video patch. All 14 description writes were accepted. A subsequent filtered catalogue read confirmed all 14 videos remain public and neither target URL remains in any affected description. Muscarine's Bandcamp, artist and KNOB TECH links, thanks and support text were preserved.
+
+**Status: complete — 14/14 applied and read-back verified.** See `audits/changes/2026-12-18-n04-legacy-link-cleanup-execution.md` for the execution record.
