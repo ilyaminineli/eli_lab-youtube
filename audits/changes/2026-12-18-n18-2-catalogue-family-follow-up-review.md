@@ -1,0 +1,78 @@
+# N18.2 — catalogue-family follow-up review (read-only)
+
+**Date:** 2026-12-18  
+**Channel account reference:** `220317`  
+**Metricool brand:** `9017699`  
+**Branch:** `main`  
+**Status:** read-only catalogue review recorded. No YouTube metadata or playlist writes were made.
+
+## 1. Scope and data quality
+
+The follow-up continued the N18.2 review across experimental film, CGI / computer graphics, sound art / sound design, audiovisual performance, animation / video art, and archive / historical works.
+
+Windsor.ai's public-video catalogue read returned **119 rows and 119 unique video IDs**, matching the N18.2 / repository baseline. The catalogue result carries `data_fetched_at = 2026-12-18T16:36:03Z`. Exact follow-up records were returned individually with fetch timestamps between `2026-12-18T16:34:57Z` and `2026-12-18T16:36:16Z`.
+
+**Important cache limitation:** Windsor.ai identified these results as cached. The connected trial does not provide on-demand refresh; its response says hourly refresh requires Standard or higher. A broader historical request was also rejected because the trial only includes the last 30 days of history. These results are a dated connector snapshot, not a guaranteed write-time read. Any future approved YouTube edit must begin with a fresh per-video read immediately before the write; do not use this cached snapshot as that pre-write check.
+
+The connector returned thumbnail URLs, but the image endpoints / source video pages could not be accessed for frame-level review in this session. No candidate is described here as visually inspected. Where the exact subject, depicted character, software or visual source cannot be established from the text record, the item remains held.
+
+## 2. Secondary candidate-family screen
+
+A narrow title / description / tag text screen was run over the 119 deduplicated public records. It returned the following candidate counts:
+
+| Search family | Candidates in this screen |
+|---|---:|
+| Experimental film | 19 |
+| CGI / computer graphics | 21 |
+| Sound art / sound design | 17 |
+| Audiovisual performance | 3 |
+| Animation / video art | 60 |
+| Archive / historical | 24 |
+
+These counts are a secondary discovery aid only. They use a narrower text-pattern screen than the editorial search used in the original N18.2 audit and are **not directly comparable** with the original counts (22 / 19 / 18 / 11 / 58 / 48). They do not supersede or rewrite the original baseline, and overlapping families remain intentional.
+
+## 3. Record-level follow-up
+
+| Video | Current evidence | Disposition |
+|---|---|---|
+| `kUCLW8sF78U` — Showreel 2024 | Description supports CG, animation, contemporary art, exhibitions, teaching, collaborations and artist-portfolio language. Current 8-tag set still includes `controversial content`, unsupported by the description. The live record also reports category `Music`. | Keep the exact 20-tag replacement in the main N18.2 audit **pending creator approval**. The category is a separate review item; do not change it as part of a tags-only proposal. No write. |
+| `5YdNlRgHuuk` — W | Description identifies an early video-collage study and says archive materials came from web.archive.org. Existing 23 tags already cover collage, experimental filmmaking, video art and hauntology. | No tag replacement recommended from metadata alone. An `Internet Archive` / archival-material tag could be considered only after confirming how the source material is used in the actual edit. No write. |
+| `B610CDVHkJY` — Trurly Fierndship | Current 9 tags describe 3D cat / CG imagery, Floppa, friendship, wild cats and meme context; `mushorts` remains unexplained by the text. The description does not establish that it is a typo or an unrelated tool reference. | Retain `mushorts` pending source or media evidence. Preserve the title spelling `Trurly Fierndship`; no correction is supported. No write. |
+| `MK1-yavSP3k` — Triple Baka | Description credits the source song to LamazeP, names Teto, Miku and Neru, identifies 3D animation / sound design and explicitly credits Blender 4.4.3 plus the `eli_lab` pipeline extension. Current list has 7 tags. | Likely high-specificity gaps include the named source characters and Blender, but whether the characters are visibly depicted and whether `Triple Baka Cover` precisely describes the audio treatment require media review. Keep this case separate from Teto-only videos. No tag replacement prepared or applied. |
+| `sFDSXxvOOHw` — REBIRTH | Description identifies an experimental CGI film and credits Art & Motion. Current tags include Cinema 4D and Unreal Engine, which are not named in the description. | Preserve the existing technical terms pending creator / production-record verification; do not infer or remove software tags from the description gap alone. No write. |
+| `ivePQpesR0w` — Minin-Serval | Description explicitly credits an early video-synthesis / generative-moving-image experiment, with music, visuals and sound design by Ilya Minin. Tags include Gen-2 and Luma Labs, not independently named in the description. | Keep the existing tool tags pending project-record verification. No additional software tag or removal recommended from this text-only pass. |
+| `N0LQomFjYAY` — DVAR – Ko Ki Ki | Title and description call it a dancing video; current tags include `DVAR animation`. | Possible format mismatch, but the text does not establish whether the dance footage is animated, composited or otherwise transformed. Inspect the video before changing the term. No write. |
+| `pqX2p3AFLTM` — Fighting Postmodernism (Official Basil Anniversary Video) | Description is a single sentence identifying a 10-second anniversary video. The 18 current tags reproduce a broad former upload-default vocabulary. | Strong review candidate, but the actual medium and sound / animation content are unknown from the description. Do not replace the inherited-looking tags with guessed medium terms. No write. |
+| `xM8jVXDDoa8` — RAVD Tower (Floor 211) | Description specifies a conceptual audiovisual gathering, RAVD Tower, the 211th floor, guest of honor Artem and chapter structure. Its 12 tags already cover the stated work and setting. | No change recommended. Preserve the location and event context. |
+| `5xEy5C2iNIY` — Industrial Sanitation and Occupational Hygiene | Description identifies mixed-media collage, cut-up, Dada, Gestalt associations, sound design and video collage. Current 14 tags closely reflect these specifics. | No change recommended. |
+| `5Zc2ybLKIzE` — Bored of Contemporary Art | The deliberately short description calls it an old ironic short; all 7 tags identify the title, contemporary art, irony and video form. | Brevity is intentional and the current tags are proportionate. No change recommended. |
+| `JchqmZXJ6vQ` — Baron (Баронъ) | Description explicitly states that the video-art work is unfinished and gives its absurdist / Prussian-baron premise. Current 12 tags already describe the status and content. | No change recommended. Preserve the unfinished state. |
+| `uYuEx85d8s0` — Vova Lilo mockumentary | Russian-language description and current tag set identify the mockumentary, St Petersburg underground, urban legend, absurdism and PARAZIT ART GROUP. | No change recommended. Preserve original Russian framing and group attribution. |
+| `wvOA4AV6ytU` — linearna zaležnosť | Description credits CG, music and rendering to Ilya Minin and the model to Ivan Netkachev; tags include the diacritic title, transliteration, sound art, electroacoustic music and CG video-art terms. | No change recommended. Preserve diacritics and model credit. |
+| `InpJyuAuIyM` — Taming the Serpent | Description gives authors, camera credit, Winzavod venue, 23 December 2022 date, performance concept and chapter timings. Existing 22 tags are specific to the place and performance. | No change recommended. Preserve the collaborative / venue provenance. |
+| `_KpvIF-fgs8` — Bogorodskoye (2022) | Description names the local-history book source, collaborators, cast, 2022 creation date, comedy, performance and historical reconstruction. | No change recommended. |
+| `YavJ8I_g74I` — Agonal Machines Afterparty | Description specifies Lachesis Club, Moscow, event date, participating acts, camera / visuals / sound credits and archive playlist. | No new change recommended; the global channel-name tag cleanup is already complete and must not be replayed. |
+
+## 4. Triple Baka source cross-check
+
+The public source record supports the description's identification of the **original Triple Baka song** as a Lamaze-P work featuring Hatsune Miku, Kasane Teto and Akita Neru. The source was released in 2008. This helps distinguish the underlying song's canonical cast from what is actually depicted in the creator's 3D film; the source credit alone does not prove that all three characters appear visually in this reinterpretation.
+
+References:
+- [Know Your Meme — Triple Baka](https://knowyourmeme.com/memes/triple-baka) — source / producer and canonical character trio.
+- [MusicBrainz — release “Tripe Baka”](https://musicbrainz.org/release/6f622ae8-ee51-4ede-acda-0d1db90a3bcc) — recording title `Triple Baka`, original title `驫麤～とりぷるばか～`, and composer credit to ラマーズP (Lamaze-P).
+
+## 5. Metricool independent check
+
+Metricool brand `9017699` was confirmed connected to YouTube channel `UCHGQDGcefrKtPa1kgjX20xw`, timezone `Europe/Moscow`. Current YouTube metric IDs were discovered before reading analytics; non-deprecated channel-evolution fields were used.
+
+For the requested 18 November–19 December 2026 window, Metricool returned 30 evolution rows. The returned `videoViews` values sum to 289; the latest subscriber snapshot in the rows is 328 on 17 December, with 2 gained and 1 lost across the returned series. The separate traffic-source connector returned zero rows. These are channel-level / Metricool-only observations, not per-video or tag-attributed results. They do not establish that tags produced any views and are not used to recommend metadata changes.
+
+## 6. N18.2 disposition and next gate
+
+- No YouTube metadata writes were made in this follow-up.
+- The Showreel 2024 20-tag replacement remains the only prepared exact replacement in this tranche; it requires the creator's explicit approval of the complete list before any write.
+- W, Trurly Fierndship and Triple Baka remain held for media/source verification. Do not remove `mushorts`, normalize the title spelling, or generalize Teto-only exclusions.
+- Also hold `N0LQomFjYAY` (dance / animation distinction), `pqX2p3AFLTM` (unknown medium) and software-tool terms on REBIRTH / Minin-Serval pending video or production-record review.
+- The original first-pass family counts remain unchanged. This follow-up's narrow text-screen counts are not a replacement baseline.
+- N17.1's manual YouTube Studio → Analytics → Trends validation remains pending and is not superseded by this work.
+- The next meaningful step for the held records is access to playable source videos or creator-supplied stills / production notes. Do not manufacture certainty from titles, thumbnails or tags alone.
