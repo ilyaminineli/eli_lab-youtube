@@ -228,3 +228,16 @@ Read [Shorts companion-link execution](audits/changes/2026-12-19-shorts-companio
 Each original description was read immediately before its own write; only `description` was updated; independent read-backs confirmed the appended link and unchanged original text. Total quota: 100 units. Do not repeat either write.
 
 The playlist shortlist is still approval-gated; no playlist additions were made in this action. Sergaj remains held pending creator confirmation; Serval remains unlinked. Subtitle tracks and covers are creator-handled; do not request screenshots or attempt caption / thumbnail changes. Preserve N18.2 and the already verified Teto Video Art cross-placement. N10 Batch 02 remains parked. Continue excluding vidIQ.
+
+
+### Latest continuation checkpoint — 19 December 2026: older catalogue metadata screen
+
+Read [older public catalogue metadata screen](audits/changes/2026-12-19-legacy-catalogue-metadata-screen.md). Metadata-only screening used the connector snapshot `2026-12-18T23:40:42Z`: 202 records total, 119 public, 44 unlisted and 39 private. Review findings are limited to the public 119. No screenshots / source media were inspected and no YouTube writes were made.
+
+Main findings:
+- 15 public videos contain old generic promotional / payment footers. Preserve all work-specific release metadata, artist / label / collaborator credits and historical source links; only the generic footer is proposed for removal. The exact batch remains approval-gated.
+- `WZVXwfq9-GM` has a separate smaller legacy contact footer, without the payment reference; review separately.
+- `LqmzfxUYRPI` has stale “I will provide more information soon” wording; `4iDHaZ6RXg4` has only `1_01`. Do not invent replacement descriptions; request creator context if these are to be expanded.
+- `xpfjvoySHk8` is a high-confidence category-only candidate: music video currently categorized Comedy, with the longer companion categorized Music. No change applied. `997vBAqNjm0` remains a medium-confidence Film & Animation vs Comedy question and should not be changed without creator judgment.
+
+Exact IDs, current fields, rationale and safe cleanup boundaries are in the report. Do not make any public edit until the creator approves the exact video / field / replacement set. Do not overwrite historical ELIAS ADAMS identity or release credits, or treat short / poetic descriptions as errors. The two approved Shorts description links remain applied / verified; the Teto Video Art playlist cross-placement and N18.2 remain intact. Playlist shortlist is still separately approval-gated. Subtitle tracks and covers are creator-handled; do not ask for screenshots. N10 Batch 02 remains parked. Continue excluding vidIQ. Stay on `main`.
