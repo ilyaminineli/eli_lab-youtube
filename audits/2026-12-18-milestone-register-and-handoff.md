@@ -336,6 +336,19 @@ The connected integration cannot read or write channel homepage sections. Apply 
 
 ### N18.2 — non-Vocal-Synth catalogue family audit
 
+**Status:** fresh 119-public-video inventory and first-pass media-family scan complete. Removed erroneous channel-name tag variants from 32 public videos; all 32 read-back verified. Additional video-level corrections are pending exact creator approval / media verification.
+
+- Detailed report: [N18.2 non-Vocal-Synth catalogue audit](2026-12-18-n18-2-non-vocal-synth-catalogue-audit.md).
+- Global cleanup log: [Channel-name variant cleanup](changes/2026-12-18-n18-channel-name-variant-cleanup.md).
+- Candidate-family counts from the initial text scan (overlapping): experimental film 22, CGI / computer graphics 19, sound art / sound design 18, audiovisual performance 11, animation / video art 58, archive / historical 48.
+- **Applied global correction:** removed exact tag variants `ELI LAB`, `Eli Lab`, `Eli LAB` and `EliLab` from 32 videos. Preserved valid `eli_lab` handle and all unrelated tags. Fresh read of all 32 IDs returned zero remaining name variants; all stayed Public.
+- **Pending approval — Showreel 2024 `kUCLW8sF78U`:** current set of 8 tags includes unsupported `controversial content`. A complete 20-tag proposed replacement based on the current description is recorded in the N18.2 report. Not applied.
+- **Held for content / source review:** `W` collage `5YdNlRgHuuk` (archival-source / collage context); `Trurly Fierndship` `B610CDVHkJY` (`mushorts` term); `Triple Baka` `MK1-yavSP3k` (source / character / CGI taxonomy). The Triple Baka description explicitly mentions Teto, Miku and Neru, so the Teto-only correction from other videos must not be generalized to it.
+- First-pass examples such as Bogorodskoye, Vova Lilo, Agonal Machines Afterparty, linearna zaležnosť and Taming the Serpent have good provenance / content detail in current descriptions and no immediate tag change was recommended from metadata-only review.
+- Next: review further experimental film, CGI, sound art, audiovisual performance and archive / historical records. Inspect content where production tools, characters or source material cannot be verified from metadata. Every additional public video edit requires a complete exact replacement list and specific approval.
+
+### N18.2 — non-Vocal-Synth catalogue family audit
+
 **Next scope:** review the remaining public catalogue for metadata family accuracy and consistency across experimental film, CGI / computer graphics, sound art, audiovisual performance, animation / video art, and archive / historical works.
 
 Rules:
