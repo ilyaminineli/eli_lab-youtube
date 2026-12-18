@@ -216,3 +216,12 @@ Read [public playlist coverage review](audits/changes/2026-12-18-public-playlist
 High-confidence proposed placements (all approval-gated, none applied): nature (2019) → Video Art / Experimental Film; Evocation Turtur → Performance / Installation; Triple Baka → Video Art / Experimental Film + CGI / 3D / Computer Art; Kuleshov Effect → Video Art / Experimental Film; Kill Nozi → Video Art / Experimental Film; coryx tetraque → Sound Art / Experimental Audio; REBIRTH → Video Art / Experimental Film + CGI / 3D / Computer Art; W → Video Art / Experimental Film; Miku birthday tribute → Music / UTAU / Vocal Synth. The report includes all 44 IDs and a lower-confidence tier. No playlist writes made.
 
 Channel About currently reads well and no change is recommended. The three N17 title / description / tag / category sets remain unchanged. Creator will handle subtitles and covers personally; do not ask for or attempt subtitle / thumbnail tasks. N18.2 and the approved Teto playlist addition remain preserved. N10 Batch 02 remains parked. Never use vidIQ.
+
+
+### Latest no-screenshot continuation — playlist / Shorts links
+
+Read [public playlist coverage review](audits/changes/2026-12-18-public-playlist-coverage-review.md) and [Shorts companion-link recheck](audits/changes/2026-12-18-shorts-companion-link-recheck.md). Live public playlist audit: 44 / 119 currently unassigned, down from 55; 11 older items now have memberships. High-confidence playlist suggestions are approval-gated; no new playlist write was made.
+
+Two missing Shorts description links have high-confidence full-work matches, but await creator approval: `_fpZ53gjZJ0` `ｒｅａｌ　ＴＥＴＳＴＥＲ` → `73vCFQFnsBs` Teto Cooking Performance; `oEGjDnbaNYk` `Teto?` → `dMIQJYp796A` full MV. Sergaj and Serval pairs remain held. No description write made.
+
+The creator will handle subtitle tracks and covers personally; do not ask for screenshot evidence or attempt caption / thumbnail changes. Preserve completed N18.2 and the previously approved Teto playlist addition. N10 Batch 02 remains parked. Continue excluding vidIQ.
