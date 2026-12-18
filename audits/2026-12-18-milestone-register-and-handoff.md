@@ -447,3 +447,16 @@ The next chat should begin by reading this register, [N17 recent-upload SEO revi
 - **Remaining gate:** first-party YouTube Studio → Analytics → Trends screenshots / transcribed cards for the three query groups. Current Studio docs describe Top searches as audience-and-saves based over 28 days and Audience interest as qualitative, based on videos watched more than 1,000 times per week over 28 days. Availability can vary by country / language / device.
 - Direct Google Trends numerical charts, YouTube autocomplete / search endpoints and logged-in Studio cards were inaccessible in this session. Do not invent indices or substitute channel-wide Analytics traffic sources. N17.1 is not complete until the Studio evidence is reviewed.
 - No public metadata writes were made. Continue excluding vidIQ.
+
+
+## N17.1 Studio Analytics export checkpoint — 18 December 2026
+
+The creator supplied the current 119-row public-video snapshot and Studio Analytics exports. Full metric definitions, ranges, rows and limitations are documented in [N17.1 Studio Analytics export review](audits/changes/2026-12-18-n17-1-studio-analytics-export-review.md).
+
+- Recent Studio channel-level report (20 Nov–18 Dec): 306 views, 4.127 watch hours, 3,810 impressions, 2.28% blended CTR. YouTube Search: **124 views / 40.5% of views**, 1,943 impressions, 2.57% CTR and 16.4% of watch hours. Playlists: 44 views / 14.4% of views but 40.0% of watch hours.
+- The visible channel-wide search-term detail returns nine terms / 37 views led by Yubikiri Genman, plus Fukkireta karaoke. 87 Search views are not represented in the visible terms. None of the disclosed terms matches N17.1's Teto / Bill Withers, Fuji / Aokigahara or Russian football-fan query groups.
+- Target-video rows: Teto cover 3 views / 53 impressions / 1.89% CTR; The Mountain Remembers 5 views / 39 impressions / 2.56% CTR; ZABIVER is absent from the 30-day content table. These are small samples; no per-video Search split is provided.
+- The latest 119-row CSV confirms all completed N18.2 tag replacements remain in place (W 24 tags, Trurly 8, Triple Baka 17, Showreel 20). Preserve them.
+- Rolling audience on 17 Dec: 116 monthly viewers (90 new / 22 casual / 4 regular), 328 subscribers. Long-range age distribution is concentrated in ages 18–44 (83.08% of views / 84.31% of watch time). Geography export contains no location rows.
+- **Important distinction:** these files are Studio Analytics exports, not the Studio Trends cards. The first-party Search baseline is now partially validated, but Top searches / Searched on YouTube, Audience interest and breakout / recent-video cards are still required for N17.1 closure. The search-term detail is channel-wide and privacy-threshold-limited; do not infer the 87 undisclosed views.
+- Existing N17 tag sets remain unchanged (19 / 33 / 26). No YouTube write was made. N18.2 is preserved; vidIQ remains excluded.
