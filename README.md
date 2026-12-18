@@ -120,3 +120,6 @@ See [EXP-001](experiments/2026/EXP-001-sayonara-mo-naku/README.md).
 
 
 **Playlist coverage refresh (18 Dec 2026):** latest live membership read finds 44 / 119 public videos without playlist membership, down from the earlier audit's 55; 11 prior queue items now have memberships. See [current playlist coverage review](audits/changes/2026-12-18-public-playlist-coverage-review.md) for all current IDs and an approval-gated semantic shortlist. The strongest fits are nature (2019), Evocation Turtur, Triple Baka, Kuleshov Effect, Kill Nozi, coryx tetraque, REBIRTH, W and the Miku birthday tribute. No playlist changes were made. Subtitle tracks and covers are owner-handled; N10 Batch 02 remains parked.
+
+
+**No-screenshot catalogue work:** current public playlist inventory is 44 / 119 unassigned (11 items from the older 55-video queue now have placements). Two missing Shorts-to-full-work links have strong companion matches, but await approval before insertion. See [playlist coverage review](audits/changes/2026-12-18-public-playlist-coverage-review.md) and [Shorts companion-link recheck](audits/changes/2026-12-18-shorts-companion-link-recheck.md). The creator handles subtitle tracks and covers personally; caption and thumbnail tasks are excluded.
