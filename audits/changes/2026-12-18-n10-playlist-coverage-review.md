@@ -5,7 +5,7 @@
 **Repository:** `ilyaminineli/eli_lab-youtube`  
 **Branch:** `main`  
 **YouTube account reference:** `220317`  
-**Status:** live inventory and 55-record metadata review complete; creator-approved Batch 01 submitted (21/21 successful write responses); final membership verification pending because the immediate read-back returned stale pre-write memberships.
+**Status:** Batch 01 applied and verified: 21/21 successful write responses and 21/21 exact memberships confirmed by an independent playlist-centric read. The initial video-centric response was stale; no writes were replayed.
 
 ## Why this milestone exists
 
@@ -137,7 +137,7 @@ No playlist add is proposed for these records in this pass.
 
 ## Execution protocol and approval gate
 
-The exact Batch 01 list above was approved and submitted. All 21 add actions returned success responses. The subsequent read-back still showed the pre-write memberships, so the additions are **submitted but not yet independently verified**; see the execution record below.
+The exact Batch 01 list above was approved, applied and verified. A playlist-centric read confirmed all 21 exact memberships; see the execution record below.
 
 Every add operation costs 50 units of YouTube API quota; 21 additions would use 1,050 units. Before applying an approved batch:
 
@@ -145,7 +145,7 @@ Every add operation costs 50 units of YouTube API quota; 21 additions would use 
 2. Confirm it is still public and the proposed playlist is still absent.
 3. The creator approved the exact video-to-playlist map.
 4. All 21 approved adds were submitted once and returned success responses; see the execution record below.
-5. The immediate read-back returned stale pre-write memberships; obtain a genuinely fresh read before declaring completion. Do not retry successful calls merely to test them.
+5. The playlist-centric read returned all 21 exact memberships. The initial video-centric view remained stale; no successful call was replayed.
 6. Record exact results in this file and the milestone register.
 
 Do not remove existing memberships in N10. Do not create new playlists merely to place more videos. A video may properly remain unplaced when no existing playlist is an accurate fit.
@@ -184,10 +184,11 @@ Do not remove existing memberships in N10. Do not create new playlists merely to
 | `5Zc2ybLKIzE` | Shorts / Micro Works | 1/1 success |
 | **Total** | **21 exact additions** | **21/21 success** |
 
-**Immediate read-back:** the subsequent catalogue query returned all 11 videos but still showed their pre-write playlist memberships; none of the 21 additions was visible in that read. The connector did not provide a useful cache-age value. This is therefore **not yet independently verified**; the read-back does not establish that the writes failed.
+**Read-back chronology:**
+- The immediate video-centric query returned all 11 videos but showed their pre-write playlist memberships. That response was stale and did not prove that the writes failed.
+- A separate playlist-centric read, filtered to the five destination playlists, returned 129 membership rows and included **all 21 exact approved video-to-playlist pairs**. Every requested pair was present; no target pair was missing.
+- A later video-centric query continued to return the old membership view. The successful playlist-centric read is the independent verification used for this batch; the stale response was not treated as a reason to replay writes.
 
-**Replay policy:** do not replay any of the 21 successful add calls merely because the immediate read-back is stale. A repeated add could spend another 50 quota units per request. Verify through a genuinely fresh YouTube catalogue read or YouTube Studio first. If a fresh read proves an individual approved membership is absent, reconcile only that specific membership before considering any further write.
+**Final result:** 21/21 write responses successful; 21/21 approved memberships confirmed by the playlist-centric read; all 11 videos remain public. No write calls were replayed.
 
-No existing playlist memberships were removed. No new playlists were created. No titles, descriptions, tags, categories, privacy settings, captions, thumbnails or artwork were changed.
-
-**Status:** 21/21 add actions submitted successfully; 0/21 immediately visible in the stale read-back; final membership verification pending.
+The 21 successful add calls used 1,050 YouTube API quota units at 50 units per addition. No existing memberships were removed. No new playlists were created. No titles, descriptions, tags, categories, privacy settings, captions, thumbnails or artwork were changed.
