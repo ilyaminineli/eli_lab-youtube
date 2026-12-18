@@ -207,15 +207,16 @@ N09 follows the project purpose: help viewers find the actual work while preserv
 
 ### N10 — playlist coverage and archive navigation
 
-**Status:** active; Batch 01 complete and independently verified (21/21 exact additions across 11 public videos). The initial video-centric read was stale; an independent playlist-centric read filtered to the five destination playlists returned all 21 approved video-to-playlist pairs. No writes were replayed.
+**Status:** active; Batch 01 complete and independently verified (21/21 exact additions across 11 public videos). Batch 02 exact proposal prepared (40 additions across 27 videos), awaiting creator approval; no Batch 02 YouTube writes have been made. One candidate remains intentionally deferred pending direct media review.
 
 Pre-write baseline: 119 unique public videos, 237 connector rows, 55 videos without playlist membership, and 13 existing playlists. All 11 Batch 01 videos were re-read immediately before writing; each remained public and all target memberships were absent.
 
 - **Batch 01:** 21/21 approved add actions returned success responses and 21/21 exact memberships were confirmed by the playlist-centric read. [Full proposal and execution log](changes/2026-12-18-n10-playlist-coverage-review.md).
-- **Follow-up:** 28 additional records have plausible existing-playlist fits and remain deferred for a separate exact proposal / review.
-- **Hold:** 16 records remain unplaced pending stronger content, provenance or format context.
+- **Batch 02 proposal:** [Exact proposal](changes/2026-12-18-n10-playlist-coverage-review-batch-02-proposal.md) contains 40 exact additions across 27 of the 28 follow-up candidates. The remaining candidate, Happy birthday, Hatsune Miku! (sVuzaGUlmkY), stays unplaced until the media confirms a vocal-synth pathway.
+- **Approval gate:** Batch 02 is proposed only. No YouTube playlist changes are authorized or made. If approved, re-read all 27 videos for public status and all 40 target memberships immediately before writing.
+- **Hold:** 16 additional records remain unplaced pending stronger content, provenance or format context.
 - No existing playlist memberships were removed and no new playlists were created.
-- From the pre-write 55 unplaced videos, 11 are now placed by this verified batch; 44 remain for the 28-record follow-up review and 16 held records. Do not force placement where no existing playlist accurately fits.
+- From the pre-write 55 unplaced videos, 11 are now placed by Batch 01; the 44 still unplaced comprise 28 Batch 02 candidates and 16 held records. If all 40 proposed Batch 02 additions are approved and applied, 17 would remain intentionally unplaced: one deferred candidate plus the 16 held records. Do not force placement where no existing playlist accurately fits.
 
 The 21 successful add calls used 1,050 YouTube API quota units (50 per add). The initial video-centric query returned stale memberships, but the subsequent playlist-centric query confirmed all exact target pairs; no call was replayed.
 ### N11 — native Shorts Related video settings
