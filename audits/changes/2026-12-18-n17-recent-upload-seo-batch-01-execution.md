@@ -4,7 +4,7 @@
 **Channel:** ELI LAB / @elilab  
 **Account:** connected YouTube account 220317  
 **Branch:** `main`  
-**Status:** partially applied. Two approved changes succeeded and were read-back verified. Two attempted tag replacements were rejected by YouTube; no replacement tags were applied to those records.
+**Status:** Batch 01 complete. Four approved field updates were ultimately applied and read-back verified. Two initial tag attempts were rejected; shorter approved replacement sets subsequently succeeded.
 
 ## Approved scope
 
@@ -19,7 +19,7 @@ The creator approved the exact three-record N17 proposal. No title, category, vi
 | `jAOHy_f2_mw` — ZABIVER CITY | Replace full tag list with 28 approved tags and replace only the first description sentence | Combined request rejected: HTTP 400, “The request metadata specifies invalid video keywords.” | No tag change applied. |
 | `jAOHy_f2_mw` — ZABIVER CITY | Apply the already-approved first-sentence description replacement independently | Accepted | Exact new opening read back. Title, tags, public status and category unchanged. |
 
-Four update requests were submitted. The action documentation states 50 quota units per update request (nominal 200 units across four requests); the connected interface does not expose a remaining-quota counter or separately report quota charging for rejected requests. Do not repeat any successful update.
+Six update requests were submitted across initial attempts and approved retries. Four writes succeeded (nominal 200 quota units); two were rejected (nominal additional 100 units, charge not separately reported). Maximum nominal exposure is 300 units; the connector does not expose remaining quota or confirm whether rejected calls were charged. Do not repeat any successful update.
 
 ## 1. LhG2-rGY2eY — Ain't No Sunshine / Kasane Teto
 
@@ -71,9 +71,9 @@ The approved 40-tag replacement was rejected by YouTube with HTTP 400: `The requ
 
 Subsequent read-back still returns the prior 40 tags (443 characters), including `yama` and `shrine Japan`. The attempted replacement did not change the video.
 
-### Revised tag proposal — awaiting renewed approval
+### Revised 33-tag replacement — applied and verified
 
-The initial proposed 40-tag list was 461 characters and was rejected. The following shorter candidate retains the original title / place identity, principal English and Japanese place names, the actual medium, credited voicebanks and field-recording context. It deliberately removes several low-priority overlaps. It is **not approved or applied**.
+The original 40-tag list (461 characters) was rejected. This shorter replacement was subsequently approved, applied once and verified through a fresh live read-back. It retains the bilingual title / place identity, medium, credited voicebanks and field-recording context while removing low-priority overlaps.
 
 **Proposed complete 33-tag list (371 characters; UTF-8 encoded size 475 bytes):**
 
@@ -135,9 +135,9 @@ ZABIVER CITY is an absurdist short film about an offnik who wakes up to find his
 
 The rest of the description was preserved exactly. Read-back confirmed the old title, old tag set, public status and category remain unchanged.
 
-### Revised tag proposal — awaiting renewed approval
+### Revised 26-tag replacement — applied and verified
 
-The initial proposed 28-tag list was 463 characters and was rejected. The following shorter candidate removes additional broad overlap while retaining the project name, source terminology, cultural context, episode identity and film format. It is **not approved or applied**.
+The original 28-tag list (463 characters) was rejected. This shorter replacement was subsequently approved, applied once and verified through a fresh live read-back. It retains the project name, source terminology, cultural context, episode identity and film format while removing generic overlap.
 
 **Proposed complete 26-tag list (433 characters; UTF-8 encoded size 438 bytes):**
 
@@ -189,3 +189,25 @@ The revised candidates are below 450 characters and, for the Japanese-heavy Moun
 ## Next step
 
 Request renewed approval only for the two revised complete tag lists above. If approved, re-read both exact current tag lists immediately before one write per video, apply only the revised tags, and verify the final full lists. No further changes to ZABIVER CITY's description are needed; its approved opening sentence is already read-back verified.
+
+
+## Post-approval execution — revised tag replacements
+
+After the creator approved the two shorter complete replacement sets, the exact live records were re-read immediately before writing:
+- `wpBQbRItMnc` remained public, category Music, with the original title / description and prior 40-tag list.
+- `jAOHy_f2_mw` remained public, category Film & Animation, with the approved opening description and prior 28-tag list.
+
+One update request per video was submitted. Both returned success. A fresh filtered connector read verified the complete replacement lists: 33 tags for The Mountain Remembers and 26 tags for ZABIVER CITY. Both videos remained public and both categories were unchanged. No other YouTube fields were changed.
+
+## N17.1 — next research pass: organic tag demand and trend
+
+The creator's next priority is to test whether the applied tags have genuine search demand, momentum and manageable competition. This pass is research-only:
+- Use YouTube Studio Trends as the audience-first source.
+- Compare terms in Google Trends with the search property set to YouTube.
+- Use TubeBuddy Keyword Explorer / Search Explorer as a third-party estimate and inspect competing videos.
+- Record date, country, language, time window, estimated demand, competition, result quality, topical fit and confidence.
+- Use channel-level Search traffic queries where available, but do not attribute views or impressions to individual tags.
+- Classify tags Keep / Test / Replace / Remove and preserve identity / provenance terms even when broad demand is low.
+- No further tag changes until the measured report and a separate exact approval exist.
+
+The creator has rejected Ahrefs for this use case because the integration did not work well; paid ads and campaign optimisation are not project goals. Do not make Ahrefs or ad tools part of the recommended workflow.
