@@ -407,3 +407,13 @@ The next chat should begin by reading this register, [N17 recent-upload SEO revi
 
 - **Showreel execution:** creator approved the exact 20-tag replacement after the follow-up review. The write action returned success; the first read-back was stale, so it was not retried. A second independent per-video query returned 20 unique tags with exact set equality at `2026-12-18T17:37:31Z`. Category `Music` stayed unchanged. See [Showreel execution log](changes/2026-12-18-n18-2-showreel-2024-tags-execution.md).
 - **Next gate:** use playable source video or creator-provided stills / production notes to resolve held cases. Any metadata change still requires a fresh immediate pre-write read, a complete replacement list and specific creator approval.
+
+
+## Continuation checkpoint — 18 December 2026, N18.2 / N17.1
+
+- Repository branch check returned `main` as the only branch. No branch was created or switched.
+- Fresh Windsor.ai per-video metadata for W `5YdNlRgHuuk`, Trurly Fierndship `B610CDVHkJY` and Triple Baka `MK1-yavSP3k` was returned at `2026-12-18T17:56:21`; all remain public and all report captions unavailable. The source video pages could not be opened through this session. No frame-level review or YouTube write occurred.
+- W's current record has 22 tags and explicitly states that its archive materials came from `web.archive.org`. Trurly remains at 9 tags; `mushorts` and `karacal` remain unexplained. Triple Baka remains at 7 tags; its description explicitly credits Blender 4.4.3 and LamazeP's source song, but does not establish which characters are visibly depicted. Exact values and review questions are in [media-access checkpoint](changes/2026-12-18-n18-2-media-access-and-n17-1-studio-trends-check.md).
+- W, Trurly Fierndship and Triple Baka remain held for actual media review. Request source videos / short excerpts or creator-exported stills with timestamps and production notes. Do not infer depiction or correct title / tag spellings from metadata alone.
+- N17.1's Studio Trends validation remains open: the logged-in Studio Trends cards are not exposed through Windsor.ai or Metricool. Obtain first-party screenshots / transcribed values for the query groups in the N17.1 audit. Do not treat channel-wide Analytics search terms as a substitute.
+- No titles, descriptions, tags, categories, privacy states, playlists or thumbnails were changed. All public write paths remain approval-gated; vidIQ remains excluded.
