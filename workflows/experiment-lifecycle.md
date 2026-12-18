@@ -32,7 +32,7 @@ Record:
 - Verify Japanese spelling, names, credits, project links and platform terminology.
 - Check tag character constraints and field-specific limitations.
 - Separate fields that can be randomized in a platform test from fields that require before / after analysis.
-- Do not prepare or alter thumbnail artwork; request the creator's supplied cover only when needed for a platform action the creator explicitly asks to make.
+- Cover artwork is entirely creator-owned. Do not generate, edit, upload, replace or otherwise manipulate thumbnails. You may analyze thumbnail analytics as part of performance reporting, but leave all cover assets and platform actions to the owner.
 
 ## 5. Approval
 No public changes without explicit approval for the exact video and fields. General channel access or a broad instruction to improve the channel does not authorize every possible public edit.
