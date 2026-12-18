@@ -145,3 +145,10 @@ Read `audits/changes/2026-12-18-n18-2-creator-supplied-media-review.md` for the 
 - Triple Baka: source imagery includes the Teto / Miku / Neru trio; the creator describes the audio as an ambient cover of Lamaze-P's track. Proposal adds the three character names in English and Japanese, `ambient cover`, `ambient music`, `Blender 4.4.3` and `Triple Baka` (17 total). Do not misidentify the blue-haired story character as Miku or use private contextual identity as a public tag.
 
 Do not write any tags until the creator approves each complete exact replacement list. After approval, make a fresh per-video read immediately before writing and verify each result independently. N17.1 remains open for screenshots / transcription of first-party Studio Trends cards. Never use vidIQ.
+
+
+### Latest checkpoint — N18.2 media tag execution complete
+
+All three creator-approved complete replacement sets were applied successfully as tags-only updates and independently verified by alternate non-aggregated per-video reads with exact set equality: W `5YdNlRgHuuk` **24/24**, Trurly Fierndship `B610CDVHkJY` **8/8**, Triple Baka `MK1-yavSP3k` **17/17**. Each first read-back returned the old cached list; no successful write was replayed. Only tags were changed; no titles, descriptions, categories, privacy, playlists or thumbnails were changed. Total quota cost was 150 units. Read the [execution log](audits/changes/2026-12-18-n18-2-media-tag-replacements-execution.md) for exact lists / timestamps and [media review](audits/changes/2026-12-18-n18-2-creator-supplied-media-review.md) for visual evidence.
+
+**N18.2's three media-dependent cases are complete. N17.1 remains open** for first-party YouTube Studio → Analytics → Trends screenshots or transcribed cards for the query groups in its audit. Do not substitute channel-wide Analytics search terms. Keep N10 Batch 02 parked, do not replay any completed N01–N18 writes, and never use vidIQ.
