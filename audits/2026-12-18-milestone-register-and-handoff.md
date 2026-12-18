@@ -186,18 +186,18 @@ These are the next work packages, **not completed edits**. Do not turn review qu
 
 ### N09 — contextual tag relevance audit
 
-**Status:** in progress — batch 01's two duplicate-only updates are applied and read-back verified. Batch 02 contains eight exact duplicate / placeholder-only proposals awaiting creator approval; no batch 02 YouTube writes have been issued. The purpose is relevance and discoverability, not reducing tag counts as an end in itself.
+**Status:** in progress — batch 01's two duplicate-only updates are applied and read-back verified. Batch 02's eight exact creator-approved duplicate / placeholder updates were submitted successfully, but the immediate post-write read returned the pre-write lists from a 23-second-old cache; verification is pending. Do not replay these writes.
 
-The public catalogue contains 119 unique public videos, with 47 records at 25 or more tags. Current N09 breakdown:
-- Batch 01: nine priority records reviewed; two duplicate-only updates verified; seven remain held for media / archive-context inspection.
-- Batch 02: eight additional public records reviewed. Exact proposed replacements remove only case-only duplicates or one literal `undefined` placeholder. Complete current and proposed lists are in [N09 contextual tag review — batch 02](changes/2026-12-18-n09-contextual-tag-review-batch-02.md). Approval is required before any write.
-- 30 other high-tag records have not yet received an individual contextual review.
+The public catalogue contains 119 unique public videos, with 47 records at 25 or more tags on the baseline inventory. N09 is a relevance and discoverability audit, not a target-count reduction exercise.
 
-Batch 02 proposals cover `ZmDWPp12Pak`, `LqmzfxUYRPI`, `cK57_pyetCY`, `yrhaxUmj_3A`, `25iX75ntROo`, `mGKYctn7TOo`, `O0JdFj6ZYUQ` and `XKdVkUc8q80`. Changes are limited to duplicate capitalization variants or the non-search placeholder `undefined`. Preserve the multilingual title variants, historical creator terms, project identifiers, KNOB TECH / Danya Chronic references and the rest of each current tag set.
+Current N09 breakdown:
+- Batch 01: nine priority records reviewed; two duplicate-only updates applied and verified; seven remain held for media / archive-context inspection.
+- Batch 02: eight additional public records reviewed; all eight exact replacements were approved, passed pre-write baseline checks and returned successful update responses. Immediate read-back showed the old values for all eight in a 23-second-old connector cache, so these updates are **submitted but not yet read-back verified**. Full lists and execution evidence are recorded in [N09 contextual tag review — batch 02](changes/2026-12-18-n09-contextual-tag-review-batch-02.md). Do not replay them.
+- 22 other high-tag records remain untriaged after batch 02; content-dependent reviews remain open for the 7 held candidates in batch 01 and the deferred content reviews documented in batch 02.
 
-Do not use counts alone as a reason to delete tags. Review each term for its value as a search phrase: exact work / title, canonical artist and alias, subject, format, genre, production technique, collaborator, language, place, genuine influence or archive context. Prefer these specific signals over generic SEO filler. Keep uncertain ASMR, Polish-culture, queer-culture, horror / film influence and other content-dependent terms until the actual media or reliable source context is inspected.
+Batch 02 covers `ZmDWPp12Pak`, `LqmzfxUYRPI`, `cK57_pyetCY`, `yrhaxUmj_3A`, `25iX75ntROo`, `mGKYctn7TOo`, `O0JdFj6ZYUQ` and `XKdVkUc8q80`. Only case-only duplicate spellings or the literal `undefined` placeholder were proposed for removal; no substantive search phrase, collaborator, product, artist or archive term was changed by design.
 
-Deferred content review includes `5YdNlRgHuuk` (potential generic promotional / unsupported tag block), `cKYk2ivIVfE` (ASMR / sound / production tags require audio review), and the seven held first-pass records from batch 01. Continue with the 30 untriaged records after this proposal batch is resolved. Each exact replacement requires approval, full-list write, read-back verification and a change log.
+For the remaining records, evaluate relevance to subject, medium, collaborators, terminology, language, place, genuine influences and audience search phrasing. Prefer recognizable and specific terms over generic SEO filler. Preserve canonical names, historical ELIAS ADAMS credits, collaborator / product terms, archive identifiers, and intentional cultural / queer / artistic references. Obtain approval for each complete replacement before writing, then verify the full tag set.
 
 ### N10 — playlist coverage and archive navigation
 
