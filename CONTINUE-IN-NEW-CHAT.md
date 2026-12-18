@@ -80,21 +80,21 @@ Use free tools only: YouTube Studio Trends, autocomplete, Google Trends and manu
 ```text
 "Ilya Minin" eli_lab "digital art" "experimental animation" "sound design" "multimedia art" "contemporary digital artist" "audiovisual art" "computer graphics art" "abstract video art" "experimental sound art" "Ilya Minin Eli" "Eli Minin" "ELIAS ADAMS" エリさん イリヤミニン "experimental film" "sound art" "experimental music" "electronic music" "vocal synth" UTAU Vocaloid "Synthesizer V" VoiSona "field recordings" "performance art" folklore "digital mythology"
 ```
-This preserves 11 current terms, removes `creative animation` and `avant-garde animation`, and excludes the erroneous uppercase brand keyword.
+This preserves 11 current terms, removes `creative animation` and `avant-garde animation`, and excludes the erroneous uppercase brand keyword. The creator confirms it is saved in Studio.
 
 **Approved Upload defaults (four tags):**
 ```text
 Ilya Minin, Eli, eli_lab, Ilya Minin Eli
 ```
-This removes generic genre / medium tags from the default template. Add those selectively to each actual upload. YouTube says upload defaults affect web uploads through youtube.com/upload, not mobile or video-editor uploads.
+This removes generic genre / medium tags from the default template. The creator confirms it is saved in Studio. Add descriptive tags selectively to each actual upload. YouTube says upload defaults affect web uploads through youtube.com/upload, not mobile or video-editor uploads.
 
-**Application limitation:** the connected Windsor.ai YouTube integration has no Channel Keywords or Upload defaults write action. Both settings proposals are approved but remain unsaved; the creator must paste them manually into the respective Studio settings screens.
+**Application limitation:** the connected Windsor.ai YouTube integration has no Channel Keywords or Upload defaults write action. The creator now confirms both settings have been saved manually in Studio. The connector cannot independently read either setting.
 
-**Kagamine Rin correction:** the creator confirmed that the correct spelling is `Kagamine Rin`. One update call for `2fLbsIePb-U` changed the description's two occurrences and replaced the full tag list with `Kagamine Rin`; the action returned success. The following connector read-back still returned the old description and tags, so persistence is **unverified**. Do not replay the write; confirm the live record in Studio or with an independent fresh read first.
+**Kagamine Rin correction:** the creator confirmed that the correct spelling is `Kagamine Rin`. The description's two occurrences and full tag list have now been read back with `Kagamine Rin`; the correction is applied and verified.
 
-Three video-level fit checks remain: `DoYyGbaN1tE` (UTAU video carrying a Vocaloid tag), `oEGjDnbaNYk` (Teto video with Miku / Vocaloid tags), and `LqmzfxUYRPI` (Teto / Miku references). Inspect the media before changing them.
+`DoYyGbaN1tE` is now corrected: its inaccurate `Vocaloid` tag was removed while the other 14 tags were preserved, and a non-aggregated read-back confirmed the new 14-tag set. Two Teto/Miku cases remain held: `oEGjDnbaNYk` and `LqmzfxUYRPI`. The Fukkireta original / karaoke pair also remains held for source / media review.
 
-No other public metadata has been changed. Every further video tag replacement still requires a complete exact proposal and individual approval.
+The two completed corrections are documented in `audits/changes/2026-12-18-n18-video-metadata-corrections.md`. Do not repeat successful writes. Any new video tag replacement still requires a complete exact list and approval.
 
 
 ### N10 — parked execution checkpoint
