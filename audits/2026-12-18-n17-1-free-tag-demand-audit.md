@@ -181,3 +181,14 @@ The creator clarified that ELI LAB is **not oriented toward the Russian-speaking
 The overview recommendations are useful niche-discovery cards, but they are not per-query search evidence. The screenshots do not show Audience interest, Searched on YouTube / Top searches or search-specific Breakout results for our target terms. See [Studio Trends landing-page review](changes/2026-12-18-n17-1-studio-trends-landing-review.md) for the revised capture procedure and separate English / Japanese query lists.
 
 **Status:** N17.1 remains partially validated / per-query Studio Trends review open. Existing N17 tag sets remain unchanged. No public write was made; preserve completed N18.2 changes.
+
+
+## Current Research UI and caption status — 18 December 2026
+
+The creator's screenshots show the new **Research** tab, not merely the older Trends landing page. YouTube Help now documents Studio → Insights → Research, with filters including Type, Views, Watched by my viewers, Outlier Score, Upload date, Subscribers, Duration and Channel age. The creator's interface also visibly includes a Language filter, currently closed. Use `Watched by my viewers` to isolate audience overlap; Language filters the content/results returned and is not itself an audience-language selector. The research protocol is now separate English / Japanese lanes, Videos and Shorts separately, while avoiding Russian-community benchmarking. Details and exact query sets: [Research and caption-status review](changes/2026-12-18-n17-1-research-and-caption-status-review.md).
+
+The new public comparison found current Teto activity in English and Japanese Vocal Synth lanes (including recent Teto English covers); Mount Fuji has adjacent ambient / aerial environmental video activity, but this is not a direct style match; no convincing English-language YouTube demand evidence was found for ZABIVER's exact Russian football-fan terms. Current recommendation remains to preserve all 19 / 33 / 26 tags.
+
+A fresh connector read at `2026-12-18T19:50:47` returns caption flags: Teto `false`, Mountain `true`, ZABIVER `true`. The API exposes only a boolean, not language, track status, provenance, text or timing. No Studio Subtitle page or SRT/VTT for these three videos was supplied; no track was read or changed. **Caption verification remains blocked pending Studio → Subtitles track-list screenshots / SRT/VTT exports.**
+
+The approved Teto Video Art / Experimental Film playlist cross-placement was already applied and verified separately. No additional playlist, title, description, category or tag write was made. N17.1 remains partially validated pending per-query Research evidence and actual subtitle-track verification. Preserve all completed N18.2 work.
