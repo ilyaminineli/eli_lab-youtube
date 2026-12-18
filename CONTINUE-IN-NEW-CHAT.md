@@ -198,3 +198,12 @@ Recent Studio source data: Search 40.5% of views, playlists 40.0% of watch time.
 ### Latest N17 playlist action — Teto cross-placement applied
 
 Creator approved one additional playlist placement for `LhG2-rGY2eY` (Ain't No Sunshine / Kasane Teto). The write succeeded; independent per-video read-back confirms both `Video Art / Experimental Film` and the existing `Music / UTAU / Vocal Synth` memberships. No other fields or memberships changed. Exact pre-write / read-back times and playlist item ID: [execution log](audits/changes/2026-12-18-n17-teto-video-art-playlist-add-execution.md). This one-off action does not reactivate N10 Batch 02. Next: check Teto's captions in Studio (connector flag false), verify the published subtitle languages on The Mountain Remembers and ZABIVER, and continue separate English / Japanese Studio Trends cards. Preserve N18.2.
+
+
+### N17.1 latest — new Research UI and subtitle evidence required
+
+Read [Research and caption-status review](audits/changes/2026-12-18-n17-1-research-and-caption-status-review.md) before continuing. The Studio page shown by the creator is the new **Research** destination (Studio → Insights → Research), not the older Trends layout. Official filters include Videos / Shorts, `Watched by my viewers`, Outlier Score, Upload date, Views, Subscribers, Duration and Channel age. The screenshot's Language filter filters result language; it is not audience language. Use English / Japanese lanes and `Watched by my viewers` to isolate channel-audience overlap.
+
+Latest connector caption flags at 19:50:47 UTC: Teto cover false, The Mountain Remembers true, ZABIVER true. The API exposes only a Boolean, no track languages/status/source/text/timing. Direct public video pages weren't accessible; no subtitle files/screenshots supplied. Obtain Studio → Subtitles track lists for the three videos, including languages and Published / Draft / In progress / automatic status; SRT/VTT downloads are preferred for content / timing review. Teto first; do not publish/replace anything without reviewing existing human-authored work and approval.
+
+Public English / Japanese checks support retaining existing 19 / 33 / 26 tags. No N17 metadata changes recommended. Teto's previously approved Video Art playlist addition remains applied / verified. Preserve N18.2; N10 Batch 02 parked; never use vidIQ.
