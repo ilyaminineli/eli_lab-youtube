@@ -317,19 +317,36 @@ The connected integration cannot read or write channel homepage sections. Apply 
 
 ### N18 — channel keywords and video-tag architecture
 
-**Status:** N18.1 catalogue audit complete. The creator confirms both approved Studio settings have been saved. Four YouTube video-level corrections are applied and read-back verified. The Fukkireta original / karaoke pair remains held for source / media review.
+**Status:** N18.1 catalogue audit complete. The creator confirms both approved Studio settings have been saved. Six YouTube video-level corrections are applied and read-back verified across six uploads. **Next: N18.2 non-Vocal-Synth catalogue family audit.**
 
 - Detailed audit: [N18.1 channel keywords and Vocal Synth tag audit](2026-12-18-n18-channel-keywords-and-vocal-synth-tag-audit.md).
-- Execution logs: [Kagamine / UTAU corrections](changes/2026-12-18-n18-video-metadata-corrections.md) · [Teto-only corrections](changes/2026-12-18-n18-teto-only-metadata-corrections.md).
+- Execution logs: [Kagamine / UTAU corrections](changes/2026-12-18-n18-video-metadata-corrections.md) · [Teto-only corrections](changes/2026-12-18-n18-teto-only-metadata-corrections.md) · [Fukkireta source / karaoke corrections](changes/2026-12-18-n18-fukkireta-source-and-karaoke-metadata.md).
 - Live catalogue baseline: 119 public videos; N18.1 identified 43 public Vocal Synth-related candidates.
 - **Channel Keywords:** creator confirms the approved 454-character set is saved in Studio. The connector cannot independently read Channel Keywords.
 - **Upload defaults:** creator confirms the approved four-tag identity-only set `Ilya Minin, Eli, eli_lab, Ilya Minin Eli` is saved in Studio. The connector cannot independently read Upload defaults.
-- **Dymohod `2fLbsIePb-U`:** description plot line and Credits now both say `Kagamine Rin`; current 14-tag set includes `Kagamine Rin`. Fresh live read verified the correction after earlier stale reads.
+- **Dymohod `2fLbsIePb-U`:** description plot line and Credits now both say `Kagamine Rin`; current 14-tag set includes `Kagamine Rin`. Fresh live read verified.
 - **二十歳 `DoYyGbaN1tE`:** removed only the inaccurate `Vocaloid` tag from an original UTAU work. Preserved other 14 tags. Non-aggregated read-back confirmed 14 tags and no `Vocaloid`.
 - **Teto? `oEGjDnbaNYk`:** creator clarified only Kasane Teto appears. Removed 12 Miku / Teto-and-Miku / Triple Baka aliases, preserved other 27 tags. Fresh read confirms zero Miku / Triple Baka tags.
 - **Tetopocalypsis Gallery Version `LqmzfxUYRPI`:** creator clarified only Kasane Teto appears. Removed 12 Miku / Teto-and-Miku / Triple Baka aliases, preserved other 25 tags. Fresh read confirms zero Miku / Triple Baka tags.
-- **Held, unchanged:** Fukkireta original / karaoke pair `yrhaxUmj_3A` / `cK57_pyetCY`, pending direct source / media review. Do not infer relevance from metadata alone.
-- No title, thumbnail, category, privacy, playlist, caption or unrelated description fields were changed in these four verified corrections.
+- **Fukkireta main `yrhaxUmj_3A`:** removed 12 Miku / Teto-and-Miku / Triple Baka aliases; preserved other 25 existing tags and added English / Japanese source-song and producer names. Added source credit to description. Current tag count 36; fresh read confirms zero Miku / Triple Baka terms.
+- **Fukkireta karaoke `cK57_pyetCY`:** removed the same 12 Miku / Teto-and-Miku / Triple Baka aliases; preserved other 25 existing tags, added source-song / producer tags plus four karaoke-specific tags. Normalized source credit; retained the link to the main video. Current tag count 40; fresh read confirms zero Miku / Triple Baka terms.
+- Source identity: `おちゃめ機能` / Ochame Kinou / Mischievous Function is the Kasane Teto song by `ゴジマジP` / Gojimaji-P, a LamazeP alias. Fukkireta is the associated meme / alternate title. The source song's UTAU origin does not establish the exact synthesis engine used in the ELI LAB renditions; no `UTAU` / `Vocaloid` engine tag was added on that assumption.
+- **Held, unchanged:** no remaining character-fit cases from the Teto / Miku review. Broader next stage is to inspect experimental film, CGI, sound art, performance and archive / historical catalogue families.
+- No title, thumbnail, category, privacy, playlist or caption fields were changed in these six corrections.
+
+### N18.2 — non-Vocal-Synth catalogue family audit
+
+**Next scope:** review the remaining public catalogue for metadata family accuracy and consistency across experimental film, CGI / computer graphics, sound art, audiovisual performance, animation / video art, and archive / historical works.
+
+Rules:
+1. Start from a fresh, deduplicated public-video inventory; do not rely on an old keyword list or assume every video needs more tags.
+2. Group candidates by primary medium / work family, but preserve cross-disciplinary works and multiple legitimate media.
+3. Check description, title, credits, provenance and actual subject before proposing tags. Do not infer exact production tools / software from appearance alone.
+4. Review creator identities, aliases, dates, locations, original language, source material and archival context without erasing historical terminology.
+5. Identify only clear corrections or missing high-specificity tags; retain accurate existing terms and avoid generic filler.
+6. Prepare complete per-video tag replacement lists and get creator approval before every public write.
+7. Apply approved changes one video at a time, then verify with an independent / non-aggregated read and record exact final tags.
+
 
 ## 6. Verification and handoff protocol
 
