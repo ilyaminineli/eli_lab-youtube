@@ -78,3 +78,10 @@ The connected integration cannot download or inspect caption tracks. Complete th
 - [ ] Creator approves exact replacement files before any update.
 
 No public YouTube caption changes were made in this milestone.
+
+
+## Follow-up capability check — 2026-12-18
+
+The connector field catalogue was rechecked during the N03 follow-up. The only caption-related field available is `video_has_captions` (BOOLEAN). No track-language, caption-source, transcript, SRT/VTT, or caption-management field/action is exposed by the connected YouTube integration. Therefore the 36/166 availability count remains the full connector-side result; actual language, provenance, text and synchronization inspection still requires YouTube Studio or creator-supplied SRT/VTT exports.
+
+No transcript-extraction service was used and no caption track was changed. The next actionable input for N03 is an export from Studio → Subtitles (or the SRT/VTT files themselves).
