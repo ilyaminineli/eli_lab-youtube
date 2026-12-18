@@ -200,6 +200,10 @@ Media-dependent review remains open for ASMR / production terms on older ELIAS A
 
 For remaining work, use the exact title / description / transcript / actual content as the evidence base. Keep canonical names, historical credits, collaborators, archive identifiers, proper multilingual variants and genuine influences. Every complete replacement requires creator approval, then one update, full-list read-back and a change log. No approved write should be replayed merely to test it.
 
+
+
+**Batch 03 execution:** all three exact replacements were explicitly approved and submitted on 2026-12-18 after exact live-baseline validation (3/3). Connector read-back exact full-list verification: 0/3. The remaining 3 are still unverified; do not replay any submitted update. [Execution log](changes/2026-12-18-n09-contextual-tag-review-batch-03.md).
+
 ### N10 — playlist coverage and archive navigation
 
 **Status:** queued.
