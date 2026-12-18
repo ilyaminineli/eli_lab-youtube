@@ -118,3 +118,10 @@ All public changes remain approval-gated. For every approved write, reread the f
 - No attempt was made to fix or rewrite legacy ELIAS ADAMS titles / identities.
 - No unlisted / private item was placed in the public cleanup list.
 - N10 Batch 02 remains parked. Preserve completed N17 / N18.2 work. The creator handles subtitle tracks and covers personally. Continue excluding vidIQ.
+
+
+## 8. Exact footer-cleanup preview — 19 December 2026
+
+A per-video preview pass reread all 15 records at `2026-12-18T23:43:15Z` and tested removal beginning at the exact `Make yourself at home!` marker. Twelve descriptions retain meaningful content / release metadata after trimming and now have complete proposed replacement values in [legacy footer cleanup preview](2026-12-19-legacy-footer-cleanup-preview.md). Three records would become empty and are held for creator-authored copy or a deliberate delete decision: `zmMRJ03uvOI`, `kzXCImPNeTk`, `LKpVG9MCpA8`. The separate `WZVXwfq9-GM` contact footer is not included.
+
+The preview preserves the pre-footer content verbatim, including historical BAOS release data, label URLs, collaborators and the Muscarine instrument / source links. It is still **proposed only**; no YouTube description or category write was made. Exact category-only candidate `xpfjvoySHk8` Comedy → Music is included in the preview file's separate review section; `997vBAqNjm0` remains editorially held.
