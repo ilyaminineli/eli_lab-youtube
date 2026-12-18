@@ -505,7 +505,7 @@ On 2026-12-18 the creator explicitly approved changing SzK9wA1_RqU from public t
 
 The creator clarified that “update all names in YouTube” means the **video title fields for the eight N02 legacy videos**, not the channel name or every upload on the channel.
 
-The following titles are editorial proposals based on the creator-confirmed context. **None has been written to YouTube.** The date-only corridor title is intentionally retained as an archive marker rather than replaced with an invented work title.
+The following titles were proposed from creator-confirmed context and subsequently applied. The date-only corridor title was retained as an archive marker, now rendered in English as `4 July 2022`, rather than replaced with an invented work title.
 
 | Video ID | Current YouTube title | Proposed title | Rationale |
 | --- | --- | --- | --- |
@@ -526,11 +526,17 @@ The following titles are editorial proposals based on the creator-confirmed cont
 - Do not use tags as a substitute for a title.
 - Do not change video descriptions, tags, playlists, privacy, captions, thumbnails or other settings as part of a title-only batch.
 - The corridor video remains unlisted; its title is proposed to stay unchanged.
-- Apply only after the creator approves this exact title table (or supplies corrections).
+- The creator approved and applied the title table on 2026-12-18; the final title values are read-back verified.
 
-**Status:** seven proposed title edits; one title intentionally unchanged; zero N02 title changes applied to YouTube.
+**Status:** seven title changes applied and read-back verified; corridor title translated to `4 July 2022` and remains date-based.
 
 
 ## 14. N02 metadata update request execution
 
-On 2026-12-18 the creator approved the seven proposed title changes and authorized descriptions and tags for all eight records. All eight YouTube update calls returned success. The next catalogue read still returned the old cached titles, empty descriptions and previous tags for all eight records. The current Windsor plan does not support on-demand cache refresh, so fresh read-back remains outstanding. Exact before / after submission values are preserved in [N02 legacy metadata batch](changes/2026-12-18-n02-legacy-metadata-batch.md). No thumbnails, captions, playlists or categories were touched.
+On 2026-12-18 the creator approved the seven title changes and authorized descriptions and tags for all eight records. All eight YouTube update calls returned success. A later filtered catalogue read returned the approved values for all eight records; the entire batch is now read-back verified. No thumbnails, captions, playlists or categories were touched. Exact before / after values are preserved in [N02 legacy metadata batch](changes/2026-12-18-n02-legacy-metadata-batch.md).
+
+## 15. N02 final read-back — 2026-12-18
+
+A fresh filtered read returned all eight records with the submitted title, description and tags. The corridor remains unlisted. The Depeche Mode video's copyright / restriction status is still a Studio-only check and has not been inferred from its metadata.
+
+**N02 complete: 8/8 metadata records verified.**
