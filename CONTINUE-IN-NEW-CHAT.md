@@ -182,3 +182,14 @@ Studio content records show Teto cover 3 views / 53 impressions / 1.89% CTR, The
 Read [Studio Trends landing review](`audits/changes/2026-12-18-n17-1-studio-trends-landing-review.md`). The creator supplied two Trends landing-page screenshots showing niche recommendations and above-usual-performing videos / Shorts. The Language filter is closed, so we cannot identify the selected language; the Russian UI locale does not mean the channel targets a Russian-speaking audience. The creator clarified that ELI LAB is **not oriented toward the Russian-speaking community**. Do not use Russian-language recommendations as the target benchmark. Continue with distinct **English and Japanese** query lanes. For ZABIVER, benchmark English / international terms (`Russian football culture`, `Russian football hooligan`, `offnik`, `Zabiver City`), while preserving Russian terms when they accurately describe the work.
 
 These landing-page cards are useful niche discovery but do not show per-query Audience interest, Searched on YouTube / Top searches or Breakout results. Per-query Studio Trends validation remains open. The exact separate query lists and capture procedure are in the review log. No N17 metadata writes were made. Preserve the completed N18.2 changes. Never use vidIQ.
+
+
+### Latest N17.1 platform action summary
+
+Read [N17 YouTube action summary](`audits/changes/2026-12-18-n17-youtube-action-summary.md`). Current live metadata and playlist memberships were checked at 19:23 UTC. **No title / description / tag / category changes are recommended** for the three N17 videos.
+
+- Ain't No Sunshine / Teto: 19 tags, Music category, one playlist (`Music / UTAU / Vocal Synth`), captions flag false. Candidate one additional placement: `Video Art / Experimental Film` (`PLLDIWztQf_Co`), not applied pending approval. Check Studio → Subtitles first.
+- The Mountain Remembers: 33 tags, Music category, five relevant playlists, captions flag true. No tag or playlist change; verify actual track languages / provenance.
+- ZABIVER CITY: 26 tags, Film & Animation, `ELIAS ADAMS Archive` only, captions flag true. Preserve English-facing metadata and original Russian cultural vocabulary; do not target the Russian-speaking Vocaloid community. Verify actual English / Japanese subtitle tracks.
+
+Recent Studio source data: Search 40.5% of views, playlists 40.0% of watch time. This supports careful playlist navigation but does not prove a specific addition will increase views. N10 Batch 02 stays parked. No YouTube write was made. N17.1 still needs separate English / Japanese per-query Trends cards. N18.2 remains complete.
