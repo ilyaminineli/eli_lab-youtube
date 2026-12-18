@@ -79,3 +79,12 @@ The ZABIVER query family is now benchmarked first in English / international lan
 - **Still outstanding:** individual search results for the English and Japanese topic lanes, especially Audience interest, Searched on YouTube / Top searches, and related Breakout / Recent videos cards.
 
 N17.1 remains **partially validated / per-query Studio Trends review open**. Existing 19 / 33 / 26 N17 tag sets remain unchanged. No public metadata edit was made. Preserve the completed N18.2 replacements and continue excluding vidIQ.
+
+
+## UI update — Research tab replaces Trends (18 December 2026)
+
+YouTube's current desktop documentation now describes a destination called **Research**, accessed through Studio → Insights → Research. The old Trends screen is evolving into a personalized, content-first feed. See [Research content & find trends](https://support.google.com/youtube/answer/17232321). Its documented filters include Type (Videos / Shorts), Views, Watched by my viewers (what this audience watched on other channels in the last month), Outlier Score, Upload date, Subscribers, Duration and Channel age. The creator screenshot also shows a Language filter.
+
+The Language filter applies to the displayed Research results; do not treat it as a direct control for the channel's audience language. The most important audience-specific control is `Watched by my viewers`. Future captures must record it on/off, Video vs Shorts, the result-language filter, upload date and Outlier Score. The Russian-localized interface remains no evidence that the target audience is Russian.
+
+The capture workflow in the previous section is superseded by the updated English / Japanese Research protocol in [N17.1 Research and caption-status review](audits/changes/2026-12-18-n17-1-research-and-caption-status-review.md). The user's prior landing-page screenshots remain useful discovery evidence, but they are not query-specific search/volume reports.
