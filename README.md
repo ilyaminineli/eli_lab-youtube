@@ -67,7 +67,7 @@ data/
 - Thumbnail artwork is creator-owned and outside assistant scope.
 - Next work: observe metadata performance, verify caption language / localization and review video navigation elements where tools allow.
 
-Three priority Shorts metadata updates were applied and verified on 2026-12-18; see the [execution record](audits/changes/2026-12-18-shorts-metadata-batch.md). Remaining catalogue issues are prioritized in the [2026 public catalogue content audit](audits/2026-12-18-public-catalogue-content-audit.md).
+Seven priority Shorts metadata updates have now been applied and verified in two batches: [first batch](audits/changes/2026-12-18-shorts-metadata-batch.md) and [second batch](audits/changes/2026-12-18-next-shorts-metadata-batch.md). Remaining catalogue issues are prioritized in the [2026 public catalogue content audit](audits/2026-12-18-public-catalogue-content-audit.md).
 
 See [EXP-001](experiments/2026/EXP-001-sayonara-mo-naku/README.md).
 
