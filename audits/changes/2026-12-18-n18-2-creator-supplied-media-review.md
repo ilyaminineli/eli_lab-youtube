@@ -3,7 +3,7 @@
 **Date:** 2026-12-18  
 **Branch:** `main` only  
 **Channel account:** Windsor.ai YouTube `220317`  
-**Status:** visual review of creator-supplied stills completed for three held cases; exact tag proposals prepared; **no YouTube writes made; creator approval pending**.
+**Status:** visual review completed; creator approved all three exact tag proposals; all three tag-only writes succeeded and were independently verified. See [execution log](audits/changes/2026-12-18-n18-2-media-tag-replacements-execution.md).
 
 ## 1. Evidence reviewed
 
@@ -139,3 +139,8 @@ This does **not** label the blue-haired story figure as Miku, does not add Eugen
 - Continue to exclude vidIQ.
 
 **N18.2 status:** these three media cases have moved from “awaiting media” to “visual review complete / tag proposal pending approval”. N17.1's manual Studio Trends validation remains separately open.
+
+
+## 5. Execution result
+
+The creator approved all three complete replacements. All three tags-only write actions returned success. Independent alternate per-video reads confirmed exact set equality: W 24/24, Trurly Fierndship 8/8, Triple Baka 17/17. Each first read-back returned the old cached list and was not replayed. See the [N18.2 media tag replacement execution log](audits/changes/2026-12-18-n18-2-media-tag-replacements-execution.md) for the immediate pre-write snapshots, action responses, exact tag lists, fetch timestamps and per-video verification. No other YouTube fields were changed.
