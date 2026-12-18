@@ -243,3 +243,91 @@ Recommended default workflow: prepare a metadata sheet and exact tags / descript
 - YouTube Help — [Add tags to your YouTube videos](https://support.google.com/youtube/answer/146402)
 - YouTube Help — [Tips for video descriptions](https://support.google.com/youtube/answer/12948449)
 - YouTube Help — [Thumbnail & title tips](https://support.google.com/youtube/answer/12340300)
+
+
+## N17 Batch 01 — execution result and revised tag proposals
+
+The creator approved the initial three-record proposal. Two changes were applied and read-back verified:
+- `LhG2-rGY2eY`: the complete 19-tag replacement was applied and verified (331 characters).
+- `jAOHy_f2_mw`: the first description sentence was replaced exactly and read-back verified; all other description text, title and tags were preserved.
+
+Two longer complete tag replacements were rejected by YouTube with HTTP 400, "The request metadata specifies invalid video keywords":
+- `wpBQbRItMnc`: 40-tag proposal (461 characters), not applied.
+- `jAOHy_f2_mw`: 28-tag proposal (463 characters), not applied.
+
+Do not replay those rejected requests. The old tag lists remain on both records. The likely issue is an effective tag-character validation boundary near 450 characters in this write path; the precise limit was not identified. Two shorter full replacement sets are proposed below and require renewed approval. They have not been applied.
+
+### Revised proposal — wpBQbRItMnc
+
+**33 tags; 371 characters / 475 UTF-8 bytes.** This preserves the bilingual title and key place terms while removing redundant or secondary tags.
+
+```text
+山は覚えている
+The Mountain Remembers
+山は覚えている MV
+富士山
+Mount Fuji
+Fuji Five Lakes
+富士五湖
+青木ヶ原樹海
+Aokigahara
+西湖
+Lake Saiko
+河口湖
+Lake Kawaguchi
+本栖湖
+Lake Motosuko
+精進湖
+Lake Shojiko
+Japan
+Japanese experimental music
+experimental music
+ambient music
+audiovisual art
+experimental film
+UTAU
+Vocal Synth
+茜音イーライ
+Akane Iirai
+友人 Eugene
+Eugene UTAU
+Ilya Minin
+イリヤミニン
+ELI LAB
+Japan field recordings
+```
+
+### Revised proposal — jAOHy_f2_mw
+
+**26 tags; 433 characters / 438 UTF-8 bytes.** This keeps project, football-culture terminology, episode and film-intent terms while reducing generic overlap.
+
+```text
+Zabiver City
+Zabiv
+zabiv culture
+offnik
+офник
+Russian football hooligan
+Russian hooligans
+Russian ultras
+football hooligan culture
+Stone Island patch
+Stone Island
+Russian slang
+Russian dark comedy
+absurdist comedy
+surreal short film
+Russian short film
+Moscow
+Moscow football culture
+hooligan comedy
+offnik culture
+zabiv film
+Russian street culture
+Ilya Minin
+Zabiver City Episode 1
+In Search of the Patch
+Russian absurdist short film
+```
+
+Full before / after values, action responses and read-back evidence are in [N17 Batch 01 execution record](changes/2026-12-18-n17-recent-upload-seo-batch-01-execution.md). The revised tag proposals are awaiting renewed creator approval.
