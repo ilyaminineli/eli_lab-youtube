@@ -186,22 +186,22 @@ These are the next work packages, **not completed edits**. Do not turn review qu
 
 ### N09 — contextual tag relevance audit
 
-**Status:** in progress — batch 01 metadata-side triage complete for the first nine candidates; two duplicate-case proposals await creator approval. No YouTube tag writes have been issued. Media-dependent relevance remains unverified where the connector does not expose the actual video or audio.
+**Status:** in progress — batch 01 triage complete for the first nine candidates; two creator-approved duplicate-only tag updates were submitted successfully, but post-write read-back verification is blocked by the Windsor.ai cached-data plan. Do not replay the updates. Media-dependent relevance remains unverified where the connector does not expose the actual video or audio.
 
-Review the 47 public videos with 25+ tags one by one. The first nine priority candidates were checked against a fresh live read and the historical CSV snapshot:
+Review the 47 public videos with 25+ tags one by one. The first nine priority candidates were checked against a live baseline read and the historical CSV snapshot:
 - `zLqJ2I8nlPg` — Doshirak Thief 2 (49 tags); hold cultural / film-reference tags for content inspection.
 - `m5F8hrWrmro` — m3adows (48); hold ASMR / production tags for audio inspection.
-- `qn902QYS6ik` — 35 / ELIAS ADAMS (49); duplicate-case-only proposal pending approval.
-- `QR332-HNIPU` — arctic (47); duplicate-case-only proposal pending approval; preserve Polish / Kraina Grzybów reference cluster for content inspection.
-- `155inL5YMjI` — HEHD (49); hold sonic and production tags for audio inspection.
+- `qn902QYS6ik` — 35 / ELIAS ADAMS; creator approved removal of duplicate lowercase `cakelink` (49 → 48). Update action returned success; read-back still shows the cached old list, so verification is open.
+- `QR332-HNIPU` — arctic; creator approved removal of duplicate lowercase `cakelink` (47 → 46). Update action returned success; read-back still shows the cached old list, so verification is open. Preserve Polish / Kraina Grzybów reference cluster for content inspection.
+- `155inL5YMjI` — HEHD (49 tags); hold sonic and production tags for audio inspection.
 - `55Hi5qjUAto` — Fight With Demon (44); preserve first-person wording and subject / culture references pending inspection.
 - `Vs-0XkFOY_c` — PTICESS (42); food-related tags flagged for review, not yet removed.
 - `nWsUhtZun9g` — FRR (43); food / healthcare tag cluster flagged for review, not yet removed.
 - `oEGjDnbaNYk` — Kasane Teto / Teto? (39); preserve multilingual name variants and verify neighboring-work references against the clip.
 
-Two exact replacement proposals remove only lowercase `cakelink` while retaining canonical `Cakelink`: `qn902QYS6ik` (49 → 48 tags) and `QR332-HNIPU` (47 → 46 tags). Full before / proposed lists and the review basis are recorded in [N09 contextual tag review — batch 01](changes/2026-12-18-n09-contextual-tag-review-batch-01.md). Obtain approval before applying either replacement.
+The creator approved both complete replacement lists in [N09 contextual tag review — batch 01](changes/2026-12-18-n09-contextual-tag-review-batch-01.md). The write actions returned success, but the connector returned an 11-minute-old cached read even when `force_refresh=true`; the connected plan does not include on-demand refresh. **Do not re-submit either update.** Re-read the complete lists once the cache refreshes or verify directly in YouTube Studio. The execution record contains the exact old and proposed values and the read-back limitation.
 
-Preserve accurate ELIAS ADAMS period credits and release context. Do not remove DVAR, Dogme 95, Ringu, ASMR, queer-culture, Polish-culture or other influence terms without content-based justification. Do not remove the five 32-character hexadecimal values on `4iDHaZ6RXg4` until confirming whether they are archive identifiers. For `25iX75ntROo`, preserve the KNOB TECH and collaborator links / credits. Continue with the remaining 38 tag-heavy public videos after this initial batch.
+Preserve accurate ELIAS ADAMS period credits and release context. Do not remove DVAR, Dogme 95, Ringu, ASMR, queer-culture, Polish-culture or other influence terms without content-based justification. Do not remove the five 32-character hexadecimal values on `4iDHaZ6RXg4` until confirming whether they are archive identifiers. For `25iX75ntROo`, preserve the KNOB TECH and collaborator links / credits. Continue with the remaining 38 tag-heavy public videos after the two updates have been read-back verified.
 
 ### N10 — playlist coverage and archive navigation
 
