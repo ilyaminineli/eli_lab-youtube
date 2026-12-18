@@ -218,10 +218,13 @@ High-confidence proposed placements (all approval-gated, none applied): nature (
 Channel About currently reads well and no change is recommended. The three N17 title / description / tag / category sets remain unchanged. Creator will handle subtitles and covers personally; do not ask for or attempt subtitle / thumbnail tasks. N18.2 and the approved Teto playlist addition remain preserved. N10 Batch 02 remains parked. Never use vidIQ.
 
 
-### Latest no-screenshot continuation — playlist / Shorts links
+### Latest continuation checkpoint — 19 December 2026
 
-Read [public playlist coverage review](audits/changes/2026-12-18-public-playlist-coverage-review.md) and [Shorts companion-link recheck](audits/changes/2026-12-18-shorts-companion-link-recheck.md). Live public playlist audit: 44 / 119 currently unassigned, down from 55; 11 older items now have memberships. High-confidence playlist suggestions are approval-gated; no new playlist write was made.
+Read [Shorts companion-link execution](audits/changes/2026-12-19-shorts-companion-links-execution.md) and the updated [companion-link recheck](audits/changes/2026-12-18-shorts-companion-link-recheck.md). Both creator-approved description additions have been applied and independently verified:
 
-Two missing Shorts description links have high-confidence full-work matches, but await creator approval: `_fpZ53gjZJ0` `ｒｅａｌ　ＴＥＴＳＴＥＲ` → `73vCFQFnsBs` Teto Cooking Performance; `oEGjDnbaNYk` `Teto?` → `dMIQJYp796A` full MV. Sergaj and Serval pairs remain held. No description write made.
+- `_fpZ53gjZJ0` `ｒｅａｌ　ＴＥＴＳＴＥＲ` → `73vCFQFnsBs` with the exact line `Full performance: https://www.youtube.com/watch?v=73vCFQFnsBs`.
+- `oEGjDnbaNYk` `Kasane Teto – Teto? (Official Video)` → `dMIQJYp796A` with the exact line `Full music video: https://www.youtube.com/watch?v=dMIQJYp796A`.
 
-The creator will handle subtitle tracks and covers personally; do not ask for screenshot evidence or attempt caption / thumbnail changes. Preserve completed N18.2 and the previously approved Teto playlist addition. N10 Batch 02 remains parked. Continue excluding vidIQ.
+Each original description was read immediately before its own write; only `description` was updated; independent read-backs confirmed the appended link and unchanged original text. Total quota: 100 units. Do not repeat either write.
+
+The playlist shortlist is still approval-gated; no playlist additions were made in this action. Sergaj remains held pending creator confirmation; Serval remains unlinked. Subtitle tracks and covers are creator-handled; do not request screenshots or attempt caption / thumbnail changes. Preserve N18.2 and the already verified Teto Video Art cross-placement. N10 Batch 02 remains parked. Continue excluding vidIQ.
