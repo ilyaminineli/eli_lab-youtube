@@ -3,7 +3,7 @@
 **Date:** 2026-12-18  
 **Channel account reference:** `220317`  
 **Branch:** `main`  
-**Status:** fresh catalogue inventory completed; 32 erroneous channel-name tag variants removed and read-back verified. First sample across film / CGI / sound art / performance / archive families reviewed. Additional video-level proposals remain pending creator approval.
+**Status:** initial inventory and 32-video channel-name cleanup completed and verified. A follow-up read-only family review is now recorded in [the N18.2 catalogue-family follow-up log](changes/2026-12-18-n18-2-catalogue-family-follow-up-review.md). No additional YouTube writes were made; Showreel remains pending exact approval and media/source cases remain held.
 
 ## 1. Scope and inventory
 
@@ -146,3 +146,14 @@ Metricool's YouTube metric catalog currently includes channel evolution, subscri
 2. Inspect `W` and `Triple Baka` directly before proposing archive / source / character tags.
 3. Verify the `mushorts` term on Trurly Fierndship before changing it.
 4. Review additional performance, sound-art and CGI records in batches, preserving existing credits and technical provenance.
+
+
+## 7. Follow-up review — 18 December 2026
+
+A second read-only sweep of the 119 unique public videos was completed across experimental film, CGI / computer graphics, sound art / sound design, audiovisual performance, animation / video art and archive / historical context. The original candidate counts in Section 1 remain the baseline; the narrower follow-up text screen is not directly comparable and does not supersede them.
+
+No further public tag replacement is recommended from the text-only records alone. Several candidates already have precise, work-specific metadata: Industrial Sanitation, RAVD Tower, Bored of Contemporary Art, Baron, Minin-Serval, linearna zaležnosť, Taming the Serpent, Bogorodskoye and Vova Lilo. Other candidates remain held where media inspection is necessary, including W, Trurly Fierndship, Triple Baka, DVAR – Ko Ki Ki and Fighting Postmodernism (Official Basil Anniversary Video). REBIRTH / Minin-Serval software tags also need production-record verification rather than inference.
+
+**Read-only follow-up details:** [N18.2 catalogue-family follow-up review](changes/2026-12-18-n18-2-catalogue-family-follow-up-review.md). It records the dated cached Windsor.ai inventory, secondary screen counts and limitations, all additional record-level dispositions, the Metricool independent check, and public-source cross-check for the Triple Baka source song. Windsor.ai could not provide an on-demand refresh on the connected trial; its cached timestamp must not be used as an immediate pre-write read. Frame-level media review was not possible in this session.
+
+The Showreel 2024 proposal remains a 20-tag complete replacement that requires explicit creator approval. Its live record also reports category `Music`; that is a separate category-review question and is outside the current tags-only proposal. No metadata writes were made in this follow-up. N17.1's manual YouTube Studio Trends validation remains pending.
