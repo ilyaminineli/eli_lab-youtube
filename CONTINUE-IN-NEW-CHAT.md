@@ -115,7 +115,7 @@ Continue N18.2 by obtaining playable media or creator-supplied stills / producti
 Copy / read the full prompt: `prompts/2026-12-18-n18-2-youtube-continuation-no-vidiq.md`.
 
 
-### Latest checkpoint — 18 December 2026 (N18.2 media / N17.1 Trends)
+### Previous checkpoint — 18 December 2026 (before still review)
 
 The latest repository audit and access checkpoint is `audits/changes/2026-12-18-n18-2-media-access-and-n17-1-studio-trends-check.md`. A fresh Windsor.ai per-video read at `2026-12-18T17:56:21` returned current metadata for W `5YdNlRgHuuk`, Trurly Fierndship `B610CDVHkJY` and Triple Baka `MK1-yavSP3k`. All three remain public and report captions unavailable. The source watch pages could not be opened in this session, so no frame-level review was completed and no metadata was changed.
 
@@ -136,9 +136,9 @@ After the N17 review, resume other queued work only when reprioritized by the cr
 Do not reapply N01–N10 or replay successful writes. Begin by inspecting current `main` state and continue N18. Keep N17.1's first-party Studio Trends validation pending; do not treat it as completed. Preserve the project purpose above; do not ask the creator to repeat already documented context.
 
 
-### Newest checkpoint — supplied stills reviewed, 18 December 2026
+### Previous checkpoint — supplied stills reviewed, before tag approval
 
-Read `audits/changes/2026-12-18-n18-2-creator-supplied-media-review.md` for the full evidence and exact proposals. The creator supplied 12 stills (3 W, 2 Trurly Fierndship, 7 Triple Baka). A fresh per-video tag / visibility / category read was returned at `2026-12-18T18:35:00`, with no cache age. Visual review is complete for the three cases and full tag proposals have been prepared; **none has been approved or applied yet**.
+Read `audits/changes/2026-12-18-n18-2-creator-supplied-media-review.md` for the full evidence and exact proposals. The creator supplied 12 stills (3 W, 2 Trurly Fierndship, 7 Triple Baka). A fresh per-video tag / visibility / category read was returned at `2026-12-18T18:35:00`, with no cache age. Visual review was complete and full proposals had been prepared at that checkpoint; creator approval and verified tag writes are documented in the later execution checkpoint below.
 
 - W: archival source material is used as an associative montage. Proposal adds `archival footage` and `Internet Archive` to the existing 22 tags (24 total).
 - Trurly Fierndship: cat model is identified by the creator as a caracal. Proposal removes `mushorts`, retains `karacal` verbatim, and keeps the title spelling (8 total). `#frienship` in the description is a separate possible typo, not included in the tag proposal.
