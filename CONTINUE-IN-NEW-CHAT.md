@@ -60,9 +60,9 @@ N17 Batch 01 is complete and all approved metadata updates are applied and read-
 
 The two original longer tag writes were rejected; after the creator approved shorter replacement sets, each was applied once and verified. Do not replay successful writes. The exact execution log is `audits/changes/2026-12-18-n17-recent-upload-seo-batch-01-execution.md`.
 
-**Next active task: N17.1 — Organic Tag Demand & Trend Validation.** The applied tag sets have not yet been evaluated for search demand, trend direction or competition. Read `audits/2026-12-18-new-upload-seo-review.md` and its N17.1 protocol. Compare YouTube Studio Trends, Google Trends with YouTube Search selected, and TubeBuddy Keyword Explorer / Search Explorer estimates; inspect competing results and preserve source date, geography, language and confidence. Do not claim per-tag views or virality; use channel-level Search traffic evidence only where available. No further public metadata change until a measured report and separate exact approval exist.
+**Next active task: N17.1 — Free Organic Tag Demand & Trend Validation.** The applied tag sets have not yet been evaluated for search demand, trend direction or competition. Read `audits/2026-12-18-new-upload-seo-review.md` and its N17.1 protocol. Use YouTube Studio Trends, YouTube autocomplete, Google Trends and manual search-result review only; no TubeBuddy, vidIQ, Ahrefs, paid subscription or extension is required. Record source date, geography, language, time window, competition and confidence. Do not claim per-tag views or virality; use channel-level Search traffic evidence only where available. No public metadata change until a measured report and separate exact creator approval exist.
 
-Ahrefs is not part of the chosen workflow; the creator reports its integration did not work well. Paid-ad optimisation is outside the project's goal. N10 Batch 02 remains parked. Preserve creator-authored subtitles / translations and creator-owned cover artwork.
+Future titles, descriptions and tags will be presented for individual approval before publishing. Paid-ad optimisation is outside the project's goal. N10 Batch 02 remains parked. Preserve creator-authored subtitles / translations and creator-owned cover artwork.
 
 
 
