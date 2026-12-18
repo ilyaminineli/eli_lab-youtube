@@ -232,3 +232,12 @@ The Telegram posts at 482 / 503 / 485 could not be opened by the available web s
 ## Latest checkpoint — N18.2 media tag execution completed
 
 All three complete replacements approved by the creator were applied as tags-only writes and independently verified by alternate per-video reads: W `5YdNlRgHuuk` 24/24, Trurly Fierndship `B610CDVHkJY` 8/8, Triple Baka `MK1-yavSP3k` 17/17. First post-write reads returned stale pre-write snapshots; no successful action was repeated. No other YouTube field was changed. Total quota cost: 150 units. See `audits/changes/2026-12-18-n18-2-media-tag-replacements-execution.md` for exact lists, pre-write and read-back timestamps, and quota details. N18.2's three held media cases are complete at the metadata level. N17.1 Studio Trends validation remains the open next milestone. Continue to exclude vidIQ.
+
+
+## Latest N17.1 priority update — creator-supplied Studio Analytics exports reviewed
+
+Read `audits/changes/2026-12-18-n17-1-studio-analytics-export-review.md` and the updated N17.1 audit. The creator provided a 119-row public-video CSV snapshot plus Studio Analytics ZIP exports. The recent channel report (2026-11-20 to 2026-12-18) reports 306 views; YouTube Search accounts for 124 / 40.5% with 1,943 impressions and 2.57% CTR; playlists account for 44 / 14.4% of views but 40% of watch time. A current channel-wide search-detail read exposes only 9 terms / 37 views, led by Yubikiri Genman variants; the 87 undisclosed search views must not be assigned to any query. None of the visible search terms matches the N17.1 Teto, Fuji / Aokigahara or Russian football-fan query groups.
+
+The recent Content report returns 3 views / 53 impressions / 1.89% CTR for the Teto cover and 5 views / 39 impressions / 2.56% CTR for The Mountain Remembers; ZABIVER is not listed in that period's video table. The sample is small and has no per-video Search attribution. The latest 119-row snapshot confirms N18.2 changes remain present: W 24 tags, Trurly 8, Triple Baka 17 and Showreel 20. Keep those writes intact.
+
+Studio Analytics exports are not the Studio Trends cards. **N17.1 is partially validated, but Trends remains the active gate**: obtain Audience interest, Top searches / Searched on YouTube and available Breakout / Recent videos cards for the query groups in the N17.1 audit, with displayed country / language and date range. Do not infer hidden queries or absent cards as zero. No N17 metadata changes have been approved or made. Continue excluding vidIQ.
