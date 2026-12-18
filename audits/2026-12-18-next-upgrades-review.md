@@ -126,11 +126,11 @@ The exact before/after record is in [October vocal-synth Shorts metadata batch 0
 
 The live YouTube catalogue was rechecked on 2026-12-18. Eight videos had empty descriptions; seven remain public and the creator-approved corridor video (SzK9wA1_RqU) has since been changed to unlisted and read back. The creator supplied initial context for all eight entries on 2026-12-18, and first-pass factual description drafts are now recorded in the [N02 creator context worksheet](2026-12-18-empty-description-context-worksheet.md).
 
-The drafts preserve unresolved credits, dates, source relationships and rights status instead of filling them by inference. The corridor upload is flagged for a visibility decision; the Depeche Mode cover is flagged for Studio restriction review; and the Sergaj version relationship remains unresolved. The only N02 platform change so far is the creator-approved visibility change of SzK9wA1_RqU from public to unlisted; it was subsequently read back. No N02 titles, descriptions or tags were published. Next: review the seven remaining description drafts and approve exact fields.
+The drafts preserve unresolved credits, dates, source relationships and rights status instead of filling them by inference. The corridor upload is flagged for a visibility decision; the Depeche Mode cover is flagged for Studio restriction review; and the Sergaj version relationship remains unresolved. The only N02 platform change so far is the creator-approved visibility change of SzK9wA1_RqU from public to unlisted; it was subsequently read back. The creator subsequently approved all seven proposed title changes and authorized descriptions / tags for all eight records. All eight update calls returned success; current connector read-back remains cached and shows old values, so fresh verification is outstanding. Exact submitted values: [N02 legacy metadata batch](changes/2026-12-18-n02-legacy-metadata-batch.md).
 
 ## Next sequence
 
-1. Review the seven remaining N02 description drafts; resolve the Sergaj version / destination and Depeche Mode restriction questions before approving an exact metadata batch.
+1. N02 — obtain fresh read-back of the eight submitted metadata updates when connector data refresh is available; then resolve the Sergaj companion-video link and inspect the Depeche Mode restriction in Studio.
 2. N03 — use the [caption availability inventory](2026-12-18-caption-availability-inventory.md) to inspect actual Studio tracks or compare exported SRT / VTT files. The connector exposes only a boolean availability flag.
 3. N04 — review the [legacy destination link audit](2026-12-18-legacy-link-audit.md). It identifies 20 public videos with legacy URL patterns, while separately retaining 4 unlisted and 22 private historical records.
 4. Apply the proposed homepage section order in YouTube Studio and manually verify the six native Shorts Related video assignments.
@@ -145,3 +145,8 @@ A catalogue read returned 202 unique videos: 36 report captions available and 16
 ## 8. N04 — legacy destination link audit prepared
 
 A current scan identified 46 records with legacy social / service URL patterns: 20 public, 4 unlisted and 22 private. The 20 public candidates and destination categories are listed in [legacy destination link audit](2026-12-18-legacy-link-audit.md). Google+ is confirmed obsolete; Yandex Passport /profile is an account-management route rather than proof of a public creator profile. VK, Facebook and Galactikka destinations remain unverified. No public descriptions were changed.
+
+
+## 9. N02 — legacy metadata requests submitted
+
+The creator approved the seven proposed title changes and authorized descriptions / tags for all eight N02 videos. All eight YouTube metadata update calls returned success. The subsequent catalogue read remained stale and returned old values; the current plan cannot force-refresh the connector cache. Exact submitted values and verification caveat are in [N02 legacy metadata batch](changes/2026-12-18-n02-legacy-metadata-batch.md). No fresh read-back is claimed yet.
