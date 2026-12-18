@@ -70,13 +70,17 @@ Use free tools only: YouTube Studio Trends, autocomplete, Google Trends and manu
 
 ### Current milestone: N18 — channel keywords and video-tag architecture
 
-**N18.1 first-pass audit is complete:** read `audits/2026-12-18-n18-channel-keywords-and-vocal-synth-tag-audit.md`. It compares the creator's competitor-tag vocabulary against the live 119-public-video catalogue and maps the 43-video Vocal Synth candidate cohort. UTAU, Vocaloid / character, Synthesizer V, VoiSona / Chis-A and Voice Changer are separate taxonomy paths; do not treat them as interchangeable. Only `Vocaloid` and `初音ミク` from the supplied 66 unique terms already appear in current public tags.
+**N18.1 first-pass audit is complete:** read `audits/2026-12-18-n18-channel-keywords-and-vocal-synth-tag-audit.md`. It compares the creator's competitor-tag vocabulary against the live 119-public-video catalogue and maps the 43-video Vocal Synth candidate cohort. UTAU, Vocaloid / character, Synthesizer V, VoiSona / Chis-A and Voice Changer are distinct taxonomy paths; do not treat them as interchangeable. Only `Vocaloid` and `初音ミク` from the supplied 66 unique competitor terms already appear in current public tags.
 
-A 403-character channel-keyword draft is ready for comparison, but **the exact existing Keywords field is unknown**: the connected integration exposes the channel title and description, not channel Keywords. The creator must capture YouTube Studio → Settings → Channel → Basic info → Keywords before any replacement is considered. Do not overwrite an unseen baseline.
+**The creator supplied both missing Studio baselines:**
+- Channel → Basic info → Keywords: 13 terms, counter 254/500. Existing set: `Ilya Minin`, `eli_lab`, `digital art`, `experimental animation`, `sound design`, `multimedia art`, `avant-garde animation`, `contemporary digital artist`, `audiovisual art`, `computer graphics art`, `abstract video art`, `creative animation`, `experimental sound art`.
+- Upload defaults → Basic info → Tags: 18 terms, counter 353/500. These are future browser-upload defaults, not channel keywords and not retroactive video edits.
 
-Four record-level fit checks are queued in the N18.1 report: `DoYyGbaN1tE` (UTAU video carrying a Vocaloid tag), `oEGjDnbaNYk` (Teto video with Miku / Vocaloid tags), `2fLbsIePb-U` (the `Kagarime Rin` spelling in description / credits / tag), and the Teto / Miku references on `LqmzfxUYRPI`. Inspect the actual media or ask for creator confirmation before changing any of them.
+The report proposes a **465-character channel Keywords set** that preserves 11 current terms, removes `creative animation` and `avant-garde animation` as broad / overlapping, and adds stable creator aliases plus experimental film, sound art, music, vocal synthesis and relevant platforms. It separately proposes an **identity-only default tag set**: `Ilya Minin, Eli, eli_lab, ELI LAB, Ilya Minin Eli`. The default set is intentionally narrow because ELI LAB publishes across many different media. YouTube says upload defaults affect web uploads through youtube.com/upload; they do not affect mobile or editor uploads. Neither proposal has been applied.
 
-**No YouTube metadata changes were made in N18.1.** Every eventual public tag replacement still needs a complete exact proposed list and individual approval. The connected integration can update video tags but cannot read or update channel Keywords.
+Four record-level fit checks remain queued: `DoYyGbaN1tE` (UTAU video carrying a Vocaloid tag), `oEGjDnbaNYk` (Teto video with Miku / Vocaloid tags), `2fLbsIePb-U` (the `Kagarime Rin` spelling in description / credits / tag), and the Teto / Miku references on `LqmzfxUYRPI`. Inspect media or ask creator confirmation before changing any of them.
+
+**No YouTube settings, upload defaults or video metadata were changed in N18.1.** Every eventual public video-tag replacement still needs a complete exact proposed list and individual approval. The connected integration cannot read or update channel Keywords or Upload defaults.
 
 
 ### N10 — parked execution checkpoint
