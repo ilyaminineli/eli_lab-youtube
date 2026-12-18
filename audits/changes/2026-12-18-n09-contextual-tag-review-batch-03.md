@@ -116,3 +116,26 @@ The three proposals were prepared only after a live metadata baseline read. The 
 
 No YouTube writes were issued. No title, description, category, playlist, privacy, caption, thumbnail or artwork fields were changed.
 
+
+
+## Execution record — creator-approved batch 03
+
+**Approval:** explicit creator approval received on 2026-12-18 for all three exact replacement lists above.
+
+**Pre-write validation:** all three records were public; all three live lists exactly matched the logged baselines. No writes were attempted unless that exact-list check passed.
+
+**Write actions:** 3/3 update actions returned without an error.
+
+- `_9U7qgEkcpA`: success — Updated tags of YouTube video _9U7qgEkcpA of account 220317.
+- `5YdNlRgHuuk`: success — Updated tags of YouTube video 5YdNlRgHuuk of account 220317.
+- `B610CDVHkJY`: success — Updated tags of YouTube video B610CDVHkJY of account 220317.
+
+**Read-back:** connector returned cached data (cache age {}); exact full-list matches: 0/3.
+
+- `_9U7qgEkcpA`: not verified (read 39 tags; expected 38)
+- `5YdNlRgHuuk`: not verified (read 25 tags; expected 23)
+- `B610CDVHkJY`: not verified (read 27 tags; expected 9)
+
+**Replay policy:** do not replay any submitted update merely because the connector returns a cached old list. Verify later through a genuinely fresh read or YouTube Studio.
+
+No title, description, category, playlist, privacy, caption, thumbnail or artwork fields were changed. Only the approved tag lists were submitted.
