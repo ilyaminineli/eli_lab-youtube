@@ -178,4 +178,15 @@ The creator supplied 12 stills (3 W / 2 Trurly Fierndship / 7 Triple Baka) with 
 
 All three complete replacement lists are recorded in [creator-supplied media review](changes/2026-12-18-n18-2-creator-supplied-media-review.md). The Telegram post links supplied for Triple Baka were inaccessible in the available web session, so the additional audio / personal context is attributed to the creator's direct explanation in this conversation. External source references support the source song's canonical trio and Lamaze-P credit. Each full replacement still requires explicit creator approval and a fresh immediate per-video read before writing.
 
-N18.2's status for these cases is now **visual review complete / exact tag proposal pending approval**, not “awaiting media”. N17.1 remains independently open for first-party YouTube Studio → Analytics → Trends cards.
+N18.2's status for these cases is now **visual review complete / creator-approved tag replacements applied and verified**, not “awaiting media”. N17.1 remains independently open for first-party YouTube Studio → Analytics → Trends cards.
+
+
+## 10. Creator-approved media tags — execution complete
+
+All three complete replacement sets were approved and written as tags-only changes. The action responses returned success; first post-write reads were stale and were not retried. Alternate non-aggregated per-video queries returned the exact approved sets with later fetch timestamps and empty cache-age results:
+
+- W `5YdNlRgHuuk`: 24 / 24 unique tags, exact set match.
+- Trurly Fierndship `B610CDVHkJY`: 8 / 8 unique tags, exact set match; `mushorts` is absent and `karacal` preserved.
+- Triple Baka `MK1-yavSP3k`: 17 / 17 unique tags, exact set match.
+
+See the [media tag replacements execution log](audits/changes/2026-12-18-n18-2-media-tag-replacements-execution.md) for full before / after sets, pre-write fetch timestamps, stale-read handling, independent verification and quota accounting. Only tags changed. Titles, descriptions, categories, visibility, playlists and thumbnails remained untouched. **N18.2's three media-dependent tag cases are now complete at the metadata level.** N17.1's Studio Trends validation remains open.
