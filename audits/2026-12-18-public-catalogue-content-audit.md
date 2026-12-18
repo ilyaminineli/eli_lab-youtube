@@ -20,6 +20,7 @@ The best next work is not a blanket rewrite. Prioritize clear factual correction
 ### P0 — factual metadata correction — resolved 2026-12-18
 
 **`さよならもなく` Shorts**
+
 - `J6QFkuIf070` — 376 views, 16 seconds.
 - `5KgM4310Gp8` — 344 views, 16 seconds.
 - Both descriptions identify Chis-A, but their tag lists include `Synthesizer V`, `SynthV` and `Vocaloid`.
@@ -33,6 +34,7 @@ The best next work is not a blanket rewrite. Prioritize clear factual correction
 **Execution note:** On 2026-12-18, metadata was applied to `f6sq_xcMmpQ` and `sVuzaGUlmkY`. See [the next Shorts metadata batch](changes/2026-12-18-next-shorts-metadata-batch.md). The original source-work identity for `f6sq_xcMmpQ` remains only partially known; no companion link was added.
 
 **`Is this the real love?` — `f6sq_xcMmpQ`**
+
 - 1,380 views, 18 seconds.
 - No description returned.
 - Three tags: `Vocaloid`, `Kaai Yuki`, `Ppp sounds`.
@@ -40,6 +42,7 @@ The best next work is not a blanket rewrite. Prioritize clear factual correction
 **Recommendation:** identify the source work, vocalist / voicebank, creator and whether this is a teaser, excerpt or standalone short before drafting description and adding a route to the corresponding full work. Do not infer those details from the title alone.
 
 **`Happy birthday, Miku!` — `sVuzaGUlmkY`**
+
 - 133 views, 2:02.
 - No description and no tags returned.
 - Title currently includes three hashtags in the title field.
@@ -51,6 +54,7 @@ The best next work is not a blanket rewrite. Prioritize clear factual correction
 **Execution note:** On 2026-12-18, both Yubikiri Shorts were updated with separate Japanese-first / English-first titles and direct links to the full version `8JsnPTdw2Gk`. See [the next Shorts metadata batch](changes/2026-12-18-next-shorts-metadata-batch.md).
 
 **`くらやみのまちかどで feat. SPIDER` Short — `RsLUl5OTRu8`**
+
 - 1,138 views, 10 seconds.
 - Title includes `#art #歌ってみた #horror`.
 - Description is only: “It’s finally here! Watch the new music video on the channel.”
@@ -59,6 +63,7 @@ The best next work is not a blanket rewrite. Prioritize clear factual correction
 **Applied:** removed title hashtags, rewrote the description in Japanese and English, linked directly to `yKywhBjlUKI`, and reduced the tag set to focused SPIDER / UTAU / CVVC / song terms.
 
 **`しあわせがこわい` Short — `4VDlmj1DYJo`**
+
 - 336 views, 29 seconds.
 - Description is generic: “It’s finally here! Watch the new music video on the channel.”
 - Tag set contains 31 phrases.
@@ -66,6 +71,7 @@ The best next work is not a blanket rewrite. Prioritize clear factual correction
 **Applied on 2026-12-18:** the Short now has a bilingual description, direct link to `K9z59T5WcG0`, correct 友人 (Eugene) / UTAU attribution and 23 focused tags. See [content upgrade batch 03](changes/2026-12-18-content-upgrade-batch-03.md).
 
 **`指切りげんまん` Shorts**
+
 - `CLRwBV_G_l8` — 1,475 views, 15 seconds.
 - `035UFa0JQvI` — 1,266 views, 20 seconds.
 
@@ -74,6 +80,7 @@ The best next work is not a blanket rewrite. Prioritize clear factual correction
 ### P2 — metadata normalization / review
 
 **`銀河に紡ぐラブレター～` — `73vCFQFnsBs`**
+
 - 1,067 views, 2:47.
 - 48 tag phrases returned across Japanese, Russian and English.
 - Description is a long in-character Kasane Teto monologue and includes a music-use credit.
@@ -81,6 +88,7 @@ The best next work is not a blanket rewrite. Prioritize clear factual correction
 **Recommendation:** preserve the multilingual search coverage where meaningful, but audit for duplicates, irrelevant associations and the YouTube total tag-character limit. Consider a concise factual opening before the in-character copy, with exact source-work and contributor links if available. Do not delete multilingual variants merely because the count is high.
 
 **`しあわせがこわい` full release — `K9z59T5WcG0`**
+
 - 456 views, 5:00.
 - Description / tags appeared complete in the retrieved record.
 - Current playlist placement returned as `Sketches / Experiments`.
@@ -119,7 +127,6 @@ The connector's `video_has_captions` flag returned false for a number of short-f
 ## Approval boundary
 
 This report began as an observational audit. The three Shorts edits above were subsequently approved, applied and read-back verified. Remaining recommendations are not public edits until separately approved. **All thumbnails and cover artworks are supplied and managed by the channel owner; no cover generation, redesign, upload or replacement is part of this workflow.**
-
 
 ## Subsequent content upgrades — 2026-12-18
 

@@ -10,11 +10,13 @@
 **Previous title:** `さよならもなく — Without Farewell | Chis-A feat. Eli Minin`
 
 **New title:**
+
 ```
 さよならもなく — Chis-A (知声) | Japanese Original Song
 ```
 
 **Description:**
+
 ```
 言葉が消えても、さよならは言えない。
 
@@ -42,6 +44,7 @@ Vocal:
 **Previous title:** `さよならもなく — Without Farewell | Chis-A feat. Eli Minin`
 
 **New title:**
+
 ```
 Without Farewell — さよならもなく | Chis-A (知声)
 ```
@@ -49,6 +52,7 @@ Without Farewell — さよならもなく | Chis-A (知声)
 The English-first variant gives this second Short a distinct international entry point while keeping the Japanese work title and correct vocalist identity.
 
 **Description:**
+
 ```
 A final message, left on read.
 
@@ -77,11 +81,13 @@ Vocal:
 **Previous title:** `くらやみのまちかどで feat. SPIDER (Official Video) #art #歌ってみた #horror`
 
 **New title:**
+
 ```
 くらやみのまちかどで — SPIDER (UTAU) | Original Song
 ```
 
 **Description:**
+
 ```
 「くらやみのまちかどで」
 甘いお菓子を探す蜘蛛たちの、小さな夜の歌。
@@ -106,6 +112,7 @@ Voicebank setup & retouching: Eikton
 ## Verification results
 
 A fresh read-back of all three public video records confirmed:
+
 - The updated titles exactly match the write values.
 - The revised descriptions and full-video URLs are present.
 - Tags are replaced and no longer include the inaccurate `Synthesizer V`, `SynthV` or `Vocaloid` labels on the two Chis-A Shorts.
@@ -115,6 +122,7 @@ A fresh read-back of all three public video records confirmed:
 ## Follow-up measurement
 
 Baseline view counts at the pre-update read:
+
 - J6QFkuIf070: 376
 - 5KgM4310Gp8: 344
 - RsLUl5OTRu8: 1,138

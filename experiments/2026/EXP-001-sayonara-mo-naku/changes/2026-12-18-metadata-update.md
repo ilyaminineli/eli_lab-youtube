@@ -84,6 +84,7 @@ eli_lab
 A fresh YouTube connector read after the update returned the exact title, description and tag list above.
 
 The read-back also confirmed:
+
 - Category: Music (unchanged).
 - Privacy: Public (unchanged).
 - Captions available: true (unchanged).

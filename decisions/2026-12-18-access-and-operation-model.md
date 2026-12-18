@@ -5,6 +5,7 @@
 ## Connected access verified
 
 The connected Windsor.ai YouTube account exposes these write actions:
+
 - update video title, description, tags and supported video settings;
 - replace a video's custom thumbnail from a public HTTPS image URL;
 - add / remove a video from a playlist;

@@ -21,20 +21,21 @@ Therefore the native assignment cannot be independently verified or changed thro
 
 ## Exact recommended assignments
 
-| Short | Native Related video destination |
-|---|---|
-| `J6QFkuIf070` — さよならもなく | `rVqvWdMbQkU` — さよならもなく full video |
-| `5KgM4310Gp8` — Without Farewell | `rVqvWdMbQkU` — さよならもなく full video |
-| `CLRwBV_G_l8` — 指切りげんまん | `8JsnPTdw2Gk` — Yubikiri Genman full video |
-| `035UFa0JQvI` — Yubikiri Genman | `8JsnPTdw2Gk` — Yubikiri Genman full video |
-| `RsLUl5OTRu8` — くらやみのまちかどで | `yKywhBjlUKI` — SPIDER full video |
-| `4VDlmj1DYJo` — しあわせがこわい | `K9z59T5WcG0` — I'm Afraid of Happiness full video |
+| Short                                | Native Related video destination                   |
+| ------------------------------------ | -------------------------------------------------- |
+| `J6QFkuIf070` — さよならもなく       | `rVqvWdMbQkU` — さよならもなく full video          |
+| `5KgM4310Gp8` — Without Farewell     | `rVqvWdMbQkU` — さよならもなく full video          |
+| `CLRwBV_G_l8` — 指切りげんまん       | `8JsnPTdw2Gk` — Yubikiri Genman full video         |
+| `035UFa0JQvI` — Yubikiri Genman      | `8JsnPTdw2Gk` — Yubikiri Genman full video         |
+| `RsLUl5OTRu8` — くらやみのまちかどで | `yKywhBjlUKI` — SPIDER full video                  |
+| `4VDlmj1DYJo` — しあわせがこわい     | `K9z59T5WcG0` — I'm Afraid of Happiness full video |
 
 The native assignments above are recommended values, not claims that the setting is already configured.
 
 ## Studio verification procedure
 
 For each Short:
+
 1. Open YouTube Studio.
 2. Select **Content → Shorts**.
 3. Open the Short's details.
@@ -49,6 +50,7 @@ YouTube says the feature requires Advanced feature access. The destination must 
 Read from YouTube Analytics through Windsor.ai. These rows describe traffic to full videos; they do not reveal the native Related video selection.
 
 ### Yubikiri full video — 8JsnPTdw2Gk
+
 - Search: 9 views, 1 minute watched, 12 seconds average view duration.
 - Subscriber: 2 views.
 - External: 2 views.
@@ -56,9 +58,11 @@ Read from YouTube Analytics through Windsor.ai. These rows describe traffic to f
 - No `SHORTS` traffic-source row was returned.
 
 ### SPIDER full video — yKywhBjlUKI
+
 - No traffic-source rows returned in the requested window.
 
 ### I'm Afraid of Happiness full video — K9z59T5WcG0
+
 - Channel: 21 views, 6 minutes watched.
 - Search: 3 views, 1 minute watched.
 - Related videos: 1 view, 4 minutes watched.

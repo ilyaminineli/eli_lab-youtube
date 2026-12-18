@@ -9,14 +9,14 @@ Cover / thumbnail work remains creator-owned and out of scope.
 
 The six Shorts were first matched to the thematic playlist memberships of their corresponding full videos. All 17 thematic placements succeeded. Each Short was also added to the existing `Shorts / Micro Works` playlist. Read-back verification confirmed every placement.
 
-| Short | Companion full video | Verified playlists |
-|---|---|---|
-| `J6QFkuIf070` — さよならもなく (Japanese-first) | `rVqvWdMbQkU` | Shorts / Micro Works; CGI / 3D / Computer Art; Video Art / Experimental Film; Music / UTAU / Vocal Synth |
-| `5KgM4310Gp8` — Without Farewell (English-first) | `rVqvWdMbQkU` | Shorts / Micro Works; CGI / 3D / Computer Art; Video Art / Experimental Film; Music / UTAU / Vocal Synth |
-| `CLRwBV_G_l8` — 指切りげんまん (Japanese-first) | `8JsnPTdw2Gk` | Shorts / Micro Works; Playground Rituals; Japanese Folklore; Music / UTAU / Vocal Synth |
-| `035UFa0JQvI` — Yubikiri Genman (English-first) | `8JsnPTdw2Gk` | Shorts / Micro Works; Playground Rituals; Japanese Folklore; Music / UTAU / Vocal Synth |
-| `RsLUl5OTRu8` — くらやみのまちかどで | `yKywhBjlUKI` | Shorts / Micro Works; Video Art / Experimental Film; Music / UTAU / Vocal Synth |
-| `4VDlmj1DYJo` — しあわせがこわい | `K9z59T5WcG0` | Shorts / Micro Works; Sketches / Experiments; Video Art / Experimental Film; Music / UTAU / Vocal Synth |
+| Short                                            | Companion full video | Verified playlists                                                                                       |
+| ------------------------------------------------ | -------------------- | -------------------------------------------------------------------------------------------------------- |
+| `J6QFkuIf070` — さよならもなく (Japanese-first)  | `rVqvWdMbQkU`        | Shorts / Micro Works; CGI / 3D / Computer Art; Video Art / Experimental Film; Music / UTAU / Vocal Synth |
+| `5KgM4310Gp8` — Without Farewell (English-first) | `rVqvWdMbQkU`        | Shorts / Micro Works; CGI / 3D / Computer Art; Video Art / Experimental Film; Music / UTAU / Vocal Synth |
+| `CLRwBV_G_l8` — 指切りげんまん (Japanese-first)  | `8JsnPTdw2Gk`        | Shorts / Micro Works; Playground Rituals; Japanese Folklore; Music / UTAU / Vocal Synth                  |
+| `035UFa0JQvI` — Yubikiri Genman (English-first)  | `8JsnPTdw2Gk`        | Shorts / Micro Works; Playground Rituals; Japanese Folklore; Music / UTAU / Vocal Synth                  |
+| `RsLUl5OTRu8` — くらやみのまちかどで             | `yKywhBjlUKI`        | Shorts / Micro Works; Video Art / Experimental Film; Music / UTAU / Vocal Synth                          |
+| `4VDlmj1DYJo` — しあわせがこわい                 | `K9z59T5WcG0`        | Shorts / Micro Works; Sketches / Experiments; Video Art / Experimental Film; Music / UTAU / Vocal Synth  |
 
 The new memberships mirror the existing thematic grouping of each full work; they do not add each Short to unrelated playlists.
 
@@ -26,11 +26,11 @@ Native YouTube Shorts “Related video” assignments remain a separate Studio-o
 
 The connected YouTube data reports a caption-availability flag, but does not expose track language, caption text, timestamps, or the distinction between manually uploaded and automatically generated tracks.
 
-| Work | Full video | Full-video caption flag | Companion Short | Short caption flag |
-|---|---|---:|---|---:|
-| Yubikiri Genman | `8JsnPTdw2Gk` | available | `CLRwBV_G_l8`, `035UFa0JQvI` | not available |
-| SPIDER — くらやみのまちかどで | `yKywhBjlUKI` | available | `RsLUl5OTRu8` | not available |
-| しあわせがこわい | `K9z59T5WcG0` | available | `4VDlmj1DYJo` | not available |
+| Work                          | Full video    | Full-video caption flag | Companion Short              | Short caption flag |
+| ----------------------------- | ------------- | ----------------------: | ---------------------------- | -----------------: |
+| Yubikiri Genman               | `8JsnPTdw2Gk` |               available | `CLRwBV_G_l8`, `035UFa0JQvI` |      not available |
+| SPIDER — くらやみのまちかどで | `yKywhBjlUKI` |               available | `RsLUl5OTRu8`                |      not available |
+| しあわせがこわい              | `K9z59T5WcG0` |               available | `4VDlmj1DYJo`                |      not available |
 
 “Available” means only that the connector returned `video_has_captions=true`. It does not prove that a Japanese lyric track is published or accurate, nor that English subtitles exist.
 
@@ -39,10 +39,12 @@ The connected YouTube data reports a caption-availability flag, but does not exp
 For the six Shorts, determine whether the on-screen / sung lyric content warrants captions. Where useful, prepare timed Japanese and English caption files rather than assuming that the full video’s tracks carry over.
 
 YouTube Studio supports adding a language and uploading a timed subtitle file or supplying transcript text for auto-sync; existing tracks can be edited and downloaded in Studio. Official guides:
+
 - https://support.google.com/youtube/answer/2734796
 - https://support.google.com/youtube/answer/2734705
 
 The YouTube Data API exposes caption list, download, insert and update methods, but the current connected tool surface does not expose these operations or the actual tracks:
+
 - https://developers.google.com/youtube/data/reference/rest/v3/captions
 - https://developers.google.com/youtube/data/guides/implementation/captions
 
@@ -51,6 +53,7 @@ The YouTube Data API exposes caption list, download, insert and update methods, 
 Read-only scan covered **91 unique public videos published before 2026**.
 
 Initial rule-based flags (overlapping categories):
+
 - 8 videos have no description.
 - 19 descriptions contain one of the legacy social / service destinations checked by the audit. These destinations need individual verification; do not blindly replace every occurrence.
 - 27 videos mention the historical ELIAS ADAMS alias in their description or tags. Many mentions are period-correct artist credits and should be preserved where historically accurate.
@@ -58,16 +61,16 @@ Initial rule-based flags (overlapping categories):
 
 The eight missing descriptions, ranked by current view count at audit time:
 
-| Video ID | Title | Views |
-|---|---|---:|
-| `a-ml9PY4dRg` | Never meme #meme #mushorts | 833 |
-| `SzK9wA1_RqU` | 4 июля 2022 г. | 362 |
-| `xpfjvoySHk8` | sergaj #meme #mushorts | 233 |
-| `6I0punPLvZE` | Убить Нози | 188 |
-| `oNOWJwHAuuo` | elias adams - coryx tetraque | 165 |
-| `5Zc2ybLKIzE` | Bored of #contemporaryart | 74 |
-| `JchqmZXJ6vQ` | Баронъ — Experimental Film / Digital Folklore | 48 |
-| `wPzSisEuKkY` | Depeche Mode cover | 19 |
+| Video ID      | Title                                         | Views |
+| ------------- | --------------------------------------------- | ----: |
+| `a-ml9PY4dRg` | Never meme #meme #mushorts                    |   833 |
+| `SzK9wA1_RqU` | 4 июля 2022 г.                                |   362 |
+| `xpfjvoySHk8` | sergaj #meme #mushorts                        |   233 |
+| `6I0punPLvZE` | Убить Нози                                    |   188 |
+| `oNOWJwHAuuo` | elias adams - coryx tetraque                  |   165 |
+| `5Zc2ybLKIzE` | Bored of #contemporaryart                     |    74 |
+| `JchqmZXJ6vQ` | Баронъ — Experimental Film / Digital Folklore |    48 |
+| `wPzSisEuKkY` | Depeche Mode cover                            |    19 |
 
 The view counts are a prioritization snapshot, not a performance evaluation. Before drafting descriptions for these videos, inspect the actual content and preserve the original collaborators, source works and context.
 

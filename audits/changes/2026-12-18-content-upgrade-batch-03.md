@@ -10,11 +10,13 @@
 **Baseline:** 336 views, 29 seconds.
 
 **New title**
+
 ```
 しあわせがこわい — I’m Afraid of Happiness | UTAU feat. 友人 (Eugene)
 ```
 
 The new bilingual description:
+
 - Identifies the track as an original Japanese UTAU song featuring 友人 (Eugene).
 - Preserves the story language around the forgotten voice and 白い鈴の森.
 - Links directly to the full video: https://www.youtube.com/watch?v=K9z59T5WcG0
@@ -28,11 +30,13 @@ The tag set now has 23 targeted phrases, including title variants, Eugene / 友�
 **Baseline:** 1,067 views, 2:47. Previous record had 48 tags.
 
 **New title**
+
 ```
 銀河に紡ぐラブレター～ — Kasane Teto Cooking Performance | eli_lab
 ```
 
 The new description:
+
 - Describes the upload as a Kasane Teto character / cooking performance, not as an original song by eli_lab.
 - Includes Japanese and English summaries.
 - Clearly credits Ilya Minin (Eli) as Kasane Teto and artbasil as camera operator.

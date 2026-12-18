@@ -7,11 +7,13 @@
 Keep the Japanese work title first in the original-language title, with a concise work-type / singer identification.
 
 Recommended Japanese-first title:
+
 ```
 さよならもなく — 知声 (Chis-A) オリジナル曲
 ```
 
 Recommended English localization:
+
 ```
 Without Farewell — Original Japanese Song feat. Chis-A (知声)
 ```
@@ -67,6 +69,7 @@ This is a proposed rewrite and intentionally shorter than the current descriptio
 Prioritize exact identity and topical relevance. YouTube tags are secondary discovery context and should not be treated as the primary growth lever.
 
 Suggested focused list (review against the Studio tag character limit before applying):
+
 - さよならもなく
 - さよならもなく MV
 - 知声
@@ -90,6 +93,7 @@ Suggested focused list (review against the Studio tag character limit before app
 - eli_lab
 
 Do not add:
+
 - Synthesizer V / SynthV (not this voice platform)
 - Vocaloid (not this voice platform)
 - unrelated genre / audience tags just for volume
@@ -117,12 +121,12 @@ Use a small relevant set. Avoid duplicating dozens of tag phrases as hashtags.
 ## Title testing
 
 Only test title variants after the thumbnail phase concludes. Candidate variants:
+
 1. `さよならもなく — 知声 (Chis-A) オリジナル曲`
 2. `さよならもなく | Original Japanese Song feat. Chis-A`
 3. `Without Farewell — さよならもなく | Chis-A Original Song`
 
 A title must accurately describe the music and remain consistent with Japanese-first identity.
-
 
 ## Execution status
 

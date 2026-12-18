@@ -20,22 +20,23 @@ You can fill the **Creator input** cells directly. Short notes are enough; polis
 
 All eight were returned as **public** with an empty description in a fresh connector read-back on 2026-12-18. Views are lifetime snapshots and will change. They are useful for sorting the queue, not for judging quality or the effect of metadata.
 
-| Priority | Video / open on YouTube | ID | Published (UTC) | Duration | Views at check | Current tags |
-|---|---|---|---|---:|---:|---|
-| 1 | [Never meme](https://www.youtube.com/watch?v=a-ml9PY4dRg) | `a-ml9PY4dRg` | 2024-01-29 | 0:15 | 833 | None returned |
-| 2 | [4 июля 2022 г.](https://www.youtube.com/watch?v=SzK9wA1_RqU) | `SzK9wA1_RqU` | 2022-07-04 | 0:48 | 362 | None returned |
-| 3 | [sergaj](https://www.youtube.com/watch?v=xpfjvoySHk8) | `xpfjvoySHk8` | 2024-03-05 | 0:55 | 233 | None returned |
-| 4 | [Убить Нози](https://www.youtube.com/watch?v=6I0punPLvZE) | `6I0punPLvZE` | 2021-11-11 | 4:42 | 188 | Russian action film; Dogme 95; Shchukino; DVAR; experimental cinema; New Wave; humour; Nozi; TikTok; 211; Flight of the Bumblebee; ELIAS ADAMS |
-| 5 | [elias adams — coryx tetraque](https://www.youtube.com/watch?v=oNOWJwHAuuo) | `oNOWJwHAuuo` | 2020-05-22 | 2:47 | 165 | Max/MSP; oscillator; scope / oscilloscope; spectral; ambient; IDM; glitch; experimental; ELIAS ADAMS; plus unrelated legacy tags |
-| 6 | [Bored of #contemporaryart](https://www.youtube.com/watch?v=5Zc2ybLKIzE) | `5Zc2ybLKIzE` | 2023-09-19 | 0:28 | 74 | None returned |
-| 7 | [Баронъ — Experimental Film / Digital Folklore](https://www.youtube.com/watch?v=JchqmZXJ6vQ) | `JchqmZXJ6vQ` | 2022-01-07 | 7:49 | 48 | Experimental cinema; video art; Baron; ancient Russian; arthouse; aesthetic; plus unrelated legacy tags |
-| 8 | [Depeche Mode cover](https://www.youtube.com/watch?v=wPzSisEuKkY) | `wPzSisEuKkY` | 2023-01-12 | 1:01 | 19 | Depeche Mode; “A Pain That I'm Used To”; *Playing the Angel*; cover; electronic; electroclash; 2005; plus unrelated legacy tags |
+| Priority | Video / open on YouTube                                                                      | ID            | Published (UTC) | Duration | Views at check | Current tags                                                                                                                                   |
+| -------- | -------------------------------------------------------------------------------------------- | ------------- | --------------- | -------: | -------------: | ---------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1        | [Never meme](https://www.youtube.com/watch?v=a-ml9PY4dRg)                                    | `a-ml9PY4dRg` | 2024-01-29      |     0:15 |            833 | None returned                                                                                                                                  |
+| 2        | [4 июля 2022 г.](https://www.youtube.com/watch?v=SzK9wA1_RqU)                                | `SzK9wA1_RqU` | 2022-07-04      |     0:48 |            362 | None returned                                                                                                                                  |
+| 3        | [sergaj](https://www.youtube.com/watch?v=xpfjvoySHk8)                                        | `xpfjvoySHk8` | 2024-03-05      |     0:55 |            233 | None returned                                                                                                                                  |
+| 4        | [Убить Нози](https://www.youtube.com/watch?v=6I0punPLvZE)                                    | `6I0punPLvZE` | 2021-11-11      |     4:42 |            188 | Russian action film; Dogme 95; Shchukino; DVAR; experimental cinema; New Wave; humour; Nozi; TikTok; 211; Flight of the Bumblebee; ELIAS ADAMS |
+| 5        | [elias adams — coryx tetraque](https://www.youtube.com/watch?v=oNOWJwHAuuo)                  | `oNOWJwHAuuo` | 2020-05-22      |     2:47 |            165 | Max/MSP; oscillator; scope / oscilloscope; spectral; ambient; IDM; glitch; experimental; ELIAS ADAMS; plus unrelated legacy tags               |
+| 6        | [Bored of #contemporaryart](https://www.youtube.com/watch?v=5Zc2ybLKIzE)                     | `5Zc2ybLKIzE` | 2023-09-19      |     0:28 |             74 | None returned                                                                                                                                  |
+| 7        | [Баронъ — Experimental Film / Digital Folklore](https://www.youtube.com/watch?v=JchqmZXJ6vQ) | `JchqmZXJ6vQ` | 2022-01-07      |     7:49 |             48 | Experimental cinema; video art; Baron; ancient Russian; arthouse; aesthetic; plus unrelated legacy tags                                        |
+| 8        | [Depeche Mode cover](https://www.youtube.com/watch?v=wPzSisEuKkY)                            | `wPzSisEuKkY` | 2023-01-12      |     1:01 |             19 | Depeche Mode; “A Pain That I'm Used To”; _Playing the Angel_; cover; electronic; electroclash; 2005; plus unrelated legacy tags                |
 
 ---
 
 ## 1. Never meme — `a-ml9PY4dRg`
 
 **Known from YouTube**
+
 - Published 2024-01-29; duration 15 seconds; 833 views at the check.
 - Current title: `Never meme #meme #mushorts`.
 - No description and no tags were returned.
@@ -43,70 +44,75 @@ All eight were returned as **public** with an empty description in a fresh conne
 
 **What needs your input**
 
-| Question | Creator input |
-|---|---|
-| What exactly happens in the video? (visuals, action, text, sound) | |
-| Is “Never meme” the intended artwork title, an informal upload title, or a temporary label? | |
-| Is it part of a named series, project, meme, or larger work? | |
-| Who created the sound / music, if any? | |
-| Are there collaborators or source materials that should be credited? | |
-| What should a viewer understand after watching it? | |
+| Question                                                                                    | Creator input |
+| ------------------------------------------------------------------------------------------- | ------------- |
+| What exactly happens in the video? (visuals, action, text, sound)                           |               |
+| Is “Never meme” the intended artwork title, an informal upload title, or a temporary label? |               |
+| Is it part of a named series, project, meme, or larger work?                                |               |
+| Who created the sound / music, if any?                                                      |               |
+| Are there collaborators or source materials that should be credited?                        |               |
+| What should a viewer understand after watching it?                                          |               |
 
 **Editorial note:** preserve the unusual title unless you say it is only a placeholder. Do not invent a genre or a parent work from the word “meme”.
 
 ## 2. 4 июля 2022 г. — `SzK9wA1_RqU`
 
 **Known from YouTube**
+
 - Published 2022-07-04; duration 48 seconds; 362 views at the check.
 - Current title is a date only: `4 июля 2022 г.`.
 - No description and no tags were returned.
 
 **Nearby archive lead — verify before linking**
+
 - Another upload, [`1 — Experimental Video Study | Ilya Minin (Eli)`](https://www.youtube.com/watch?v=4iDHaZ6RXg4), was published on the same date at 13:39 UTC, about 13 minutes before this upload.
 - Its duration is 3:16 and its exported description is only `1_01`.
 - This timing may indicate a related study, a second cut, or simply two separate uploads. The relationship is not established.
 
 **What needs your input**
 
-| Question | Creator input |
-|---|---|
-| Does the date identify when it was filmed, an event, or the title/concept of the work? | |
-| What is visible / audible in the 48-second video? | |
-| Is it related to `1 — Experimental Video Study` (`4iDHaZ6RXg4`)? If yes, how? | |
-| Where was it made, and who or what appears in it? | |
-| Is there a project, series, event or context to name? | |
-| Who should be credited for filming, sound, performance or other contributions? | |
+| Question                                                                               | Creator input |
+| -------------------------------------------------------------------------------------- | ------------- |
+| Does the date identify when it was filmed, an event, or the title/concept of the work? |               |
+| What is visible / audible in the 48-second video?                                      |               |
+| Is it related to `1 — Experimental Video Study` (`4iDHaZ6RXg4`)? If yes, how?          |               |
+| Where was it made, and who or what appears in it?                                      |               |
+| Is there a project, series, event or context to name?                                  |               |
+| Who should be credited for filming, sound, performance or other contributions?         |               |
 
 **Editorial note:** don't convert the date into an event title or location without confirmation.
 
 ## 3. sergaj — `xpfjvoySHk8`
 
 **Known from YouTube**
+
 - Published 2024-03-05; duration 55 seconds; 233 views at the check.
 - Current title: `sergaj #meme #mushorts`.
 - No description and no tags were returned.
 
 **Nearby archive lead — likely relationship, still needs confirmation**
+
 - [`geztålt — Sergaj (Official Video)`](https://www.youtube.com/watch?v=c9MV8CoR-Ls) was published the previous day, 2024-03-04.
 - That companion upload's description opens with “Serval? Margaj? Sergaj!” and its tags point to a serval / margay hybrid, wild cats, CGI, Interslavic, and 3D cat animation.
 - This is a strong lead that the two uploads are connected, but the 55-second video may be a teaser, alternate edit, separate micro-work, or something else.
 
 **What needs your input**
 
-| Question | Creator input |
-|---|---|
-| Is this Short / micro-video a teaser or excerpt from `geztålt — Sergaj`? | |
-| Does it contain different footage, an alternate cut, or a standalone scene? | |
-| What does “Sergaj” name: the character, creature, song, project, or something else? | |
-| Is the serval / margay hybrid description accurate for this upload too? | |
-| Who made the music / sound, animation, models, editing and other elements? | |
-| Should the two videos link to each other or share a series/playlist? | |
+| Question                                                                            | Creator input |
+| ----------------------------------------------------------------------------------- | ------------- |
+| Is this Short / micro-video a teaser or excerpt from `geztålt — Sergaj`?            |               |
+| Does it contain different footage, an alternate cut, or a standalone scene?         |               |
+| What does “Sergaj” name: the character, creature, song, project, or something else? |               |
+| Is the serval / margay hybrid description accurate for this upload too?             |               |
+| Who made the music / sound, animation, models, editing and other elements?          |               |
+| Should the two videos link to each other or share a series/playlist?                |               |
 
 **Editorial note:** if confirmed as a promotional excerpt, the description can link to the 1:30 official video. Don't assume credits beyond those explicitly present on the companion upload.
 
 ## 4. Убить Нози — `6I0punPLvZE`
 
 **Known from YouTube**
+
 - Published 2021-11-11; duration 4:42; 188 views at the check.
 - Title: `Убить Нози`.
 - Historical tags include “Russian action film”, “Dogme 95”, Shchukino, DVAR, experimental cinema, New Wave, humour, Nozi, “211”, “Flight of the Bumblebee” and ELIAS ADAMS.
@@ -115,23 +121,24 @@ All eight were returned as **public** with an empty description in a fresh conne
 
 **What needs your input**
 
-| Question | Creator input |
-|---|---|
-| Who or what is “Нози” (Nozi) in the title? Is this a character/name or wordplay? | |
-| What is the plot or central action? | |
-| Is this a short film, sketch, music-video experiment, parody, or another format? | |
-| What do “211” and Shchukino refer to, if they are relevant? | |
-| Is DVAR the music/source, an influence, or only a historical search tag? | |
-| Is “Flight of the Bumblebee” actually used? If yes, whose recording/arrangement? | |
-| What does the Dogme 95 label refer to in this specific work? | |
-| Who appears and who contributed to filming, performance, sound, editing or production? | |
-| Should the original Russian title remain without translation, or is there an intended English localization? | |
+| Question                                                                                                    | Creator input |
+| ----------------------------------------------------------------------------------------------------------- | ------------- |
+| Who or what is “Нози” (Nozi) in the title? Is this a character/name or wordplay?                            |               |
+| What is the plot or central action?                                                                         |               |
+| Is this a short film, sketch, music-video experiment, parody, or another format?                            |               |
+| What do “211” and Shchukino refer to, if they are relevant?                                                 |               |
+| Is DVAR the music/source, an influence, or only a historical search tag?                                    |               |
+| Is “Flight of the Bumblebee” actually used? If yes, whose recording/arrangement?                            |               |
+| What does the Dogme 95 label refer to in this specific work?                                                |               |
+| Who appears and who contributed to filming, performance, sound, editing or production?                      |               |
+| Should the original Russian title remain without translation, or is there an intended English localization? |               |
 
 **Editorial note:** preserve `Убить Нози` for now. Do not turn tags such as “action film” or “Dogme 95” into factual description until you confirm what they mean here.
 
 ## 5. elias adams — coryx tetraque — `oNOWJwHAuuo`
 
 **Known from YouTube**
+
 - Published 2020-05-22; duration 2:47; 165 views at the check.
 - Current title: `elias adams - coryx tetraque`.
 - Historical tags include Max/MSP, oscillators, RC/electronic oscillator, scopes / oscilloscope, spectral video, ambient music, IDM and glitch.
@@ -140,22 +147,23 @@ All eight were returned as **public** with an empty description in a fresh conne
 
 **What needs your input**
 
-| Question | Creator input |
-|---|---|
-| Is this a music track with a visualizer, a standalone audiovisual work, a Max/MSP experiment, or a recording of a technical setup? | |
-| What does “Coryx Tetraque” mean / refer to? Is this the same 2019 work listed in the portfolio? | |
-| Is the sound an original ELIAS ADAMS composition? If not, who made it? | |
-| What software / signal sources / hardware are actually used (Max/MSP, oscillator, oscilloscope, etc.)? | |
-| Are the visuals generated from audio/signal data, or is that only a tag-level association? | |
-| What should the work's year be: 2019 creation, 2020 publication, or another date? | |
-| Are there collaborators, samples, external sources or credits to preserve? | |
-| Should the historical artist identity `ELIAS ADAMS` remain in the title? (Recommended: yes, if that is the period-correct release credit.) | |
+| Question                                                                                                                                   | Creator input |
+| ------------------------------------------------------------------------------------------------------------------------------------------ | ------------- |
+| Is this a music track with a visualizer, a standalone audiovisual work, a Max/MSP experiment, or a recording of a technical setup?         |               |
+| What does “Coryx Tetraque” mean / refer to? Is this the same 2019 work listed in the portfolio?                                            |               |
+| Is the sound an original ELIAS ADAMS composition? If not, who made it?                                                                     |               |
+| What software / signal sources / hardware are actually used (Max/MSP, oscillator, oscilloscope, etc.)?                                     |               |
+| Are the visuals generated from audio/signal data, or is that only a tag-level association?                                                 |               |
+| What should the work's year be: 2019 creation, 2020 publication, or another date?                                                          |               |
+| Are there collaborators, samples, external sources or credits to preserve?                                                                 |               |
+| Should the historical artist identity `ELIAS ADAMS` remain in the title? (Recommended: yes, if that is the period-correct release credit.) |               |
 
 **Editorial note:** retain the historical ELIAS ADAMS identity. Avoid replacing it with a present-day `Ilya Minin` title credit unless you explicitly want a dual credit. The technical tags are clues, not proof of the video's actual method.
 
 ## 6. Bored of #contemporaryart — `5Zc2ybLKIzE`
 
 **Known from YouTube**
+
 - Published 2023-09-19; duration 28 seconds; 74 views at the check.
 - Current title: `Bored of #contemporaryart`.
 - No description and no tags were returned.
@@ -163,20 +171,21 @@ All eight were returned as **public** with an empty description in a fresh conne
 
 **What needs your input**
 
-| Question | Creator input |
-|---|---|
-| What is visible / audible in the 28-second piece? | |
-| Is the title a critique, joke, personal remark, intentionally ambiguous title, or something else? | |
-| Is this a standalone work, a social-media fragment, or an excerpt from a larger piece? | |
-| Is it connected to an exhibition, artist statement, performance or other event? | |
-| Who made the sound / music and who appears, if anyone? | |
-| Should `#contemporaryart` remain in the title, move to the description, or be removed entirely? | |
+| Question                                                                                          | Creator input |
+| ------------------------------------------------------------------------------------------------- | ------------- |
+| What is visible / audible in the 28-second piece?                                                 |               |
+| Is the title a critique, joke, personal remark, intentionally ambiguous title, or something else? |               |
+| Is this a standalone work, a social-media fragment, or an excerpt from a larger piece?            |               |
+| Is it connected to an exhibition, artist statement, performance or other event?                   |               |
+| Who made the sound / music and who appears, if anyone?                                            |               |
+| Should `#contemporaryart` remain in the title, move to the description, or be removed entirely?   |               |
 
 **Editorial note:** don't assume the work is satire or an anti-art statement from the title alone. Keep its tone open until the visual content and your intent are known.
 
 ## 7. Баронъ — Experimental Film / Digital Folklore — `JchqmZXJ6vQ`
 
 **Known from YouTube**
+
 - Published 2022-01-07; duration 7:49; 48 views at the check.
 - Current title: `Баронъ — Experimental Film / Digital Folklore | Ilya Minin (Eli)`.
 - Historical tags include experimental cinema, video art, Baron, ancient Russian, arthouse, aesthetic and other broad terms.
@@ -185,23 +194,24 @@ All eight were returned as **public** with an empty description in a fresh conne
 
 **What needs your input**
 
-| Question | Creator input |
-|---|---|
-| Is the “fat landlord” note accurate? What does it actually refer to? | |
-| What is the story / premise / sequence of the film? | |
-| What does “Digital Folklore” mean in this work? Is there an invented legend, character, ritual, internet source or folklore reference? | |
-| What is the intended spelling and sense of the title `Баронъ`? Is “Baron” the preferred English rendering? | |
-| What is the correct creation year, and is 2022 the publication year or the work year? | |
-| Who appears or participates? | |
-| Confirm credits: writing, concept, camera, performance, editing, sound, visual effects, source footage. | |
-| Are any archive / internet / found materials used? If so, what are the sources and what attribution is needed? | |
-| Should the full title keep “Experimental Film / Digital Folklore”, or is a shorter presentation preferable? | |
+| Question                                                                                                                               | Creator input |
+| -------------------------------------------------------------------------------------------------------------------------------------- | ------------- |
+| Is the “fat landlord” note accurate? What does it actually refer to?                                                                   |               |
+| What is the story / premise / sequence of the film?                                                                                    |               |
+| What does “Digital Folklore” mean in this work? Is there an invented legend, character, ritual, internet source or folklore reference? |               |
+| What is the intended spelling and sense of the title `Баронъ`? Is “Baron” the preferred English rendering?                             |               |
+| What is the correct creation year, and is 2022 the publication year or the work year?                                                  |               |
+| Who appears or participates?                                                                                                           |               |
+| Confirm credits: writing, concept, camera, performance, editing, sound, visual effects, source footage.                                |               |
+| Are any archive / internet / found materials used? If so, what are the sources and what attribution is needed?                         |               |
+| Should the full title keep “Experimental Film / Digital Folklore”, or is a shorter presentation preferable?                            |               |
 
 **Editorial note:** the medium and broad context are documented, but the synopsis and credits are not. Do not publish a generic invented story just to fill the field.
 
 ## 8. Depeche Mode cover — `wPzSisEuKkY`
 
 **Known from YouTube**
+
 - Published 2023-01-12; duration 1:01; 19 views at the check.
 - Current title: `Depeche Mode cover`.
 - Tags include Depeche Mode, `A Pain That I'm Used To`, the album `Playing the Angel`, `cover`, electronic and electroclash, plus broad legacy tags.
@@ -210,16 +220,16 @@ All eight were returned as **public** with an empty description in a fresh conne
 
 **What needs your input**
 
-| Question | Creator input |
-|---|---|
-| Is the song actually “A Pain That I'm Used To”? If not, what is the exact song? | |
-| Which source version / recording is covered (album, single, live, remix, other)? | |
-| What is the performance format: synthesizer, instrumental cover, vocal cover, remix, improvisation, one-take recording, or something else? | |
-| Who performs the cover? | |
-| Who arranged / programmed / recorded / mixed it? | |
-| Are there collaborators or additional performers? | |
-| Is “electroclash” an accurate description of this particular arrangement, or should it be omitted? | |
-| Should the title preserve the generic `Depeche Mode cover` or use the confirmed track title? | |
+| Question                                                                                                                                   | Creator input |
+| ------------------------------------------------------------------------------------------------------------------------------------------ | ------------- |
+| Is the song actually “A Pain That I'm Used To”? If not, what is the exact song?                                                            |               |
+| Which source version / recording is covered (album, single, live, remix, other)?                                                           |               |
+| What is the performance format: synthesizer, instrumental cover, vocal cover, remix, improvisation, one-take recording, or something else? |               |
+| Who performs the cover?                                                                                                                    |               |
+| Who arranged / programmed / recorded / mixed it?                                                                                           |               |
+| Are there collaborators or additional performers?                                                                                          |               |
+| Is “electroclash” an accurate description of this particular arrangement, or should it be omitted?                                         |               |
+| Should the title preserve the generic `Depeche Mode cover` or use the confirmed track title?                                               |               |
 
 **Editorial note:** do not add the track title, arrangement credit or instrumentation until confirmed. The existing tags contain useful clues but should eventually be cleaned of unrelated legacy terms.
 
@@ -229,14 +239,14 @@ All eight were returned as **public** with an empty description in a fresh conne
 
 Fill these once if they apply to more than one entry.
 
-| Topic | Creator input |
-|---|---|
-| Any historical alias conventions to preserve (e.g. ELIAS ADAMS / geztålt)? | |
-| Preferred language for older Russian titles and descriptions (Russian-first, bilingual, English-first)? | |
-| Repeated collaborators / performers and their exact credit spelling? | |
-| Which videos should link to a related full work, music release, archive page or playlist? | |
-| Any works that should remain intentionally obscure, untitled, or minimally described? | |
-| Any titles that must not be normalized or translated? | |
+| Topic                                                                                                   | Creator input |
+| ------------------------------------------------------------------------------------------------------- | ------------- |
+| Any historical alias conventions to preserve (e.g. ELIAS ADAMS / geztålt)?                              |               |
+| Preferred language for older Russian titles and descriptions (Russian-first, bilingual, English-first)? |               |
+| Repeated collaborators / performers and their exact credit spelling?                                    |               |
+| Which videos should link to a related full work, music release, archive page or playlist?               |               |
+| Any works that should remain intentionally obscure, untitled, or minimally described?                   |               |
+| Any titles that must not be normalized or translated?                                                   |               |
 
 ## Publishing gate
 

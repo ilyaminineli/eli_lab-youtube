@@ -7,11 +7,13 @@ This repository tracks video content, metadata, discoverability, channel navigat
 ## Working split
 
 ### Channel creator owns
+
 - All thumbnail / cover artwork and visual design decisions.
 - Final artistic judgement over how each work is presented visually.
 - Approval of public changes.
 
 ### Assistant supports
+
 - Video and channel content audits.
 - Japanese / English title strategy and localization.
 - Descriptions, credits, links, hashtags and tags.
@@ -73,11 +75,11 @@ See [EXP-001](experiments/2026/EXP-001-sayonara-mo-naku/README.md).
 
 ## Status vocabulary
 
-| Status | Meaning |
-|---|---|
-| proposed | Prepared for review; no public changes |
-| approved | Explicitly approved by the channel owner |
-| applied | Confirmed successful platform write |
+| Status    | Meaning                                     |
+| --------- | ------------------------------------------- |
+| proposed  | Prepared for review; no public changes      |
+| approved  | Explicitly approved by the channel owner    |
+| applied   | Confirmed successful platform write         |
 | measuring | Change is live; data collection in progress |
-| concluded | Results reviewed and decision recorded |
-| archived | Experiment closed; retained for reference |
+| concluded | Results reviewed and decision recorded      |
+| archived  | Experiment closed; retained for reference   |

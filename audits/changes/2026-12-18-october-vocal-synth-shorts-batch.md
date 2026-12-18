@@ -14,21 +14,25 @@
 **Pre-update snapshot:** 166 views
 
 **Before title**
+
 ```
 落ちる feat. 茜音イーライ・暁 (Official Video) #illustration #歌ってみた #vocaloid
 ```
 
 **After title**
+
 ```
 落ちる feat. 茜音イーライ・暁 (Official Video)
 ```
 
 **Before description**
+
 ```
 It’s finally here! Watch the new music video on the channel.
 ```
 
 **After description**
+
 ```
 「落ちる」 — Falling
 
@@ -61,21 +65,25 @@ The destination is the full version `T50f0zznDXk`, published on the same date. I
 **Pre-update snapshot:** 228 views
 
 **Before title**
+
 ```
 まだ笑える feat. 友人RE (Official Video) #歌詞動画 #バズれ #歌ってみた
 ```
 
 **After title**
+
 ```
 まだ笑える feat. 友人RE (Official Video)
 ```
 
 **Before description**
+
 ```
 It’s finally here! Watch the new music video on the channel.
 ```
 
 **After description**
+
 ```
 「まだ笑える」 — I Can Still Laugh
 

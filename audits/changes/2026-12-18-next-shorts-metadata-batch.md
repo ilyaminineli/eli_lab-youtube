@@ -10,11 +10,13 @@
 Before: 1,475 views, 15 seconds.
 
 New title:
+
 ```
 指切りげんまん — Pinky Promise | Akane Iirai (UTAU)
 ```
 
 Description now includes:
+
 - Japanese-first hook and explanation.
 - English context identifying the traditional Japanese children's rhyme.
 - Direct full-version URL: https://www.youtube.com/watch?v=8JsnPTdw2Gk
@@ -28,11 +30,13 @@ Description now includes:
 Before: 1,266 views, 20 seconds.
 
 New title:
+
 ```
 Yubikiri Genman — 指切りげんまん | Akane Iirai (UTAU)
 ```
 
 Description now includes:
+
 - English-first hook and explanation.
 - Japanese synopsis.
 - Direct full-version URL: https://www.youtube.com/watch?v=8JsnPTdw2Gk
@@ -46,11 +50,13 @@ The two Shorts now use different language emphasis while remaining tied to the s
 Before: 1,380 views, 18 seconds; no description; only three tags.
 
 New title:
+
 ```
 Is this the real love? — Kaai Yuki (Vocaloid)
 ```
 
 New description:
+
 ```
 Is this the real love?
 
@@ -66,6 +72,7 @@ Tags now identify the title, Kaai Yuki, Vocaloid, vocal synth and eli_lab. The p
 Before: 133 views, 2:02; no description; no tags.
 
 New title:
+
 ```
 Happy birthday, Hatsune Miku! — 初音ミク
 ```

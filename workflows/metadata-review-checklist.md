@@ -3,6 +3,7 @@
 Thumbnail / cover artwork is creator-owned and excluded from this checklist. Do not generate or edit it.
 
 ## Content identity
+
 - [ ] Exact original title and language verified.
 - [ ] Artist / collaborators / aliases correct.
 - [ ] Vocalist, voicebank and software / platform correct.
@@ -10,6 +11,7 @@ Thumbnail / cover artwork is creator-owned and excluded from this checklist. Do 
 - [ ] Genre and format labels accurately describe the work.
 
 ## Title & localization
+
 - [ ] Primary title is natural in the original language.
 - [ ] English localization conveys the same identity.
 - [ ] Romanization added only where useful.
@@ -17,6 +19,7 @@ Thumbnail / cover artwork is creator-owned and excluded from this checklist. Do 
 - [ ] Title promise matches the actual video.
 
 ## Description
+
 - [ ] First 2–3 lines explain what the work is.
 - [ ] Japanese and English synopsis are accurate and idiomatic.
 - [ ] Credits preserved and checked.
@@ -25,6 +28,7 @@ Thumbnail / cover artwork is creator-owned and excluded from this checklist. Do 
 - [ ] Hashtags are limited and accurate.
 
 ## Tags
+
 - [ ] Exact work title and useful spelling variants.
 - [ ] Artist / vocalist / voicebank / platform.
 - [ ] Relevant language, format and topic.
@@ -33,6 +37,7 @@ Thumbnail / cover artwork is creator-owned and excluded from this checklist. Do 
 - [ ] Total tag character limit checked.
 
 ## Studio settings & navigation
+
 - [ ] Category verified.
 - [ ] Video language verified.
 - [ ] Caption source language and translation quality reviewed.
@@ -43,6 +48,7 @@ Thumbnail / cover artwork is creator-owned and excluded from this checklist. Do 
 - [ ] Privacy, comments, embedding and license preserved unless intentionally changed.
 
 ## Measurement
+
 - [ ] Before snapshot recorded.
 - [ ] Date window and timezone stated.
 - [ ] Traffic-source mix included where possible.
@@ -53,5 +59,6 @@ Thumbnail / cover artwork is creator-owned and excluded from this checklist. Do 
 - [ ] No winner declared from weak or incomplete data.
 
 ## Cover ownership
+
 - [ ] Creator supplies and controls all thumbnail artwork.
 - [ ] Assistant does not regenerate, edit or upload covers unless separately asked for a specific operation.

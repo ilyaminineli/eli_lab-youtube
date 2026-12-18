@@ -12,6 +12,7 @@ Minimalism for eli_lab is not merely fewer elements. It is a stricter relationsh
 The selected visual system is based on the owner's monochrome draft and the first finished cover for `さよならもなく`.
 
 ### Core geometry
+
 - 16:9 landscape plate.
 - One heavy outer rectangular border.
 - One left-side vertical divider / marginal column.
@@ -21,6 +22,7 @@ The selected visual system is based on the owner's monochrome draft and the firs
 - Small title / index labels remain secondary.
 
 ### Image treatment
+
 - One authentic video still or original artwork.
 - One figure, object or gesture.
 - High-contrast black / white / neutral-grey treatment.
@@ -30,6 +32,7 @@ The selected visual system is based on the owner's monochrome draft and the firs
 - Do not use generative fill to invent missing details.
 
 ### Typography
+
 - Japanese lyric / annotation may run vertically in the left marginal column.
 - The lyric is an authored annotation and may differ from the song title.
 - The Japanese song title can appear as a small identifier, subordinate to the subject.
@@ -39,6 +42,7 @@ The selected visual system is based on the owner's monochrome draft and the firs
 - Prefer one clear primary text element plus one subordinate identifier; remove ambiguous overlapping text.
 
 ### Palette
+
 - Warm paper / near-white.
 - Ink black.
 - Neutral grey for secondary indexing.

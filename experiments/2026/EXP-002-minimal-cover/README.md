@@ -30,6 +30,7 @@ The new cover was checked at 320×180 and 160×90 preview sizes. At 160px, small
 ## Visual specification
 
 ### Composition
+
 - One genuine frame / one central figure.
 - Outer rectangular plate border.
 - Left-side vertical divider and lyric annotation.
@@ -40,12 +41,14 @@ The new cover was checked at 320×180 and 160×90 preview sizes. At 160px, small
 - No collage insets, no production-credit blocks, no fabricated message UI.
 
 ### Palette
+
 - Warm off-white paper.
 - Near-black ink.
 - Neutral grey for secondary indexing only.
 - Red is not a default Archive Plate color; reserve red for COLLAGE works unless the work itself calls for it.
 
 ### Texture and source integrity
+
 - Preserve actual frame grain, blur and tonal breakup.
 - Do not invent or reconstruct the character.
 - Do not alter costume, anatomy, face, hands or pose.
@@ -53,6 +56,7 @@ The new cover was checked at 320×180 and 160×90 preview sizes. At 160px, small
 - Do not use generative fill to rebuild missing subject areas.
 
 ### Typography
+
 - Primary Japanese phrase can be a lyric / annotation, not necessarily the song title.
 - Japanese glyphs must be typeset after image processing.
 - Use one principal text element and one subordinate title or index.
@@ -62,6 +66,7 @@ The new cover was checked at 320×180 and 160×90 preview sizes. At 160px, small
 ## Initial draft assessment
 
 The 692×432 draft received on 2026-12-18 had a strong archive-plate idea but two issues:
+
 - The grey vertical lettering crossing the figure was ambiguous and competed with the silhouette.
 - The canvas was not 16:9 and required recomposition rather than stretching.
 
@@ -70,6 +75,7 @@ The finished cover resolves these by removing the overlapping grey lettering, us
 ## Historical prototypes
 
 The earlier single-frame and clean-negative-space prototypes remain useful research artefacts, but they are no longer the selected direction:
+
 - `EXP-002_single_frame_minimal.png`
 - `EXP-002_clean_negative_space.png`
 - `EXP-002_negative_space_minimal.png`
@@ -79,6 +85,7 @@ The earlier single-frame and clean-negative-space prototypes remain useful resea
 No YouTube experiment is running.
 
 For EXP-001, the next thumbnail comparison should be:
+
 - Control: current live collage thumbnail.
 - Candidate: the finished Archive Plate cover.
 

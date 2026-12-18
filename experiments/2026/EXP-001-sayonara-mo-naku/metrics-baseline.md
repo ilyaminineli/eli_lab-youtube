@@ -6,20 +6,21 @@
 
 ## Thumbnail impressions
 
-| Source | Impressions | CTR |
-|---|---:|---:|
-| All reported sources | 774 | 1.29% |
-| Related videos | 546 | 0.92% |
-| YouTube Search | 90 | 3.33% |
-| Subscribers | 85 | 2.35% |
-| Channel | 27 | 0% |
-| Playlists | 26 | 0% |
+| Source               | Impressions |   CTR |
+| -------------------- | ----------: | ----: |
+| All reported sources |         774 | 1.29% |
+| Related videos       |         546 | 0.92% |
+| YouTube Search       |          90 | 3.33% |
+| Subscribers          |          85 | 2.35% |
+| Channel              |          27 |    0% |
+| Playlists            |          26 |    0% |
 
 Related videos accounted for about 70.5% of the reported thumbnail impressions (546 / 774). Search accounted for about 11.6%.
 
 ## Long-form performance snapshot
 
 Prior Studio/vidIQ snapshot around 2026-12-17:
+
 - Views: 281 (previous analytics extract had 280; source snapshots differ slightly by retrieval time).
 - Likes: 19.
 - Comments: 4.
@@ -30,6 +31,7 @@ Prior Studio/vidIQ snapshot around 2026-12-17:
 ## Channel context
 
 Long-form traffic in the same 30-day channel report (engaged views):
+
 - Channel pages: 55 (26.1%).
 - Playlists: 42 (19.9%).
 - YouTube Search: 38 (18.0%).

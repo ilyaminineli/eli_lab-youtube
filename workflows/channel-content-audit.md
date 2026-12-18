@@ -14,6 +14,7 @@
 ## Per-video output
 
 For each selected video, record:
+
 - current state and exact video ID;
 - evidence / analytics period;
 - factual corrections;
