@@ -152,3 +152,17 @@ Do not write any tags until the creator approves each complete exact replacement
 All three creator-approved complete replacement sets were applied successfully as tags-only updates and independently verified by alternate non-aggregated per-video reads with exact set equality: W `5YdNlRgHuuk` **24/24**, Trurly Fierndship `B610CDVHkJY` **8/8**, Triple Baka `MK1-yavSP3k` **17/17**. Each first read-back returned the old cached list; no successful write was replayed. Only tags were changed; no titles, descriptions, categories, privacy, playlists or thumbnails were changed. Total quota cost was 150 units. Read the [execution log](audits/changes/2026-12-18-n18-2-media-tag-replacements-execution.md) for exact lists / timestamps and [media review](audits/changes/2026-12-18-n18-2-creator-supplied-media-review.md) for visual evidence.
 
 **N18.2's three media-dependent cases are complete. N17.1 remains open** for first-party YouTube Studio → Analytics → Trends screenshots or transcribed cards for the query groups in its audit. Do not substitute channel-wide Analytics search terms. Keep N10 Batch 02 parked, do not replay any completed N01–N18 writes, and never use vidIQ.
+
+
+### Latest priority — N17.1 Studio Trends validation
+
+N18.2's approved W / Trurly Fierndship / Triple Baka tag replacements are complete; preserve them and do not replay writes. N17.1 is the current active priority. Read `audits/2026-12-18-n17-1-free-tag-demand-audit.md` and [public trend recheck](audits/changes/2026-12-18-n17-1-public-trend-recheck.md).
+
+Current N17.1 records remain public and their tag counts remain 19 / 33 / 26. The 30-day per-video traffic read returned 1 YouTube Search view for the Teto cover; no Search row for The Mountain Remembers; no named source row for ZABIVER CITY. These tiny samples are not per-tag evidence. Public recheck: Teto topic activity remains visible; broad Ain't No Sunshine cover intent is competitive; Mount Fuji results are dominated by travel / climbing; Aokigahara examples lean toward horror / expedition; no reliable current YouTube-volume evidence for the Russian football-fan slang group. No tags changed.
+
+**Next action:** obtain first-party YouTube Studio → Analytics → Trends screenshots or transcribed cards for these groups:
+1. `Kasane Teto`, `重音テト`, `Ain't No Sunshine`, `Bill Withers cover`.
+2. `Mount Fuji`, `Aokigahara`, `Fuji Five Lakes`, `Japan field recordings`.
+3. `офник`, `забив`, `околофутбол`, `Russian football hooligan`.
+
+For each search, capture any displayed country / language, date window, qualitative Audience interest, Top searches / Searched on YouTube, and useful Breakout videos / Recent videos. Record missing cards as “not shown”. YouTube Help states Trends' Top searches uses the channel audience and saved searches over 28 days; Audience interest is based on videos watched more than 1,000 times a week during the last 28 days and may be unavailable for some countries, languages or devices. Direct numerical Google Trends and signed-out autocomplete could not be independently retrieved in this session, and Studio cards are not available via Windsor.ai or Metricool. Do not call N17.1 complete without Studio evidence. Do not change any metadata without a separate exact proposal / approval. Never use vidIQ.
