@@ -2,13 +2,13 @@
 
 **Date:** 2026-12-19  
 **Branch:** `main`  
-**Status:** proposed only; not approved / not written to YouTube.  
+**Status:** 12 / 12 approved replacements applied and independently read-back verified. See [execution log](2026-12-19-legacy-footer-cleanup-execution.md).  
 **Source snapshot:** immediate pre-proposal per-video metadata read at `2026-12-18T23:43:15Z`. All 15 targets were public in that read.  
 **Scope:** description field only. The previews remove the generic old footer beginning at `Make yourself at home!`; all material before that marker is retained, including release details and source / collaborator links.
 
-## 1. Ready-to-review replacements — 12 records
+## 1. Applied replacements — exact final descriptions
 
-The complete replacement descriptions below are the exact proposed values. A later write still requires creator approval and a fresh immediate per-video read. No title, tags, category, privacy, playlist, artwork or captions would be touched.
+The complete replacement descriptions below are the exact values now published. Each affected video was read immediately before its write, matched against the approved pre-footer text, updated description-only, then independently read back with exact equality. No title, tags, category, privacy, playlist, artwork or caption field was touched.
 
 ### `ZmDWPp12Pak` — ELIAS ADAMS - 1nsects (Single)
 
@@ -169,11 +169,9 @@ The creator can decide whether to leave these descriptions unchanged, replace th
 
 The Sergaj category review is independent from the question of whether the Short and longer upload are the same edit.
 
-## 5. Approval and execution boundary
+## 5. Execution record and remaining boundaries
 
-- This file is a preview, not permission to publish.
-- No YouTube edits have been made from this proposal.
-- The exact 12 description values above must be approved as a set or individually before writing.
-- The three held items and `WZVXwfq9-GM` are not part of the 12-item batch.
-- For every approved item: immediately reread the complete current description, write description only, and independently read it back. Do not repeat a successful write after a stale read; reconcile first.
+- The creator approved the exact 12 description values as a set. All 12 are now applied and independently read-back verified; see [execution log](2026-12-19-legacy-footer-cleanup-execution.md) for exact read timestamps and quota.
+- The three held items and `WZVXwfq9-GM` were not part of the 12-item batch and remain untouched.
+- Category-only candidates remain separate and were not changed: `xpfjvoySHk8` Comedy → Music and `997vBAqNjm0` Comedy → Film & Animation (editorial question).
 - Preserve historical artist identity, label and release credits, collaborators, original source links and any deliberately cryptic text that remains before the removed footer.
