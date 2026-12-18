@@ -94,7 +94,9 @@ This removes generic genre / medium tags from the default template. The creator 
 
 `DoYyGbaN1tE` is corrected: its inaccurate `Vocaloid` tag was removed while the other 14 tags were preserved, and a non-aggregated read-back confirmed 14 tags. The creator clarified that `oEGjDnbaNYk` (Teto?) and `LqmzfxUYRPI` (Tetopocalypsis Gallery Version) each feature Kasane Teto only, with no Miku. Removed 12 Miku / Teto-and-Miku / Triple Baka references from each complete tag set; preserved the other 27 and 25 tags respectively. Fresh reads confirm both sets have no Miku or Triple Baka terms. Execution log: `audits/changes/2026-12-18-n18-teto-only-metadata-corrections.md`. The Fukkireta original / karaoke pair remains held for source / media review.
 
-The four completed video corrections are documented in `audits/changes/2026-12-18-n18-video-metadata-corrections.md` and `audits/changes/2026-12-18-n18-teto-only-metadata-corrections.md`. Do not repeat successful writes. Any new video tag replacement still requires a complete exact list and approval.
+The six completed video corrections are documented in `audits/changes/2026-12-18-n18-video-metadata-corrections.md`, `audits/changes/2026-12-18-n18-teto-only-metadata-corrections.md`, and `audits/changes/2026-12-18-n18-fukkireta-source-and-karaoke-metadata.md`. Fukkireta main (`yrhaxUmj_3A`) and karaoke (`cK57_pyetCY`) both have Miku / Triple Baka tags removed and now have source-song / producer tags for おちゃめ機能 / Ochame Kinou, Gojimaji-P / LamazeP; main description includes source credit and karaoke description retains the link. Final tag counts are 36 / 40 and both fresh reads contain no Miku / Triple Baka terms. Do not repeat successful writes. Any new video tag replacement still requires a complete exact list and approval.
+
+**Next N18 stage:** review non-Vocal-Synth catalogue families (experimental film, CGI, sound art, performance and archive / historical works). Preserve provenance and project-specific language; use live metadata reads and exact individually approved replacements.
 
 
 ### N10 — parked execution checkpoint
