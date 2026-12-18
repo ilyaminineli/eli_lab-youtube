@@ -90,17 +90,18 @@ Cakelink, performance, ambient music, music, asmr, sounds, relaxing, background 
 - `qn902QYS6ik`: submitted the 48-tag replacement list above.
 - `QR332-HNIPU`: submitted the 46-tag replacement list above.
 
-**Read-back limitation:** The immediate post-write read returned the old 49-tag and 47-tag lists. A second read with `force_refresh=true` also returned the old lists and explicitly stated that the Windsor.ai plan does not include on-demand refresh; the returned YouTube cache age was 11 minutes. Therefore these writes are **submitted successfully but not read-back verified**. The current live state cannot be established from this cached result.
+**Read-back verification:** A subsequent public-catalogue read returned the approved replacement values for both videos. The connector's field output is alphabetically ordered, so verification compared exact tag sets and counts rather than relying on order:
+- `qn902QYS6ik`: 48 tags; exact approved set match; no missing or additional values.
+- `QR332-HNIPU`: 46 tags; exact approved set match; no missing or additional values.
 
-Do not replay these successful write calls. Verification must be completed after the connector cache refreshes or through YouTube Studio / another genuinely live read.
+**N09 batch 01 status:** both updates are applied and read-back verified. Do not replay them.
 
 ## Verification and action status
 
 - Live baseline read completed for all nine IDs using account `220317`.
 - Historical CSV snapshot parsed: 119 rows; all nine IDs matched.
-- Current tag counts agree with the handoff inventory for the nine candidates.
-- Exact old and creator-approved replacement lists are recorded above.
-- Both YouTube update actions returned success messages.
-- Post-write verification remains open because the connector read-back returned its cached pre-update values and on-demand refresh is unavailable on the connected plan.
+- Public inventory refreshed and deduplicated by video ID: 119 unique public videos; 47 have 25 or more tags.
+- Both approved tag updates returned success and were subsequently read-back verified against the exact approved sets: `qn902QYS6ik` = 48 tags; `QR332-HNIPU` = 46 tags.
+- The two corrected videos remain within the 47-record high-tag population, leaving 45 other records to review.
 - No title, description, category, playlist, privacy, caption or artwork changes were made.
-- No further YouTube write calls should be issued for these two IDs unless a fresh read proves the previous updates did not take effect.
+- Do not replay either verified update.
