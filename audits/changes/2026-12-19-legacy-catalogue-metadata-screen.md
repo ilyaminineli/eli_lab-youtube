@@ -47,7 +47,7 @@ In particular, a VK URL appearing as a label credit (for example, an imprint ref
 
 One additional public record, `WZVXwfq9-GM` — `elias adams -- balance 2020`, has a smaller old profile / email footer but no payment reference. Review it separately; preserve the BEZDNA release credit and the explicit photo / music attribution.
 
-**Proposal only:** prepare description-only replacements that remove the confirmed generic footer from the 15 listed records, plus a separate review of `WZVXwfq9-GM`. The exact before / after description text must be presented for approval before any YouTube write. No bulk replacement is authorized by this audit.
+**Execution update (19 December 2026):** the creator approved the exact replacement descriptions for 12 of these records. All 12 description-only edits are now applied and independently read-back verified. The 3 records whose descriptions would become empty remain held; `WZVXwfq9-GM` remains separate. See [exact preview / applied values](2026-12-19-legacy-footer-cleanup-preview.md) and [execution log](2026-12-19-legacy-footer-cleanup-execution.md).
 
 ## 3. Priority B — explicit placeholder descriptions
 
