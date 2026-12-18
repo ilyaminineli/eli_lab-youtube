@@ -3,7 +3,7 @@
 **Date:** 2026-12-18  
 **Account:** YouTube `220317`  
 **Scope:** final 30 public records in the 25+ tag queue.  
-**Status:** metadata-level review completed for all 30; three exact tag replacement proposals prepared for creator approval; no batch 03 YouTube writes issued.
+**Status:** metadata-level review completed for all 30; all three creator-approved tag updates applied and read-back verified.
 
 ## Review principle
 
@@ -114,7 +114,7 @@ meme, mushorts, karacal, floppa, wild cats, cgi, friendship, CG videoclip, 3D ca
 
 The three proposals were prepared only after a live metadata baseline read. The current lists in this log exactly match the live tag values and all three records are public. Each proposed list is an exact subset of the current list; no new keywords, title spellings or authorship claims were invented.
 
-No YouTube writes were issued. No title, description, category, playlist, privacy, caption, thumbnail or artwork fields were changed.
+At the time of proposal preparation, no YouTube writes had yet been issued. The subsequent approved submissions and final read-back are recorded below. No title, description, category, playlist, privacy, caption, thumbnail or artwork fields were changed.
 
 
 
@@ -130,12 +130,27 @@ No YouTube writes were issued. No title, description, category, playlist, privac
 - `5YdNlRgHuuk`: success — Updated tags of YouTube video 5YdNlRgHuuk of account 220317.
 - `B610CDVHkJY`: success — Updated tags of YouTube video B610CDVHkJY of account 220317.
 
-**Read-back:** connector returned cached data (cache age {}); exact full-list matches: 0/3.
+**Initial read-back:** connector returned the pre-write cached values (cache age unavailable); exact full-list matches: 0/3. This was not treated as a failed write and no calls were replayed.
 
-- `_9U7qgEkcpA`: not verified (read 39 tags; expected 38)
-- `5YdNlRgHuuk`: not verified (read 25 tags; expected 23)
-- `B610CDVHkJY`: not verified (read 27 tags; expected 9)
+- `_9U7qgEkcpA`: initial read not verified (cached 39 tags; expected 38)
+- `5YdNlRgHuuk`: initial read not verified (cached 25 tags; expected 23)
+- `B610CDVHkJY`: initial read not verified (cached 27 tags; expected 9)
 
 **Replay policy:** do not replay any submitted update merely because the connector returns a cached old list. Verify later through a genuinely fresh read or YouTube Studio.
 
 No title, description, category, playlist, privacy, caption, thumbnail or artwork fields were changed. Only the approved tag lists were submitted.
+
+
+## Verification update — final read-back
+
+**Result:** all three creator-approved batch 03 tag updates are now read-back verified.
+
+A subsequent YouTube catalogue read returned the exact approved replacement sets for all three public videos. Every tag was compared; there were no missing or additional terms.
+
+| Video ID | Verified tags |
+|---|---:|
+| `_9U7qgEkcpA` | 38 |
+| `5YdNlRgHuuk` | 23 |
+| `B610CDVHkJY` | 9 |
+
+**Final state:** 3/3 exact full-list matches; all three remain public. The earlier immediate read was cached and has been superseded by this verification. No write calls were replayed.
