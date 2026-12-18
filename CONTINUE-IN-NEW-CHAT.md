@@ -70,17 +70,31 @@ Use free tools only: YouTube Studio Trends, autocomplete, Google Trends and manu
 
 ### Current milestone: N18 — channel keywords and video-tag architecture
 
-**N18.1 first-pass audit is complete:** read `audits/2026-12-18-n18-channel-keywords-and-vocal-synth-tag-audit.md`. It compares the creator's competitor-tag vocabulary against the live 119-public-video catalogue and maps the 43-video Vocal Synth candidate cohort. UTAU, Vocaloid / character, Synthesizer V, VoiSona / Chis-A and Voice Changer are distinct taxonomy paths; do not treat them as interchangeable. Only `Vocaloid` and `初音ミク` from the supplied 66 unique competitor terms already appear in current public tags.
+**N18.1 first-pass audit and screenshot baseline capture are complete:** read `audits/2026-12-18-n18-channel-keywords-and-vocal-synth-tag-audit.md`. The audit compares competitor vocabulary against the live 119-public-video catalogue and maps the 43-video Vocal Synth candidate cohort. UTAU, Vocaloid / character, Synthesizer V, VoiSona / Chis-A and Voice Changer are distinct taxonomy paths; do not treat them as interchangeable. Only `Vocaloid` and `初音ミク` from the supplied 66 unique competitor terms already appear in current public tags.
 
-**The creator supplied both missing Studio baselines:**
+**Creator-supplied Studio baselines:**
 - Channel → Basic info → Keywords: 13 terms, counter 254/500. Existing set: `Ilya Minin`, `eli_lab`, `digital art`, `experimental animation`, `sound design`, `multimedia art`, `avant-garde animation`, `contemporary digital artist`, `audiovisual art`, `computer graphics art`, `abstract video art`, `creative animation`, `experimental sound art`.
 - Upload defaults → Basic info → Tags: 18 terms, counter 353/500. These are future browser-upload defaults, not channel keywords and not retroactive video edits.
 
-The report proposes a **464-character channel Keywords set** that preserves 11 current terms, removes `creative animation` and `avant-garde animation` as broad / overlapping, and adds stable creator aliases plus experimental film, sound art, music, vocal synthesis and relevant platforms. It separately proposes an **identity-only default tag set**: `Ilya Minin, Eli, eli_lab, ELI LAB, Ilya Minin Eli`. The default set is intentionally narrow because ELI LAB publishes across many different media. YouTube says upload defaults affect web uploads through youtube.com/upload; they do not affect mobile or editor uploads. Neither proposal has been applied.
+**Approved Channel Keywords (454 characters):**
+```text
+"Ilya Minin" eli_lab "digital art" "experimental animation" "sound design" "multimedia art" "contemporary digital artist" "audiovisual art" "computer graphics art" "abstract video art" "experimental sound art" "Ilya Minin Eli" "Eli Minin" "ELIAS ADAMS" エリさん イリヤミニン "experimental film" "sound art" "experimental music" "electronic music" "vocal synth" UTAU Vocaloid "Synthesizer V" VoiSona "field recordings" "performance art" folklore "digital mythology"
+```
+This preserves 11 current terms, removes `creative animation` and `avant-garde animation`, and excludes the mistaken uppercase `ELI LAB` term.
 
-Four record-level fit checks remain queued: `DoYyGbaN1tE` (UTAU video carrying a Vocaloid tag), `oEGjDnbaNYk` (Teto video with Miku / Vocaloid tags), `2fLbsIePb-U` (the `Kagarime Rin` spelling in description / credits / tag), and the Teto / Miku references on `LqmzfxUYRPI`. Inspect media or ask creator confirmation before changing any of them.
+**Approved Upload defaults (four tags):**
+```text
+Ilya Minin, Eli, eli_lab, Ilya Minin Eli
+```
+This removes generic genre / medium tags from the default template. Add those selectively to each actual upload. YouTube says upload defaults affect web uploads through youtube.com/upload, not mobile or video-editor uploads.
 
-**No YouTube settings, upload defaults or video metadata were changed in N18.1.** Every eventual public video-tag replacement still needs a complete exact proposed list and individual approval. The connected integration cannot read or update channel Keywords or Upload defaults.
+**Application limitation:** the connected Windsor.ai YouTube integration has no Channel Keywords or Upload defaults write action. Both settings proposals are approved but remain unsaved; the creator must paste them manually into the respective Studio settings screens.
+
+**Kagamine Rin correction:** the creator confirmed `Kagamine Rin`, not `Kagarime Rin`. One update call for `2fLbsIePb-U` changed the description's two occurrences and replaced the full tag list with `Kagamine Rin`; the action returned success. The following connector read-back still returned the old description and tags, so persistence is **unverified**. Do not replay the write; confirm the live record in Studio or with an independent fresh read first.
+
+Three video-level fit checks remain: `DoYyGbaN1tE` (UTAU video carrying a Vocaloid tag), `oEGjDnbaNYk` (Teto video with Miku / Vocaloid tags), and `LqmzfxUYRPI` (Teto / Miku references). Inspect the media before changing them.
+
+No other public metadata has been changed. Every further video tag replacement still requires a complete exact proposal and individual approval.
 
 
 ### N10 — parked execution checkpoint
