@@ -141,3 +141,17 @@ Record the Studio audience-interest level, Top searches / breakout results, sele
 N17.1's first-party validation remains **open**. The available Windsor.ai YouTube connector fields do not include Studio Trends audience-interest levels, Top searches or breakout cards. Its `traffic_source_detail` is channel-wide Analytics search-term detail and is not a substitute for the channel-tailored Trends panel. Metricool's connected YouTube analytics does not expose the requested Studio UI data either. The logged-in YouTube Studio interface was not accessible through the available integrations in this session.
 
 No tag changes are recommended or made from this access check. To complete the outstanding validation, provide screenshots or transcribed values for the four query groups in the existing “Next verification needed” section, including country / language, date range, audience-interest level, Top searches and breakout results. Full access limitation and continuation details: [N18.2 media-access and N17.1 Studio Trends checkpoint](changes/2026-12-18-n18-2-media-access-and-n17-1-studio-trends-check.md).
+
+
+## Public evidence refresh — 18 December 2026
+
+The three N17 target records and their current 19 / 33 / 26 tag sets were re-read from Windsor.ai at `2026-12-18T18:44:21`; all remain public and unchanged. A 30-day video / traffic-source read for `2026-11-19` to `2026-12-18` returned only 1 YouTube Search view for the Teto cover, no Search row for The Mountain Remembers, and no named traffic-source row for ZABIVER CITY. These samples remain too small for per-tag or causal inference.
+
+The public recheck confirms the directional findings but does not replace Studio:
+- Kasane Teto music activity remains visible in current public trackers and YouTube examples; large long-established Bill Withers covers indicate strong competition for the exact original-song phrase.
+- Mount Fuji has a high-volume YouTube topic cluster dominated by travel / climbing results. Recent Aokigahara examples skew toward haunted-forest exploration, which is not the intent of this experimental audiovisual work.
+- No dependable current YouTube-specific volume series was found for `офник`, `забив`, `околофутбол` or `Russian football hooligan`. Preserve the Russian cultural terms.
+
+No tag change is recommended. Detailed sources, dates, views, limits and current Studio UI documentation are logged in [N17.1 public trend recheck](changes/2026-12-18-n17-1-public-trend-recheck.md).
+
+**N17.1 remains open.** Direct numerical Google Trends Explore pages, YouTube autocomplete / search endpoints and the logged-in Studio Trends cards could not be retrieved in this session. Studio is the remaining authoritative channel-audience gate; the exact query groups and requested card values remain in the “Next verification needed” section. Do not infer absent cards as zero demand. No metadata write was made.
