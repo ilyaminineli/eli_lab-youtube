@@ -87,3 +87,15 @@ Read from YouTube Analytics through Windsor.ai. These rows describe traffic to f
 2. Review the playlist membership of Shorts currently in no playlists; only add to playlists that provide a real audience pathway, and verify current IDs before writes.
 3. Review caption tracks for Yubikiri, SPIDER and しあわせがこわい; connector boolean only confirms availability, not language or lyric accuracy.
 4. Continue the 2026 catalogue content audit with older public videos that have placeholder links, inaccurate legacy terms or missing credits.
+
+
+## Latest companion-link recheck — 18 December 2026
+
+A fresh per-video read at `2026-12-18T20:00:45` reconfirmed no YouTube watch URLs in the descriptions of the 11 historic queue items. Catalogue-wide comparison identified two high-confidence companion pairs with proposed one-line links:
+
+- `_fpZ53gjZJ0` `ｒｅａｌ　ＴＥＴＳＴＥＲ` → `73vCFQFnsBs` Teto Cooking Performance (same camera and music credits; same performer).
+- `oEGjDnbaNYk` `Kasane Teto – Teto?` Short → `dMIQJYp796A` `Kasane Teto – Teto?` 1:48 MV (matching title / project, same-day release).
+
+A possible Sergaj pairing `xpfjvoySHk8` → `c9MV8CoR-Ls` remains held pending creator confirmation / media review. The Serval Reel and Minin-Serval MV are thematically related but not confirmed as the same work. No link was inserted. Exact proposed strings and the remaining queue are in [Shorts companion-link recheck](audits/changes/2026-12-18-shorts-companion-link-recheck.md).
+
+The creator has stated they will handle subtitle tracks and covers personally. Remove subtitle / thumbnail work from the assistant task queue; no caption or artwork changes were made.
