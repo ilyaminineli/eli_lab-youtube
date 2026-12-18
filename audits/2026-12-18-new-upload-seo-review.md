@@ -32,21 +32,21 @@ The view counts and tag counts below are from the dated creator export snapshot,
 | 2026-10-31 | `CLRwBV_G_l8` | 指切りげんまん — Japanese-first Short | 1,475 | 20 | Already updated; do not repeat. |
 | 2026-10-31 | `8JsnPTdw2Gk` | 指切りげんまん — full video | 157 | 24 | Existing full description and credits are already detailed; leave unchanged in this pass. |
 | 2026-10-31 | `035UFa0JQvI` | Yubikiri Genman — English-first Short | 1,266 | 20 | Already updated; do not repeat. |
-| 2026-10-07 | `jAOHy_f2_mw` | ZABIVER CITY — Episode 1 | 28 (baseline) | 28 | N17 Batch 01: opening sentence + revised 26-tag list applied and read-back verified. |
+| 2026-10-07 | `jAOHy_f2_mw` | ZABIVER CITY — Episode 1 | 25 | 28 (baseline) | N17 Batch 01: opening sentence + revised 26-tag list applied and read-back verified. |
 | 2026-10-05 | `yKywhBjlUKI` | くらやみのまちかどで — SPIDER full video | 138 | 31 | Existing contextual description / credits; no new change proposed. |
 | 2026-10-05 | `RsLUl5OTRu8` | SPIDER — Short | 1,138 | 20 | Already enriched / linked to full version; do not repeat. |
 | 2026-10-05 | `2hTLy8KKLQE` | 落ちる — Short | 166 | 29 | Short metadata already updated; do not repeat. |
 | 2026-10-05 | `T50f0zznDXk` | 落ちる — full video | 231 | 29 | Existing synopsis / credits; no new change proposed. |
 | 2026-10-05 | `cigN6qriaNU` | まだ笑える — Short | 228 | 22 | Short metadata already updated; do not repeat. |
 | 2026-10-05 | `Zu42BeA9NsE` | まだ笑える — full video | 277 | 22 | Existing long-form description / credits; no new change proposed. |
-| 2026-09-17 | `LhG2-rGY2eY` | Ain't No Sunshine — Kasane Teto cover | 325 (baseline) | 15 | N17 Batch 01: revised 19-tag list applied and read-back verified. |
+| 2026-09-17 | `LhG2-rGY2eY` | Ain't No Sunshine — Kasane Teto cover | 325 | 15 (baseline) | N17 Batch 01: revised 19-tag list applied and read-back verified. |
 | 2026-09-01 | `sVuzaGUlmkY` | Happy birthday, Hatsune Miku! | 133 | 17 | Earlier metadata correction / enrichment already recorded; do not repeat. |
 
 ## Additional 2026 work
 
 | Published | Video ID | Work | Views in full-catalogue audit | Tags in export snapshot | Review disposition |
 |---|---|---|---:|---:|---|
-| 2026-08-18 | `wpBQbRItMnc` | 山は覚えている｜The Mountain Remembers | 183 (baseline) | 40 | N17 Batch 01: revised 33-tag list applied and read-back verified; title and description preserved. |
+| 2026-08-18 | `wpBQbRItMnc` | 山は覚えている｜The Mountain Remembers | 183 | 40 (baseline) | N17 Batch 01: revised 33-tag list applied and read-back verified; title and description preserved. |
 
 ## Exact N17 Batch 01 metadata proposals
 
