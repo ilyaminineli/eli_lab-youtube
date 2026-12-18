@@ -49,7 +49,7 @@ All three remain public. The category choices are coherent with the works and ar
 - Current playlist: `Music / UTAU / Vocal Synth` (`PLdqz7NYK4oF4`).
 - Candidate additional playlist: `Video Art / Experimental Film` (`PLLDIWztQf_Co`).
 - Rationale: the title and description explicitly identify the work as an Experimental MV / audiovisual reinterpretation, and the creator credits Video Art. The additional thematic placement would not remove its primary Vocal Synth / Music pathway.
-- **Not applied.** Require separate explicit approval before adding. Do not activate N10 Batch 02 implicitly.
+- **Applied and verified:** creator explicitly approved this single placement. The add action succeeded; independent per-video read-back confirmed both the new Video Art / Experimental Film membership and the existing Music / UTAU / Vocal Synth membership. See [execution log](2026-12-18-n17-teto-video-art-playlist-add-execution.md). This does not reactivate N10 Batch 02.
 
 **Subtitle check — first priority:**
 - The current connector record reports `video_has_captions = false`.
@@ -111,3 +111,8 @@ The two Studio screenshots show the general niche recommendation feed, but not i
 The remaining first-party validation is separate English and Japanese query review in Trends. It is research evidence, not a precondition for retaining accurate current titles / descriptions / tags.
 
 **N17.1 recommendation:** do not make public metadata edits now. First resolve the Teto subtitle state; optionally approve one additional Video Art playlist placement; then finish per-query English / Japanese Studio Trends capture before considering any tag change.
+
+
+## 7. Approved Teto playlist addition — execution complete
+
+The creator approved the single cross-placement. Pre-write reads confirmed the exact target video and destination playlist; one add action returned success. An alternate independent per-video read at `2026-12-18T19:40:46` confirmed the video in both `Video Art / Experimental Film` and its original `Music / UTAU / Vocal Synth` playlist. No other membership or metadata was changed. See [execution log](2026-12-18-n17-teto-video-art-playlist-add-execution.md). N10 Batch 02 remains parked.
