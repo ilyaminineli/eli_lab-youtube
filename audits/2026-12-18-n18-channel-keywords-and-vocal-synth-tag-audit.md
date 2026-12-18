@@ -205,7 +205,7 @@ This queue is not a write proposal. Each eventual tag change must include the ex
 
 ## 8. Next actions
 
-1. Review and approve or revise the 465-character channel Keywords proposal against the captured 254/500 baseline.
+1. Review and approve or revise the 464-character channel Keywords proposal against the captured 254/500 baseline.
 2. Review and approve or revise the identity-only Upload defaults proposal against the captured 353/500 baseline.
 3. Resolve the four media / spelling fit checks in Section 6.
 4. Build exact, per-video full-list proposals only where the content supports a meaningful correction. Obtain approval for each public change before any write.
