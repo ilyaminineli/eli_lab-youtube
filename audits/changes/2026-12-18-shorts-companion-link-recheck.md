@@ -1,11 +1,12 @@
 # N17 / Shorts navigation — companion-link recheck without screenshots
 
-**Date:** 2026-12-18  
+**Review date:** 2026-12-18  
+**Execution date:** 2026-12-19  
 **Branch:** `main`  
 **Source:** fresh per-video metadata reads at `2026-12-18T20:00:45` and a full-catalogue title / description search.  
-**Status:** two high-confidence companion-video pairs identified; one possible pair held for confirmation; **no description changes made**.
+**Status:** both high-confidence companion links were explicitly approved, applied and independently read-back verified; Sergaj remains held.
 
-## 1. Strong exact companion matches — link proposals
+## 1. Strong exact companion matches — applied
 
 ### A. Real TETSTER → Teto Cooking Performance
 
@@ -14,7 +15,7 @@
 
 The Short credits the same camera operator (`artbasil`) and the same track (`銀河に紡ぐラブレター～` by えぬぃ). The longer upload identifies the same performer (Ilya Minin as Kasane Teto), camera operator and music. This is a strong companion match.
 
-**Proposed single description line:**
+**Published description line:**
 ```text
 Full performance: https://www.youtube.com/watch?v=73vCFQFnsBs
 ```
@@ -26,12 +27,12 @@ Full performance: https://www.youtube.com/watch?v=73vCFQFnsBs
 
 The titles and project identity match exactly. Both were published on 31 October 2025, 74 minutes apart. The longer upload includes an MV structure, timestamps and geztålt music credit.
 
-**Proposed single description line:**
+**Published description line:**
 ```text
 Full music video: https://www.youtube.com/watch?v=dMIQJYp796A
 ```
 
-Neither line has been published. Each complete replacement description must be checked immediately before any write; only the one line should be added and all existing wording preserved.
+Both lines were published after immediate per-video pre-write reads. Independent read-backs confirmed the exact appended lines and preserved all original description text. See [execution log](2026-12-19-shorts-companion-links-execution.md).
 
 ## 2. Possible pair held — Sergaj
 
@@ -49,7 +50,7 @@ Both involve serval imagery / geztålt, but the shorter Reel credits Serval Siri
 
 ## 4. Remaining 11-item link queue
 
-A fresh per-video read of all 11 records in the previous Shorts-without-links queue at `20:00:45` found no YouTube watch URL in their descriptions. The two matches above were discovered by a separate catalogue-wide search and therefore remain proposed insertions, not already-present links.
+A fresh per-video read of all 11 records in the previous Shorts-without-links queue at `20:00:45` found no YouTube watch URL in their descriptions. The two matches above were discovered by a separate catalogue-wide search. Both approved insertions are now published and read-back verified.
 
 The other queue items remain unlinked, with no reliable matching full upload identified from the current title / description catalogue:
 - `f6sq_xcMmpQ` — Kaai Yuki Short: no matching full Kaai Yuki upload found.
@@ -68,7 +69,7 @@ The previous resolved items remain resolved:
 
 ## 5. Current YouTube writes and ownership
 
-- No description, title, tag, playlist, category, caption or thumbnail write was made during this review.
+- Two description-only writes were made after explicit approval; both were independently read-back verified. No title, tag, playlist, category, caption or thumbnail write was made.
 - The creator has stated they will handle subtitle tracks and covers personally. These are removed from the assistant action queue; do not ask for screenshots or attempt subtitle / thumbnail changes.
-- The only approval-ready link changes are the two exact one-line proposals in Section 1. Sergaj remains held.
-- Preserve N18.2 and the already-approved Teto playlist cross-placement. N10 Batch 02 remains parked. Continue excluding vidIQ.
+- The two exact one-line links in Section 1 are applied. Sergaj remains held pending confirmation.
+- See [execution log](2026-12-19-shorts-companion-links-execution.md) for pre-write / read-back timestamps, exact descriptions and quota (100 units total). Preserve N18.2 and the already-approved Teto playlist cross-placement. Playlist suggestions remain separately approval-gated; N10 Batch 02 remains parked. Continue excluding vidIQ.
