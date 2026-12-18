@@ -82,12 +82,25 @@ Cakelink, performance, ambient music, music, asmr, sounds, relaxing, background 
 - Preserve the Doshirak Thief 2 cultural / film-reference cluster, Fight With Demon identity and culture references, and Teto multilingual / related-work terms until the content is inspected.
 - Continue with the remaining 38 of the 47 tag-heavy public videos after this initial priority batch.
 
+## Execution update — creator-approved duplicate cleanup
+
+**Approval:** The creator approved both exact duplicate-only replacements on 2026-12-18.
+
+**Write calls:** Both update actions returned success messages for YouTube account `220317`:
+- `qn902QYS6ik`: submitted the 48-tag replacement list above.
+- `QR332-HNIPU`: submitted the 46-tag replacement list above.
+
+**Read-back limitation:** The immediate post-write read returned the old 49-tag and 47-tag lists. A second read with `force_refresh=true` also returned the old lists and explicitly stated that the Windsor.ai plan does not include on-demand refresh; the returned YouTube cache age was 11 minutes. Therefore these writes are **submitted successfully but not read-back verified**. The current live state cannot be established from this cached result.
+
+Do not replay these successful write calls. Verification must be completed after the connector cache refreshes or through YouTube Studio / another genuinely live read.
+
 ## Verification and action status
 
 - Live baseline read completed for all nine IDs using account `220317`.
 - Historical CSV snapshot parsed: 119 rows; all nine IDs matched.
 - Current tag counts agree with the handoff inventory for the nine candidates.
-- Exact current and proposed full replacement lists captured for the two duplicate-case proposals.
-- No YouTube title, description, tag, category, playlist, privacy, caption or artwork changes were made.
-- No YouTube write quota was spent.
-- Both proposed changes remain pending exact creator approval.
+- Exact old and creator-approved replacement lists are recorded above.
+- Both YouTube update actions returned success messages.
+- Post-write verification remains open because the connector read-back returned its cached pre-update values and on-demand refresh is unavailable on the connected plan.
+- No title, description, category, playlist, privacy, caption or artwork changes were made.
+- No further YouTube write calls should be issued for these two IDs unless a fresh read proves the previous updates did not take effect.
