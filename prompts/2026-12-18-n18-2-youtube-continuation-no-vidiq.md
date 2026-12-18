@@ -218,3 +218,12 @@ Read `audits/changes/2026-12-18-n18-2-media-access-and-n17-1-studio-trends-check
 W's fresh tag count is 22 (not 23 in the older cached note) and its description explicitly cites `web.archive.org`; inspect how the source material is used before proposing tags. Trurly's `mushorts` and `karacal` remain unexplained; preserve title spelling. Triple Baka's description explicitly confirms Blender 4.4.3 and LamazeP source music, but whether Teto / Miku / Neru are visually depicted and whether the soundtrack merits the existing `Triple Baka Cover` term remain unverified. Keep separate from Teto-only uploads.
 
 N17.1's Studio Trends validation remains open. Neither Windsor.ai's connected fields nor Metricool exposes the logged-in Studio Trends cards. Request screenshots / transcribed values for the query groups in the N17.1 audit, including country / language, date window, audience-interest level, Top searches and breakout terms. Do not substitute channel-wide Analytics search terms. No YouTube writes are authorized by this checkpoint. Continue to exclude vidIQ.
+
+
+## Newest checkpoint — creator-supplied stills reviewed
+
+Read `audits/changes/2026-12-18-n18-2-creator-supplied-media-review.md` first. The creator supplied 12 stills (3 W, 2 Trurly Fierndship and 7 Triple Baka) and direct editorial context. Fresh current tags / visibility / category were read at `2026-12-18T18:35:00`; cache age was empty. Visual review is now complete for these three records. Exact full replacement proposals are recorded in the review log, but none is approved or applied yet.
+
+W: preserve current 22 tags, add `archival footage` and `Internet Archive` (24 total). Trurly: remove `mushorts`, retain `karacal` verbatim as the creator-identified model label, preserve title spelling (8 total); do not change the description's `#frienship` typo in this tags-only step. Triple Baka: preserve current 7, add `Triple Baka`, Kasane Teto / Hatsune Miku / Akita Neru in Latin and Japanese, `ambient cover`, `ambient music` and `Blender 4.4.3` (17 total). Do not conflate the blue-haired in-story character with Miku or publish private contextual identity as a tag.
+
+The Telegram posts at 482 / 503 / 485 could not be opened by the available web session; use the creator's directly stated context in this conversation and do not fabricate content from those links. All public metadata writes remain approval-gated; N17.1 Studio Trends screenshots / transcribed cards remain outstanding. Continue to exclude vidIQ.
