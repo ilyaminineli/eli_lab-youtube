@@ -70,7 +70,7 @@ This closes the previous baseline gap. The channel-level settings are now direct
 
 The revised proposal preserves the strongest current terms and adds stable identity aliases, media / discipline coverage, and the actual vocal-synthesis platforms represented in the archive. It removes two broad overlapping terms—`creative animation` and `avant-garde animation`—because `experimental animation` is already present and is a closer description of the practice.
 
-**Serialized length: 465 / 500 characters** using YouTube's documented space-separated format with quotation marks around multi-word phrases.
+**Serialized length: 464 / 500 characters** using YouTube's documented space-separated format with quotation marks around multi-word phrases.
 
 ```text
 "Ilya Minin" eli_lab "digital art" "experimental animation" "sound design" "multimedia art" "contemporary digital artist" "audiovisual art" "computer graphics art" "abstract video art" "experimental sound art" "ELI LAB" "Ilya Minin Eli" "Eli Minin" "ELIAS ADAMS" エリさん イリヤミニン "experimental film" "sound art" "experimental music" "electronic music" "vocal synth" UTAU Vocaloid "Synthesizer V" VoiSona "field recordings" "performance art" folklore "digital mythology"
