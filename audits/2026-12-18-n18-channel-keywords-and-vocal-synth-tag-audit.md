@@ -205,9 +205,9 @@ This queue is not a write proposal. Each eventual tag change must include the ex
 
 ## 8. Next actions
 
-1. Review and approve or revise the 464-character channel Keywords proposal against the captured 254/500 baseline.
-2. Review and approve or revise the identity-only Upload defaults proposal against the captured 353/500 baseline.
-3. Resolve the four media / spelling fit checks in Section 6.
+1. Save the creator-approved 454-character Channel Keywords string manually in Studio → Settings → Channel → Basic info.
+2. Save the creator-approved four-tag identity-only Upload defaults list manually in Studio → Settings → Upload defaults → Basic info.
+3. Verify the Kagamine Rin correction in Studio; the connector read-back was stale, so do not replay the accepted update without establishing the current state. Resolve the three remaining media fit checks in Section 6.
 4. Build exact, per-video full-list proposals only where the content supports a meaningful correction. Obtain approval for each public change before any write.
 5. Later, review the same architecture for experimental film, CGI, sound art, performance and archive / historical works—without forcing all of them into one taxonomy.
 
