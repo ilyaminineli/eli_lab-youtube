@@ -303,14 +303,14 @@ The connected integration cannot read or write channel homepage sections. Apply 
 
 ### N17 — recent-upload SEO and metadata quality
 
-**Status:** active; Batch 01 partially applied. The exact 19-tag update for `LhG2-rGY2eY` was accepted and read-back verified. The approved opening description sentence for `jAOHy_f2_mw` was applied and read-back verified. The full tag replacements for `wpBQbRItMnc` and `jAOHy_f2_mw` were rejected by YouTube with HTTP 400 invalid-video-keywords errors and remain unapplied.
+**Status:** N17 Batch 01 complete and read-back verified. `LhG2-rGY2eY` has its approved 19-tag set; `wpBQbRItMnc` has the approved 33-tag set; `jAOHy_f2_mw` has the approved 26-tag set and approved opening-description sentence. N17.1 — organic tag demand / trend validation — is the next research-only pass.
 
 - Full cohort review and revised proposals: [N17 recent-upload SEO review](2026-12-18-new-upload-seo-review.md).
 - Exact execution record: [N17 Batch 01 execution](changes/2026-12-18-n17-recent-upload-seo-batch-01-execution.md).
-- **Awaiting renewed approval:** The proposed 33-tag set for `wpBQbRItMnc` (371 characters / 475 UTF-8 bytes) and 26-tag set for `jAOHy_f2_mw` (433 characters / 438 UTF-8 bytes). These differ from the rejected versions and have not been applied.
-- The connector read-back verified the accepted cover tags and ZABIVER opening description. No other fields were changed. The failed tag writes were not replayed.
-- N10 Batch 02 remains parked. No playlist write is part of N17.
-- Future uploads should follow the N17 checklist: identity, opening description, verified credits / provenance, useful links, then focused tags. Preserve existing human-authored subtitles / translations and creator-owned visual artwork.
+- The revised 33-tag Mountain list and 26-tag ZABIVER list were applied after renewed approval and both complete lists were read-back verified. Batch 01 has four accepted field writes across three records; the two earlier rejected attempts remain documented and were not replayed.
+- No titles, categories, privacy settings, playlists, captions, thumbnails or unrelated descriptions were changed. N10 Batch 02 remains parked.
+- **Next: N17.1 — Organic Tag Demand & Trend Validation.** Evaluate every applied Batch 01 tag for YouTube search interest, trend direction, competition and semantic fit. Compare YouTube Studio Trends, Google Trends with the YouTube Search property and TubeBuddy's estimated keyword metrics. Record date, country, language, time window and confidence. Do not equate third-party scores with virality or claim per-tag attribution from video analytics.
+- Research only: any proposed tag replacement requires a complete exact creator-approved list before a YouTube write. Preserve human-authored subtitles / translations and creator-owned visual artwork.
 
 ## 6. Verification and handoff protocol
 
