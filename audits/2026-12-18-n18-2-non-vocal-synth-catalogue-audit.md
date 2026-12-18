@@ -1,0 +1,119 @@
+# N18.2 — non-Vocal-Synth catalogue family audit (first pass)
+
+**Date:** 2026-12-18  
+**Channel account reference:** `220317`  
+**Branch:** `main`  
+**Status:** fresh catalogue inventory completed; 32 erroneous channel-name tag variants removed and read-back verified. First sample across film / CGI / sound art / performance / archive families reviewed. Additional video-level proposals remain pending creator approval.
+
+## 1. Scope and inventory
+
+A fresh YouTube connector read returned 202 classified records. After deduplication by video ID and filtering to public, the catalogue contains **119 unique public videos**.
+
+The initial family scan used current title, description and tag text to locate candidate records. These categories overlap and are not mutually exclusive; the counts below indicate a first-pass candidate search, not definitive taxonomy totals.
+
+| Search family | Candidate count |
+|---|---:|
+| Experimental film | 22 |
+| CGI / computer graphics | 19 |
+| Sound art / sound design | 18 |
+| Audiovisual performance | 11 |
+| Animation / video art | 58 |
+| Archive / historical context | 48 |
+
+The review preserves cross-disciplinary works. A single record can legitimately be experimental film, video art, performance documentation and sound art at once.
+
+## 2. Global identity-tag correction
+
+The creator confirmed that the space-separated / concatenated channel-name phrase `ELI LAB` is erroneous. The scan found 32 public videos with an exact tag variant:
+- `ELI LAB` (21 videos)
+- `Eli Lab` (8 videos)
+- `Eli LAB` (2 videos)
+- `EliLab` (1 video)
+
+All 32 full tag lists were replaced with the previous list minus only that erroneous variant. The valid `eli_lab` handle was not targeted. No other tags were removed or added.
+
+**Verification:** fresh non-aggregated read of all 32 target IDs with `data_fetched_at = 2026-12-18T16:11:18` returned 32/32 records, all still Public, with zero remaining space / concatenated variants. Exact record list and final tag counts are recorded in [N18.2 channel-name variant cleanup](changes/2026-12-18-n18-channel-name-variant-cleanup.md).
+
+## 3. First-pass sample review
+
+| Video | Family / evidence | First-pass disposition |
+|---|---|---|
+| `_KpvIF-fgs8` — Bogorodskoye (2022) | Description includes collaborators, local-history source, 2022 creation date, comedy / performance / historical reconstruction, credits and cast. Existing 24 tags already cover locality, language, film, history, performance and video art. | No change recommended from metadata-only pass. Strong provenance and factual coverage already present. |
+| `sFDSXxvOOHw` — REBIRTH | Experimental CGI film; description outlines conceptual structure and credits Art & Motion. Existing tags include software names and broad aesthetic descriptors. | Hold software / tool tags for creator verification. Do not infer tools from the CGI label alone. Removed one mistaken channel-name tag in the global cleanup; other tags preserved. |
+| `uYuEx85d8s0` — Vova Lilo mockumentary | Russian-language description clearly establishes mockumentary, St Petersburg underground, modern myth, absurdism and PARAZIT ART GROUP. Existing 26 tags align closely. | No change recommended. Preserve Russian cultural wording and project identity. |
+| `5YdNlRgHuuk` — W | Description calls it an early-study video collage and identifies archive materials from web.archive.org. Existing 23 tags include broad emotional / narrative descriptors. | Candidate for a source-aware archival / collage tag review after direct media inspection. No speculative edits yet. |
+| `kUCLW8sF78U` — Showreel 2024 | Description identifies CG / animation, contemporary art, exhibitions, performances, teaching, collaboration and a personal portfolio. Current set has only 8 tags, including `controversial content`, which is unsupported by the supplied description. | **Highest-priority proposed correction.** Remove the unsupported tag and construct a factual showreel / CGI / contemporary-art replacement. Exact full-list proposal is in Section 4; not applied. |
+| `YavJ8I_g74I` — Agonal Machines Afterparty | Description identifies event, venue, date, participating acts, camera / visuals / sound credits and an archive playlist. 21 original tags were already fairly specific. | The only change in this record was global removal of the erroneous `ELI LAB` tag. Current 20-tag set is retained. |
+| `wvOA4AV6ytU` — linearna zaležnosť | Description has credits, model attribution, sonic sections, timestamps and related-work links; 19 tags include title variants, sound art and electroacoustic terms. | No edit recommended from metadata-only read. Preserve diacritics and title transliteration variants. |
+| `InpJyuAuIyM` — Taming the Serpent | Description identifies authors, camera, place, date, performance theme and detailed chapter times. 23 existing tags are specific to performance / Winzavod / contemporary art. | The only change was global removal of the erroneous `Eli Lab` tag. Current 22 tags retained. |
+| `B610CDVHkJY` — Trurly Fierndship | Short video description contains a detailed artistic statement; the current 9 tags include cats / Floppa / caracal and `mushorts`. | Hold `mushorts` for verification; do not assume it's a typo or remove it without checking the source / video. |
+| `pqX2p3AFLTM` — Fighting Postmodernism (Official Basil Anniversary Video) | 10-second anniversary video with description limited to a one-sentence premise. Its tag list matches much of the previous generic upload-default set. | Hold. Need actual medium / context before replacing the inherited generic tags with specific terms. |
+| `4Z-8Cek0qP4` — Evocation Turtur | Long ritual-performance description includes location, date, performers, sources of inspiration, stages and timestamps; 26 existing tags cover ritual, ambient, mythology and video art. | No immediate edit recommended. Preserve its authored esoteric / performance framing. |
+| `MK1-yavSP3k` — Triple Baka conceptual 3D art film | Description explicitly names the source song and the characters Teto, Miku and Neru; credits Blender 4.4.3 and the creator's pipeline. The current 8-tag list is sparse. | Candidate for a separate source / character / 3D film review. Do not apply the previous Teto-only correction here; the description names Miku and Neru in this distinct work. |
+
+## 4. Proposed next video-level correction — Showreel 2024
+
+**Video:** [Showreel 2024 - Ilya Minin (Eli)](https://www.youtube.com/watch?v=kUCLW8sF78U)  
+**ID:** `kUCLW8sF78U`
+
+### Current complete tags (8)
+
+```text
+showreel
+animation
+современное искусство
+cgi
+Ilya Minin
+controversial content
+digital performance
+animation showcase
+```
+
+### Proposed complete replacement — not applied
+
+```text
+Showreel
+Showreel 2024
+Ilya Minin
+Eli
+eli_lab
+CG
+CGI
+computer graphics
+animation
+animation showcase
+contemporary art
+digital art
+digital performance
+experimental animation
+art exhibitions
+artist portfolio
+портфолио художника
+современное искусство
+компьютерная графика
+анимация
+```
+
+Rationale:
+- Remove `controversial content`, which is unsupported by the title and description.
+- Preserve the existing topic, creator and Russian contemporary-art terms.
+- Add only media / practice / portfolio terms directly supported by the description.
+- `eli_lab` is the valid channel handle; do not substitute the erroneous space-separated channel name.
+
+This is a complete list proposal because YouTube replaces the entire tag set when updated. **No write has been made.** The exact replacement requires creator approval before it is applied.
+
+## 5. Guardrails
+
+- This pass is not an invitation to maximize tag count. Keep accurate existing tags, and change only demonstrably misleading or missing high-specificity terms.
+- Do not add software names to CGI work without evidence that the tools were actually used.
+- Do not infer whether a person / character / collaborator appears in the visuals from adjacent music or meme source material alone.
+- Preserve titles, original-language naming, diacritics, creator credits, collaborator names, archival sources, date / location and historically accurate project context.
+- Existing legacy tags are not proof of current identity or brand positioning. The exact phrase variants removed in Section 2 were explicitly rejected by the creator.
+- All new video-level replacements require a complete proposed tag list and specific creator approval. Public writes must be read back using a fresh non-aggregated record.
+
+## 6. Next steps
+
+1. Review and approve / revise the complete Showreel 2024 tag proposal before any write.
+2. Inspect `W` and `Triple Baka` directly before proposing archive / source / character tags.
+3. Verify the `mushorts` term on Trurly Fierndship before changing it.
+4. Review additional performance, sound-art and CGI records in batches, preserving existing credits and technical provenance.
