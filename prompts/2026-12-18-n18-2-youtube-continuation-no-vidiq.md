@@ -308,3 +308,10 @@ The two approved Shorts description links are already applied and verified; do n
 Read `audits/changes/2026-12-19-legacy-footer-cleanup-preview.md`. The 15 public descriptions with old promotional / payment footers were checked individually. Exact replacements are prepared for 12 videos by deleting only the generic footer and preserving all pre-footer artist / label / release / collaborator / source details. Three would become empty and remain held: `zmMRJ03uvOI`, `kzXCImPNeTk`, `LKpVG9MCpA8`. `WZVXwfq9-GM` is a distinct social / contact footer and is outside the batch.
 
 The preview also includes `xpfjvoySHk8` category Comedy → Music as a high-confidence candidate and `997vBAqNjm0` Comedy → Film & Animation as an editorial decision. All are approval-gated; no YouTube writes occurred. Do not treat "Continue" as approval for public changes. Request / rely on explicit approval of the exact set first, then use immediate pre-write reads and independent read-backs, one video at a time. Preserve all previous work and guardrails.
+
+
+### Legacy description footer cleanup — applied / verified (19 December 2026)
+
+The creator explicitly approved the 12 exact replacement descriptions from `audits/changes/2026-12-19-legacy-footer-cleanup-preview.md`. All 12 description-only writes succeeded and independent per-video read-backs matched exactly. Execution timestamps, IDs, preserved context and quota (600 units) are in `audits/changes/2026-12-19-legacy-footer-cleanup-execution.md`. Do not repeat these writes.
+
+Three records remain held because removing the footer would leave no substantive description: `zmMRJ03uvOI`, `kzXCImPNeTk`, `LKpVG9MCpA8`. `WZVXwfq9-GM` is a separate social/contact-only case. Category proposals `xpfjvoySHk8` Comedy → Music and `997vBAqNjm0` Comedy → Film & Animation were not part of this approval and remain untouched. Playlist shortlist remains separately approval-gated. Preserve historical ELIAS ADAMS identities, label / release credits, source links and collaborator details. Creator handles subtitles and covers. N10 Batch 02 remains parked; continue excluding vidIQ; stay on `main`.
