@@ -186,22 +186,16 @@ These are the next work packages, **not completed edits**. Do not turn review qu
 
 ### N09 — contextual tag relevance audit
 
-**Status:** in progress — batch 01 triage complete for the first nine candidates; two creator-approved duplicate-only tag updates were submitted successfully, but post-write read-back verification is blocked by the Windsor.ai cached-data plan. Do not replay the updates. Media-dependent relevance remains unverified where the connector does not expose the actual video or audio.
+**Status:** in progress — batch 01's two creator-approved duplicate-only tag updates are applied and read-back verified. The two records remain part of the 47 public videos with 25+ tags; 45 other records remain to be reviewed. N09 continues as a contextual discoverability and relevance audit, not a target-count reduction exercise.
 
-Review the 47 public videos with 25+ tags one by one. The first nine priority candidates were checked against a live baseline read and the historical CSV snapshot:
-- `zLqJ2I8nlPg` — Doshirak Thief 2 (49 tags); hold cultural / film-reference tags for content inspection.
-- `m5F8hrWrmro` — m3adows (48); hold ASMR / production tags for audio inspection.
-- `qn902QYS6ik` — 35 / ELIAS ADAMS; creator approved removal of duplicate lowercase `cakelink` (49 → 48). Update action returned success; read-back still shows the cached old list, so verification is open.
-- `QR332-HNIPU` — arctic; creator approved removal of duplicate lowercase `cakelink` (47 → 46). Update action returned success; read-back still shows the cached old list, so verification is open. Preserve Polish / Kraina Grzybów reference cluster for content inspection.
-- `155inL5YMjI` — HEHD (49 tags); hold sonic and production tags for audio inspection.
-- `55Hi5qjUAto` — Fight With Demon (44); preserve first-person wording and subject / culture references pending inspection.
-- `Vs-0XkFOY_c` — PTICESS (42); food-related tags flagged for review, not yet removed.
-- `nWsUhtZun9g` — FRR (43); food / healthcare tag cluster flagged for review, not yet removed.
-- `oEGjDnbaNYk` — Kasane Teto / Teto? (39); preserve multilingual name variants and verify neighboring-work references against the clip.
+Batch 01 review and execution are recorded in [N09 contextual tag review — batch 01](changes/2026-12-18-n09-contextual-tag-review-batch-01.md):
+- `qn902QYS6ik` — 35 / ELIAS ADAMS: removed duplicate lowercase `cakelink`; 49 → 48 tags; exact replacement set verified.
+- `QR332-HNIPU` — arctic: removed duplicate lowercase `cakelink`; 47 → 46 tags; exact replacement set verified.
+- The other seven first-pass candidates were reviewed but held pending media / archive context. No uncertain tags were removed.
 
-The creator approved both complete replacement lists in [N09 contextual tag review — batch 01](changes/2026-12-18-n09-contextual-tag-review-batch-01.md). The write actions returned success, but the connector returned an 11-minute-old cached read even when `force_refresh=true`; the connected plan does not include on-demand refresh. **Do not re-submit either update.** Re-read the complete lists once the cache refreshes or verify directly in YouTube Studio. The execution record contains the exact old and proposed values and the read-back limitation.
+For each remaining candidate, judge whether tags accurately connect the work to its subject, medium, collaborators, terminology, audience search language and genuine influences. Prefer exact, recognizable search phrases over generic keyword padding. Preserve canonical titles, historical ELIAS ADAMS credits, collaborator terms, archival references and intentional cultural / queer / artistic references. A high tag count is a review signal, not a defect.
 
-Preserve accurate ELIAS ADAMS period credits and release context. Do not remove DVAR, Dogme 95, Ringu, ASMR, queer-culture, Polish-culture or other influence terms without content-based justification. Do not remove the five 32-character hexadecimal values on `4iDHaZ6RXg4` until confirming whether they are archive identifiers. For `25iX75ntROo`, preserve the KNOB TECH and collaborator links / credits. Continue with the remaining 38 tag-heavy public videos after the two updates have been read-back verified.
+Continue with the remaining 45 public records. Start with records where the title / description establish the subject clearly enough to assess obvious duplicates or unsupported generic tags; defer content-dependent mismatches until the actual video or reliable archive context can be inspected. Obtain creator approval for every complete replacement list before writing, then verify the entire resulting tag set.
 
 ### N10 — playlist coverage and archive navigation
 
