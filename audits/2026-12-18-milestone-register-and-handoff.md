@@ -504,3 +504,12 @@ A live non-aggregated Windsor.ai read at `2026-12-18T19:58:51` covers 119 public
 The most direct next placement candidates are nature (2019) → Video Art / Experimental Film; Evocation Turtur → Performance / Installation; Triple Baka → Video Art / Experimental Film + CGI / 3D / Computer Art; The Kuleshov Effect → Video Art / Experimental Film; Kill Nozi → Video Art / Experimental Film; coryx tetraque → Sound Art / Experimental Audio; REBIRTH → Video Art / Experimental Film + CGI / 3D / Computer Art; W → Video Art / Experimental Film; and Happy birthday, Hatsune Miku → Music / UTAU / Vocal Synth. These remain approval-gated; no playlist write made.
 
 The current channel title / About description was also read: `エリさん` and a concise English description positioning eli_lab as an interdisciplinary audiovisual archive. No About-section rewrite is recommended. The current Teto / Mountain / ZABIVER title, description, tag and category records remain coherent; no N17 metadata changes are recommended. The creator will handle subtitle tracks and covers directly, so do not ask for or attempt caption / thumbnail work in this queue. Preserve completed N18.2, do not reactivate N10 Batch 02, and continue excluding vidIQ.
+
+
+## Latest no-screenshot catalogue pass — playlist / Shorts navigation
+
+- Fresh public playlist read at `2026-12-18T19:58:51`: 119 public videos; 75 have at least one playlist, 44 have none. The prior 55-item queue is stale; 11 old candidates now have memberships and no new unassigned items appeared. See [public playlist coverage review](audits/changes/2026-12-18-public-playlist-coverage-review.md).
+- Two high-confidence missing Shorts companion links were identified: `_fpZ53gjZJ0` → `73vCFQFnsBs` (matching performer / camera / music credits) and `oEGjDnbaNYk` → `dMIQJYp796A` (same Teto? project and release date). Both exact description lines are proposed but not applied. Sergaj and Serval pairs remain held. See [Shorts companion-link recheck](audits/changes/2026-12-18-shorts-companion-link-recheck.md).
+- Channel title / About description read remains aligned with the English-facing multidisciplinary archive; no change recommended.
+- The creator will handle subtitle tracks and covers personally. Do not pursue caption or thumbnail changes in this task queue.
+- No public metadata / playlist write occurred in this pass. N18.2 and the approved Teto playlist addition remain preserved; N10 Batch 02 remains parked; vidIQ excluded.
