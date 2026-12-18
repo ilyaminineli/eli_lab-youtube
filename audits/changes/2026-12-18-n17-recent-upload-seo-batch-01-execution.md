@@ -212,3 +212,15 @@ The creator wants a zero-cost workflow. Do not use TubeBuddy, vidIQ or Ahrefs; d
 - No further tag changes until a measured report and a separate exact creator approval exist.
 
 The free-first process does not require a browser extension or extra plugin.
+
+
+## N17.1 — first-pass free tag-demand audit completed
+
+The first public-evidence review is complete and is documented in [N17.1 free tag-demand audit](../2026-12-18-n17-1-free-tag-demand-audit.md).
+
+- No tag, title, description, category, privacy, playlist, caption or thumbnail was changed as part of N17.1.
+- Current 19 / 33 / 26 tag sets remain live and verified.
+- Public evidence suggests strong ongoing Kasane Teto niche activity, high but crowded Mount Fuji demand, recent Aokigahara activity with a mostly mismatched haunted-forest / exploration intent, and insufficient dependable YouTube trend-volume evidence for ZABIVER's Russian slang tags.
+- The connected Windsor.ai trial exposed only the latest 30 days. The Teto cover returned one YouTube Search view for 2026-11-18–2026-12-18; no Search row was returned for Mountain or ZABIVER. The requested 90-day history was rejected by the trial limit.
+- Channel-wide Search Traffic Details cannot attribute search phrases to a particular target video or tag. No tag-level performance or viral score is claimed.
+- First-party YouTube Studio Trends and numeric Google Trends comparison remain pending manual verification. No paid extension or plugin is part of this workflow.
