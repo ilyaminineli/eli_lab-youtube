@@ -177,12 +177,13 @@ No instrumentation, arrangement or copyright-status claims were added. The repor
 
 ## Verification status and next action
 
-The write API returned success for each record. A subsequent `get_data` read still returned cached old values on all eight records. The connected plan does not permit on-demand cache refresh; the `force_refresh` request returned a plan limitation. Consequently:
+A fresh filtered catalogue read on 2026-12-18 returned all eight approved titles, descriptions and tag sets:
 
 - [x] Eight update requests submitted successfully.
 - [x] Exact submitted values recorded.
-- [ ] Fresh YouTube read-back of title, description and tags.
-- [ ] Confirm that the Depeche Mode upload's restriction state in Studio is unchanged.
+- [x] Fresh read-back of title, description and tags completed for all eight videos.
+- [x] Corridor `SzK9wA1_RqU` remains unlisted.
+- [ ] Inspect the Depeche Mode upload's actual copyright / restriction state in Studio; the metadata connector does not expose it.
 - [ ] Creator review after live propagation, if any wording should be refined.
 
-Do not describe this batch as read-back verified until a fresh, non-cached value is available.
+**N02 metadata execution is read-back verified for 8/8 records.** The separate Studio restriction check remains outstanding.
