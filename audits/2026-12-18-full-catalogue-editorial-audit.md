@@ -92,69 +92,24 @@ Editorial judgement:
 - `55Hi5qjUAto` — “I'm scared” may be a deliberate minimal statement; inspect the video before replacing it.
 - `4iDHaZ6RXg4` — `1_01` may be an archival sequence marker. Preserve until its meaning is confirmed.
 
-### Playlist coverage
+### Playlist coverage — refreshed 18 December 2026
 
-**55 public uploads have no detected playlist membership.** This is a navigation gap, not proof that every item needs a playlist; some works are deliberately isolated, short-lived or standalone.
+A fresh Windsor.ai per-video read at `2026-12-18T19:58:51` finds **44 of 119 public videos without playlist membership**, down from the 55 in this audit's earlier snapshot. The other 75 have at least one placement. Reconciliation confirms that 11 items from the earlier queue now have placements, mainly through the completed Shorts / Micro Works and thematic playlist passes; no previously unassigned item newly appeared in the queue.
 
-| Video ID | Title | Views | Duration |
-|---|---|---:|---:|
-| `_fpZ53gjZJ0` | ｒｅａｌ　ＴＥＴＳＴＥＲ | 1,816 | 0:00:25 |
-| `f6sq_xcMmpQ` | Is this the real love? — Kaai Yuki (Vocaloid) | 1,380 | 0:00:18 |
-| `73vCFQFnsBs` | 銀河に紡ぐラブレター～ — Kasane Teto Cooking Performance \| ELI LAB | 1,067 | 0:02:47 |
-| `zHZmUDA9Yao` | nature (2019) — Experimental Video Art / Haiku Structure \| Ilya Minin (Eli) | 1,021 | 0:12:00 |
-| `a-ml9PY4dRg` | geztålt — Never (Unreleased Music Video) | 833 | 0:00:15 |
-| `4Z-8Cek0qP4` | Evocation Turtur — The Great Turtle Summoning Ritual | 813 | 0:44:40 |
-| `LKpVG9MCpA8` | DVAR Was Drawn for the First Time! (DVAR БЫЛ ВПЕРВЫЕ НАРИСОВАН!) | 684 | 0:02:45 |
-| `MK1-yavSP3k` | Triple Baka (LamazeP) \| Conceptual 3D Art Film by Ilya Minin | 544 | 0:04:36 |
-| `pqX2p3AFLTM` | Fighting Postmodernism (Official Basil Anniversary Video) | 451 | 0:00:10 |
-| `ypP4UKUWvpw` | Serval Man – Ilya Minin (Eli), servaldays (Official Reel) | 428 | 0:00:53 |
-| `yb2z2YfJYy8` | Khlopko's Uprising (Восстание Хлопка) | 388 | 0:00:22 |
-| `oEGjDnbaNYk` | Kasane Teto – Teto? (Official Video) | 294 | 0:00:12 |
-| `25iX75ntROo` | Muscarine 421N Synthesizer Review & Unboxing | 285 | 0:11:40 |
-| `XKdVkUc8q80` | The Kuleshov Effect (Эффект Кулешовой) | 239 | 0:03:32 |
-| `xpfjvoySHk8` | geztålt — Sergaj (Music Video) | 233 | 0:00:55 |
-| `cigN6qriaNU` | まだ笑える feat. 友人RE (Short) | 228 | 0:00:17 |
-| `6I0punPLvZE` | Kill Nozi (Убить Нози) — Experimental Video Art | 188 | 0:04:42 |
-| `ZmDWPp12Pak` | ELIAS ADAMS - 1nsects (Single) | 182 | 0:04:04 |
-| `_9U7qgEkcpA` | ELIAS ADAMS - Idiopathic (with age-dependent debut) | 175 | 0:04:54 |
-| `2hTLy8KKLQE` | 落ちる feat. 茜音イーライ・暁 (Short) | 166 | 0:00:18 |
-| `oNOWJwHAuuo` | ELIAS ADAMS — coryx tetraque (Max/MSP Oscilloscope Video) | 165 | 0:02:47 |
-| `DoYyGbaN1tE` | 二十歳 (In Her 20-s) — Akane Iirai (UTAU) \| Short | 155 | 0:00:15 |
-| `sFDSXxvOOHw` | REBIRTH — Experimental CGI Film \| ELIAS ADAMS | 150 | 0:20:43 |
-| `OJjkh9s5bpw` | Creative Search for ELIAS ADAMS | 147 | 0:04:16 |
-| `sVuzaGUlmkY` | Happy birthday, Hatsune Miku! — 初音ミク | 133 | 0:02:02 |
-| `P-SJO5ZmFTo` | A Winter Fairy Tale (Зимняя Сказка) | 132 | 0:01:33 |
-| `iegoR8KeFcc` | The Postman (Почтальон) | 129 | 0:01:24 |
-| `xTysVDBJwpE` | A Spring Fairy Tale (Весенняя Сказка) | 118 | 0:01:33 |
-| `55Hi5qjUAto` | GEZTÅLT - Fight With Demon | 117 | 0:02:21 |
-| `QR332-HNIPU` | elias adams -- arctic (2019) | 107 | 0:13:16 |
-| `NpxvC5esJHI` | When Fulfilled Wishes Disappoint Us | 99 | 0:00:30 |
-| `Z85lawGhz7c` | elias adams -- receiver (2019) | 90 | 0:05:45 |
-| `4iDHaZ6RXg4` | 1 — Experimental Video Study \| Ilya Minin (Eli) | 88 | 0:03:16 |
-| `zLqJ2I8nlPg` | The Doshirak Thief 2 (Доширачный вор 2) | 87 | 0:02:41 |
-| `5YdNlRgHuuk` | W — Experimental Video Collage \| Ilya Minin (Eli) | 83 | 0:02:18 |
-| `WZVXwfq9-GM` | elias adams -- balance 2020 | 80 | 0:30:01 |
-| `lq6aIPjuTcw` | Magnetic Demon - cclhxn1 | 77 | 0:05:10 |
-| `5Zc2ybLKIzE` | Bored of Contemporary Art | 74 | 0:00:28 |
-| `GdSdsJz1VAc` | Micen — Breakfast (Завтрак) | 72 | 0:07:17 |
-| `-0PSfYzfCto` | ↹➑∑∷ᆰ⇝ tensh1 | 71 | 0:00:23 |
-| `m5F8hrWrmro` | elias adams -- m3adows (2018) | 69 | 0:04:07 |
-| `3VlOyJrGz9I` | Afterparty | 63 | 0:04:50 |
-| `B610CDVHkJY` | Trurly Fierndship (Official Video) | 58 | 0:02:54 |
-| `Vs-0XkFOY_c` | PTICESS — ELIAS ADAMS / Experimental Video Work | 57 | 0:13:41 |
-| `nWsUhtZun9g` | FRR — ELIAS ADAMS / Experimental Audiovisual Work | 57 | 0:04:04 |
-| `3oamvbU_wmE` | EYES SEQUE HUFEURONEDHU EH VUHEJBRBVL 4234523534 | 55 | 0:14:17 |
-| `JchqmZXJ6vQ` | Baron (Баронъ) — Unfinished Video Art / Digital Folklore \| Ilya Minin (Eli) | 48 | 0:07:49 |
-| `RRhBiiKcAIE` | How to Prepare Mushrooms (Jak przygotować grzyby) | 46 | 0:07:16 |
-| `C3VIPDPRKlg` | Insomnia (Бессоница) — Experimental Video / Digital Folklore \| Ilya Minin (Eli) | 38 | 0:06:56 |
-| `qn902QYS6ik` | 35 — ELIAS ADAMS / Experimental Ambient Film (2018) | 33 | 0:03:35 |
-| `w5zqAkpGa_c` | Found Tape | 30 | 0:04:24 |
-| `155inL5YMjI` | HEHD (High End Hard Dead) | 27 | 0:06:55 |
-| `wPzSisEuKkY` | Depeche Mode — A Pain That I'm Used To (Cover) | 19 | 0:01:01 |
-| `zmMRJ03uvOI` | CAKELINK! | 0 | 0:00:00 |
-| `kzXCImPNeTk` | ASMR Nuggets (АСМР НАГГЕТСЫ) | 0 | 0:00:00 |
+The current 44-video list, exact views / categories, resolved items and semantic placement shortlist are maintained in [public playlist coverage review](changes/2026-12-18-public-playlist-coverage-review.md).
 
-Prioritize higher-view items where an existing category clearly fits. Do not add everything to “Selected Works” or “Shorts / Micro Works” just to raise the count.
+The first high-confidence editorial candidates are:
+- `zHZmUDA9Yao` nature (2019) → Video Art / Experimental Film.
+- `4Z-8Cek0qP4` Evocation Turtur → Performance / Installation.
+- `MK1-yavSP3k` Triple Baka → Video Art / Experimental Film + CGI / 3D / Computer Art.
+- `XKdVkUc8q80` The Kuleshov Effect → Video Art / Experimental Film.
+- `6I0punPLvZE` Kill Nozi → Video Art / Experimental Film.
+- `oNOWJwHAuuo` coryx tetraque → Sound Art / Experimental Audio.
+- `sFDSXxvOOHw` REBIRTH → Video Art / Experimental Film + CGI / 3D / Computer Art.
+- `5YdNlRgHuuk` W → Video Art / Experimental Film.
+- `sVuzaGUlmkY` Happy birthday, Hatsune Miku → Music / UTAU / Vocal Synth.
+
+These are recommendations based on existing titles / descriptions and creator-supplied media where available. They are not automatic placements; individual additions require explicit approval. Keep standalone fragments, unfinished work and items with insufficient context out of playlists where that better serves the archive.
 
 ### Shorts without explicit full-video links
 
