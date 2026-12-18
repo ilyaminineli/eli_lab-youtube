@@ -111,33 +111,17 @@ The first high-confidence editorial candidates are:
 
 These are recommendations based on existing titles / descriptions and creator-supplied media where available. They are not automatic placements; individual additions require explicit approval. Keep standalone fragments, unfinished work and items with insufficient context out of playlists where that better serves the archive.
 
-### Shorts without explicit full-video links
+### Shorts without explicit full-video links — refreshed 18 December 2026
 
-A short duration alone does not prove that a full version exists. This is a navigation-review queue, not a set of links to invent.
+A fresh per-video read at `2026-12-18T20:00:45` confirms that the 11 records in the historical link queue still have no YouTube watch URL in their descriptions. A separate current-catalogue title / description search found two strong companion matches, now documented as exact one-line proposals, not yet applied:
+- `_fpZ53gjZJ0` — `ｒｅａｌ　ＴＥＴＳＴＥＲ` → `73vCFQFnsBs` — `銀河に紡ぐラブレター～ — Kasane Teto Cooking Performance`. Same camera operator and music credit; the longer video credits the same performer.
+- `oEGjDnbaNYk` — `Kasane Teto – Teto? (Official Video)` → `dMIQJYp796A` — `Kasane Teto – Teto? / Ilya Minin (Eli)`. Exact title / project identity and same-date release.
 
-| Video ID | Title | Views | Duration | Description |
-|---|---|---:|---:|---|
-| `_fpZ53gjZJ0` | ｒｅａｌ　ＴＥＴＳＴＥＲ | 1,816 | 0:00:25 | A short cosplay video featuring Ilya Minin (Eli) as Kasane Teto (重音テト).  Camera: artbasil Music: “銀河 |
-| `f6sq_xcMmpQ` | Is this the real love? — Kaai Yuki (Vocaloid) | 1,380 | 0:00:18 | Is this the real love?  A short vocal-synth piece featuring Kaai Yuki (Vocaloid).  #KaaiYuki #Vocalo |
-| `a-ml9PY4dRg` | geztålt — Never (Unreleased Music Video) | 833 | 0:00:15 | An unreleased music-video work for “Never”, a track by geztålt. |
-| `pqX2p3AFLTM` | Fighting Postmodernism (Official Basil Anniversary Video) | 451 | 0:00:10 | A short anniversary video for Basil, titled “Fighting Postmodernism”. |
-| `ypP4UKUWvpw` | Serval Man – Ilya Minin (Eli), servaldays (Official Reel) | 428 | 0:00:53 | #officialmusicvideo #serval #geztalt 🔥🎶🔥🎶🔥🎶🔥🎶🔥🎶🔥🎶🔥🎶🔥🎶🔥🎶🔥🎶🔥🎶🔥🎶🔥🎶🔥  Leptail |
-| `yb2z2YfJYy8` | Khlopko's Uprising (Восстание Хлопка) | 388 | 0:00:22 | Khlopko's Uprising is a term used in Soviet historiography, and still used today, to describe a wave |
-| `oEGjDnbaNYk` | Kasane Teto – Teto? (Official Video) | 294 | 0:00:12 | A 12-second video featuring Kasane Teto. |
-| `xpfjvoySHk8` | geztålt — Sergaj (Music Video) | 233 | 0:00:55 | A music video for “Sergaj”, a track by geztålt. |
-| `NpxvC5esJHI` | When Fulfilled Wishes Disappoint Us | 99 | 0:00:30 | Sometimes our fulfilled wishes can leave us disappointed. |
-| `5Zc2ybLKIzE` | Bored of Contemporary Art | 74 | 0:00:28 | An old, ironic short about getting bored with contemporary art and deciding to try something else. |
-| `-0PSfYzfCto` | ↹➑∑∷ᆰ⇝ tensh1 | 71 | 0:00:23 | Countdown 9 |
+A third possible pair, Sergaj `xpfjvoySHk8` → `c9MV8CoR-Ls`, remains held because matching title / song does not establish whether the 55-second and 90-second uploads are a short edit, alternate version or separate video. The Serval Reel and Minin-Serval MV are related by theme but not confirmed as companion versions.
 
-Resolved in this pass:
-- `DoYyGbaN1tE` — confirmed as a 15-second companion to `OcFF8Med9fQ` (二十歳 / In Her 20-s); title and description now point to the full work.
-- `2hTLy8KKLQE` and `cigN6qriaNU` — already link to their corresponding full videos; titles now explicitly say “Short”.
+The remaining entries should not receive invented destinations. Some are explicitly unreleased, standalone clips or have no matching full upload in the indexed public catalogue. Full evidence, exact proposed description lines and all unresolved items: [Shorts companion-link recheck](audits/changes/2026-12-18-shorts-companion-link-recheck.md).
 
-Not resolved:
-- `f6sq_xcMmpQ` — no matching full Kaai Yuki upload found in the indexed catalogue.
-- `a-ml9PY4dRg` — no full “Never” upload found; description says it is an unreleased music-video work.
-- `xpfjvoySHk8` — a second Sergaj upload exists, but the relationship between the 55-second and 90-second versions remains unconfirmed.
-- Other entries may be standalone clips or reels; media inspection is required before making companion assignments.
+**No description write was made.** The two exact proposed link lines require creator approval before insertion.
 
 ### Tag relevance and size
 
