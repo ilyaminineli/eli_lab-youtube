@@ -116,3 +116,12 @@ The remaining first-party validation is separate English and Japanese query revi
 ## 7. Approved Teto playlist addition — execution complete
 
 The creator approved the single cross-placement. Pre-write reads confirmed the exact target video and destination playlist; one add action returned success. An alternate independent per-video read at `2026-12-18T19:40:46` confirmed the video in both `Video Art / Experimental Film` and its original `Music / UTAU / Vocal Synth` playlist. No other membership or metadata was changed. See [execution log](2026-12-18-n17-teto-video-art-playlist-add-execution.md). N10 Batch 02 remains parked.
+
+
+## 8. Latest caption / Research status
+
+The N17.1 screenshot UI is the new Research tab. Use the `Watched by my viewers` filter, separate Videos / Shorts, and separate English / Japanese result-language views. The Language filter does not by itself establish the audience's language. See [Research and caption-status review](audits/changes/2026-12-18-n17-1-research-and-caption-status-review.md).
+
+Fresh connector caption flags at `2026-12-18T19:50:47`: Teto false; The Mountain Remembers true; ZABIVER true. Track languages and provenance remain unknown because the API exposes only a boolean. Teto is the first Studio Subtitles inspection; do not infer a final empty track list from the flag alone. The other two need their Published / Draft languages checked, particularly English and Japanese. No caption action was performed. Request Studio Subtitles track-list screenshots or SRT/VTT downloads for all three; do not overwrite existing human-authored / creator-translated tracks.
+
+The previously approved Teto cross-placement is complete, not pending: the video belongs to both Music / UTAU / Vocal Synth and Video Art / Experimental Film. See [playlist execution log](2026-12-18-n17-teto-video-art-playlist-add-execution.md). No other YouTube changes are recommended now.
