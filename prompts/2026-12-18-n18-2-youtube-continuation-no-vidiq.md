@@ -211,7 +211,7 @@ Metricool remains connected. Its independent evolution query returned 30 rows / 
 4. Keep N17.1's manual YouTube Studio Trends validation pending; N18.2 does not replace it.
 
 
-## Latest continuation checkpoint — 18 December 2026
+## Previous continuation checkpoint — before still review
 
 Read `audits/changes/2026-12-18-n18-2-media-access-and-n17-1-studio-trends-check.md` before acting. The fresh per-video read for W / Trurly Fierndship / Triple Baka returned at `2026-12-18T17:56:21`; all three remain public and report no captions. The direct watch pages were inaccessible in that session, so media verification is still blocked. Do not claim visual inspection or use thumbnails as a substitute. Obtain playable source media / short excerpts or creator-supplied timestamped stills plus production notes.
 
@@ -220,7 +220,7 @@ W's fresh tag count is 22 (not 23 in the older cached note) and its description 
 N17.1's Studio Trends validation remains open. Neither Windsor.ai's connected fields nor Metricool exposes the logged-in Studio Trends cards. Request screenshots / transcribed values for the query groups in the N17.1 audit, including country / language, date window, audience-interest level, Top searches and breakout terms. Do not substitute channel-wide Analytics search terms. No YouTube writes are authorized by this checkpoint. Continue to exclude vidIQ.
 
 
-## Newest checkpoint — creator-supplied stills reviewed
+## Previous checkpoint — creator-supplied stills reviewed
 
 Read `audits/changes/2026-12-18-n18-2-creator-supplied-media-review.md` first. The creator supplied 12 stills (3 W, 2 Trurly Fierndship and 7 Triple Baka) and direct editorial context. Fresh current tags / visibility / category were read at `2026-12-18T18:35:00`; cache age was empty. Visual review is now complete for these three records. Exact full replacement proposals are recorded in the review log, but none is approved or applied yet.
 
