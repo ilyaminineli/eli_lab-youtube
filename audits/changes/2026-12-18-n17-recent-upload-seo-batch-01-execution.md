@@ -199,15 +199,16 @@ After the creator approved the two shorter complete replacement sets, the exact 
 
 One update request per video was submitted. Both returned success. A fresh filtered connector read verified the complete replacement lists: 33 tags for The Mountain Remembers and 26 tags for ZABIVER CITY. Both videos remained public and both categories were unchanged. No other YouTube fields were changed.
 
-## N17.1 — next research pass: organic tag demand and trend
+## N17.1 — next research pass: free organic tag demand and trend validation
 
-The creator's next priority is to test whether the applied tags have genuine search demand, momentum and manageable competition. This pass is research-only:
-- Use YouTube Studio Trends as the audience-first source.
-- Compare terms in Google Trends with the search property set to YouTube.
-- Use TubeBuddy Keyword Explorer / Search Explorer as a third-party estimate and inspect competing videos.
-- Record date, country, language, time window, estimated demand, competition, result quality, topical fit and confidence.
-- Use channel-level Search traffic queries where available, but do not attribute views or impressions to individual tags.
+The creator wants a zero-cost workflow. Do not use TubeBuddy, vidIQ or Ahrefs; do not recommend paid subscriptions, ad products or CPC / campaign optimisation. This pass is research-only:
+- Use YouTube Studio Trends as the first-party audience source (Top searches, breakout videos and Shorts content gaps where available).
+- Use YouTube autocomplete in Japanese, English and Russian as a signal of query phrasing and relative suggestion prominence, not as volume data.
+- Compare terms in Google Trends by country / language and time window. Use relative interest only; where available, set Search type to YouTube Search.
+- Manually inspect relevant YouTube search results for competition: upload recency, channel size, views relative to channel size, relevance and quality.
+- Record source, access date, country, language, window, trend direction, competition, topical fit and confidence.
+- Use channel-level YouTube Search traffic queries where available, but never attribute views or impressions to individual tags.
 - Classify tags Keep / Test / Replace / Remove and preserve identity / provenance terms even when broad demand is low.
-- No further tag changes until the measured report and a separate exact approval exist.
+- No further tag changes until a measured report and a separate exact creator approval exist.
 
-The creator has rejected Ahrefs for this use case because the integration did not work well; paid ads and campaign optimisation are not project goals. Do not make Ahrefs or ad tools part of the recommended workflow.
+The free-first process does not require a browser extension or extra plugin.
