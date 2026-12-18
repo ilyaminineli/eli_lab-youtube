@@ -186,18 +186,19 @@ These are the next work packages, **not completed edits**. Do not turn review qu
 
 ### N09 — contextual tag relevance audit
 
-**Status:** in progress — batch 01's two duplicate-only updates are applied and read-back verified. Batch 02's eight exact creator-approved duplicate / placeholder updates were submitted successfully, but the immediate post-write read returned the pre-write lists from a 23-second-old cache; verification is pending. Do not replay these writes.
+**Status:** metadata-level review completed for all 47 public videos in the baseline 25+ tag queue. Batch 01's two duplicate-only updates are applied and read-back verified. Batch 02's eight creator-approved updates were submitted successfully but remain unverified because the connector returns cached pre-write values. Batch 03 contains three exact tag proposals awaiting creator approval; no batch 03 writes have been issued. Media / archive-dependent checks remain open for uncertain candidates.
 
-The public catalogue contains 119 unique public videos, with 47 records at 25 or more tags on the baseline inventory. N09 is a relevance and discoverability audit, not a target-count reduction exercise.
+N09 is a relevance and discoverability audit, not a target-count reduction exercise.
 
-Current N09 breakdown:
-- Batch 01: nine priority records reviewed; two duplicate-only updates applied and verified; seven remain held for media / archive-context inspection.
-- Batch 02: eight additional public records reviewed; all eight exact replacements were approved, passed pre-write baseline checks and returned successful update responses. Immediate read-back showed the old values for all eight in a 23-second-old connector cache, so these updates are **submitted but not yet read-back verified**. Full lists and execution evidence are recorded in [N09 contextual tag review — batch 02](changes/2026-12-18-n09-contextual-tag-review-batch-02.md). Do not replay them.
-- 22 other high-tag records remain untriaged after batch 02; content-dependent reviews remain open for the 7 held candidates in batch 01 and the deferred content reviews documented in batch 02.
+- **Batch 01:** nine priority records reviewed; two duplicate-only updates verified; seven content-dependent records held for actual media / archive inspection. [Execution log](changes/2026-12-18-n09-contextual-tag-review-batch-01.md).
+- **Batch 02:** eight records reviewed; all eight exact duplicate / placeholder-only changes approved and submitted successfully; the immediate read returned cached old values for all eight. Do not replay the write calls. Verify through a genuinely fresh connector read or YouTube Studio. [Execution log and full lists](changes/2026-12-18-n09-contextual-tag-review-batch-02.md).
+- **Batch 03:** final 30 records reviewed at metadata level. Three exact proposals await creator approval: `_9U7qgEkcpA` (remove only `long`), `5YdNlRgHuuk` (remove only `cutting-edge art` and `innovative video art`), and `B610CDVHkJY` (remove the repetitive generic tag block while preserving concrete meme / cat / CGI / friendship terms). Complete current and replacement lists and 30-record triage are in [N09 contextual tag review — batch 03](changes/2026-12-18-n09-contextual-tag-review-batch-03.md).
 
-Batch 02 covers `ZmDWPp12Pak`, `LqmzfxUYRPI`, `cK57_pyetCY`, `yrhaxUmj_3A`, `25iX75ntROo`, `mGKYctn7TOo`, `O0JdFj6ZYUQ` and `XKdVkUc8q80`. Only case-only duplicate spellings or the literal `undefined` placeholder were proposed for removal; no substantive search phrase, collaborator, product, artist or archive term was changed by design.
+The remaining candidates largely have strong specific metadata: bilingual places and field-recording sites, UTAU / voicebank and artist credits, named Japanese folklore concepts, Interslavic language, fictional mockumentary vocabulary, named collaborators and exact film / animation formats. Preserve these rather than pruning them for tag-count optics.
 
-For the remaining records, evaluate relevance to subject, medium, collaborators, terminology, language, place, genuine influences and audience search phrasing. Prefer recognizable and specific terms over generic SEO filler. Preserve canonical names, historical ELIAS ADAMS credits, collaborator / product terms, archive identifiers, and intentional cultural / queer / artistic references. Obtain approval for each complete replacement before writing, then verify the full tag set.
+Media-dependent review remains open for ASMR / production terms on older ELIAS ADAMS works, possible archival influences in `nature (2019)`, cultural / film references in `Doshirak Thief 2`, `Fight With Demon` and `Found Tape`, and the earlier held candidates. Do not guess.
+
+For remaining work, use the exact title / description / transcript / actual content as the evidence base. Keep canonical names, historical credits, collaborators, archive identifiers, proper multilingual variants and genuine influences. Every complete replacement requires creator approval, then one update, full-list read-back and a change log. No approved write should be replayed merely to test it.
 
 ### N10 — playlist coverage and archive navigation
 
