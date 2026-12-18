@@ -48,7 +48,7 @@ Public source cross-checks independently identify the canonical source-song trio
 
 ## 3. Exact complete replacement proposals
 
-These are full replacement tag sets, not additive instructions. YouTube's update action replaces the entire existing list. Nothing below has been applied.
+These were the complete replacement tag sets approved and applied after review. YouTube's update action replaced each entire previous list. See the [execution log](audits/changes/2026-12-18-n18-2-media-tag-replacements-execution.md) for exact per-video verification.
 
 ### A. W — 24 tags proposed
 
@@ -98,7 +98,7 @@ meme
 wild cats
 ```
 
-**Interpretation to confirm at approval:** this proposal treats `mushorts` as the misspelled tag and keeps `karacal` verbatim. It does not silently change it to the standard English species spelling `caracal`, because the creator identified `karacal` as the model identifier. The separate `#frienship` description hashtag is untouched.
+**Applied interpretation:** `mushorts` was removed as the misspelled term and `karacal` was retained verbatim as the creator-identified model identifier. It was not normalized to `caracal`. The separate `#frienship` description hashtag remains untouched.
 
 ### C. Triple Baka — 17 tags proposed
 
@@ -127,18 +127,18 @@ Blender 4.4.3
 
 This does **not** label the blue-haired story figure as Miku, does not add Eugene as a public tag, and does not transfer the trio's character terms to unrelated Teto-only uploads.
 
-## 4. Approval and execution gate
+## 4. Approval and execution result
 
-- All three complete lists require the creator's approval before any tag write.
-- Once approved, obtain a fresh per-video metadata read immediately before each write.
-- Apply each approved list as a full replacement to its own video only.
-- Read each video back independently and compare exact sets.
-- Do not replay a successful write because a connector read is stale.
-- Keep titles, descriptions, categories, visibility, playlists and thumbnails unchanged unless separately proposed and approved.
-- The description hashtag typo `#frienship` on Trurly Fierndship can be addressed only as a separate description proposal.
+- The creator approved all three complete lists in this conversation.
+- Each write was preceded by an immediate per-video read and submitted as a tags-only replacement.
+- All three write actions returned success.
+- Each video was read back independently using an alternate non-aggregated query; exact sets matched: W 24/24, Trurly Fierndship 8/8, Triple Baka 17/17.
+- The first read-back for each video returned a stale cached copy of its pre-write list. No successful write was replayed.
+- Titles, descriptions, categories, visibility, playlists and thumbnails were left unchanged.
+- The description hashtag typo `#frienship` on Trurly Fierndship remains a separate, unmodified description issue.
 - Continue to exclude vidIQ.
 
-**N18.2 status:** these three media cases have moved from “awaiting media” to “visual review complete / tag proposal pending approval”. N17.1's manual Studio Trends validation remains separately open.
+**N18.2 status:** these three media cases are **visual review complete / creator-approved tag replacements applied and verified**. N17.1's manual Studio Trends validation remains separately open. See the [execution log](audits/changes/2026-12-18-n18-2-media-tag-replacements-execution.md).
 
 
 ## 5. Execution result
