@@ -229,3 +229,10 @@ Full scope, flagged record lists, before / after examples, preserved language, u
 3. Inspect the 11 short uploads without full-video URLs; add links only where the matching full work is confirmed.
 4. Resolve the Sergaj pair and inspect the media behind remaining sparse descriptions.
 5. Inspect actual caption tracks and the Depeche Mode restriction in Studio.
+
+
+## N17 no-screenshot work — playlist / Shorts link refresh, 18 December 2026
+
+- Live public playlist inventory is now 44 / 119 unassigned, down from the prior 55; 11 historical queue entries now have confirmed placements. Current list and approval-gated recommendations: [public playlist coverage review](changes/2026-12-18-public-playlist-coverage-review.md).
+- Shorts companion-link recheck found two high-confidence missing links: `_fpZ53gjZJ0` → `73vCFQFnsBs`; `oEGjDnbaNYk` → `dMIQJYp796A`. Sergaj and Serval candidate pairs remain held. See [companion-link recheck](audits/changes/2026-12-18-shorts-companion-link-recheck.md). No description write made.
+- The creator will manage subtitle tracks and covers personally. Do not ask for Studio Subtitles screenshots or perform caption / thumbnail changes in this workstream.
