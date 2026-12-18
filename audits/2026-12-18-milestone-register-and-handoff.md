@@ -525,3 +525,18 @@ The creator explicitly approved the two exact one-line description additions fro
 Both descriptions were read immediately before the individual writes; only the description field was sent; independent reads confirmed the exact appended lines and preserved prior wording / credits. Total YouTube API quota cost: 100 units. Full record: [Shorts companion-link execution](changes/2026-12-19-shorts-companion-links-execution.md).
 
 Sergaj remains held pending creator confirmation of the relationship between the Short and longer upload. The Serval pair remains unlinked. The playlist-placement shortlist remains separately approval-gated and unchanged. Subtitle tracks and covers remain creator-handled. Preserve N18.2, the verified N17 Teto Video Art playlist cross-placement, and all earlier work; N10 Batch 02 remains parked. Continue excluding vidIQ.
+
+
+## 19 December 2026 — older public catalogue metadata risk screen
+
+A further metadata-only screen reviewed the connector's 202 public catalogue records (119 public, 44 unlisted, 39 private); findings were restricted to public videos. The snapshot marker is `2026-12-18T23:40:42Z`. No screenshots / source frames were inspected and **no YouTube writes were made**.
+
+- 15 public videos retain a generic legacy promotional / payment footer. All 15 include legacy payment and VK references; 14 also have old Facebook / Galactikka profile references. The proposed cleanup boundary is only the generic footer. Preserve all work-specific text, label / release metadata, historical label references, collaborator links and provenance. This is not approved for public editing yet.
+- `WZVXwfq9-GM` (`elias adams -- balance 2020`) has a separate smaller social / contact footer but no payment reference; review separately.
+- Two explicit description placeholders: `LqmzfxUYRPI` (`I will provide more information soon`) and `4iDHaZ6RXg4` (description `1_01`). Creator context is required before writing replacement text.
+- High-confidence category candidate: `xpfjvoySHk8` is a `Sergaj (Music Video)` currently in Comedy, while its longer counterpart is Music. Recommend category-only review to Music; no category change made.
+- Medium-confidence category question: `997vBAqNjm0` is clearly described as an experimental CG animated short / film but currently categorized Comedy. Leave for creator review rather than infer its tone.
+
+Full findings, all 15 IDs, safe deletion boundaries and execution protocol: [older public catalogue metadata screen](changes/2026-12-19-legacy-catalogue-metadata-screen.md).
+
+Next public-edit gate: creator must approve the exact legacy footer cleanup / category correction set. Do not modify historical ELIAS ADAMS identity, release dates, label credits, creative wording or deliberately concise descriptions by default. Preserve applied Shorts links, N17 playlist cross-placement and N18.2; playlist proposals remain separate. The creator handles subtitles and covers personally. N10 Batch 02 remains parked. Continue excluding vidIQ.
