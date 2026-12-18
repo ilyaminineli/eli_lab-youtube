@@ -540,3 +540,10 @@ A further metadata-only screen reviewed the connector's 202 public catalogue rec
 Full findings, all 15 IDs, safe deletion boundaries and execution protocol: [older public catalogue metadata screen](changes/2026-12-19-legacy-catalogue-metadata-screen.md).
 
 Next public-edit gate: creator must approve the exact legacy footer cleanup / category correction set. Do not modify historical ELIAS ADAMS identity, release dates, label credits, creative wording or deliberately concise descriptions by default. Preserve applied Shorts links, N17 playlist cross-placement and N18.2; playlist proposals remain separate. The creator handles subtitles and covers personally. N10 Batch 02 remains parked. Continue excluding vidIQ.
+
+
+### Exact legacy footer replacement preview — approval pending
+
+A follow-up read of all 15 footer-bearing videos at `2026-12-18T23:43:15Z` found that **12 can have only the generic footer removed while retaining the preceding work / release text**, and 3 would be left with an empty description. Exact complete proposed descriptions for the 12 are in [legacy footer cleanup preview](changes/2026-12-19-legacy-footer-cleanup-preview.md). Held: `zmMRJ03uvOI` CAKELINK!, `kzXCImPNeTk` ASMR Nuggets and `LKpVG9MCpA8` DVAR Was Drawn. `WZVXwfq9-GM` is a separate social/contact-only case.
+
+The preview also records `xpfjvoySHk8` Comedy → Music as a category-only candidate, and `997vBAqNjm0` Comedy → Film & Animation as a medium-confidence question. All are approval-gated; no public edits have been made.
