@@ -1,7 +1,7 @@
 # N18.1 — channel keywords and Vocal Synth tag architecture audit
 
 **Date:** 2026-12-18  
-**Channel:** ELI LAB / @elilab (channel title returned by connector: `エリさん`)  
+**Channel:** eli_lab / @elilab (channel title returned by connector: `エリさん`)  
 **Repository:** `ilyaminineli/eli_lab-youtube`  
 **Branch:** `main`  
 **Status:** first-pass live metadata inventory and Vocal Synth taxonomy audit complete. Channel Keywords and Upload defaults baselines captured from creator screenshots; two separate proposals are ready for review. **No YouTube settings or video metadata changes were made.**
@@ -10,7 +10,7 @@
 
 The channel needs two distinct layers:
 
-1. **Channel keywords:** describe ELI LAB as a whole—its creator identity, interdisciplinary media, and recurring practices. They should not be a dump of individual Vocaloid songs, characters, producers, or fandom terms.
+1. **Channel keywords:** describe the channel as a whole—its creator identity, interdisciplinary media, and recurring practices. They should not be a dump of individual Vocaloid songs, characters, producers, or fandom terms.
 2. **Video tags:** describe the specific upload: the actual synthesis engine, voicebank / singer, work title, source music / producer where relevant, language, medium, collaborators, and video format.
 
 The supplied competitor list contains **66 distinct terms** after removing the duplicate `VOCALOID` entry. Only two are already present in the current public-video tag vocabulary: `Vocaloid` (case-insensitive; on 6 public videos) and `初音ミク` (on 5). The other 64 are not current public-video tags. This is not a reason to add them: most are song titles, producers, characters, memes, or community-specific terms that only fit individual works.
@@ -70,17 +70,17 @@ This closes the previous baseline gap. The channel-level settings are now direct
 
 The revised proposal preserves the strongest current terms and adds stable identity aliases, media / discipline coverage, and the actual vocal-synthesis platforms represented in the archive. It removes two broad overlapping terms—`creative animation` and `avant-garde animation`—because `experimental animation` is already present and is a closer description of the practice.
 
-**Serialized length: 464 / 500 characters** using YouTube's documented space-separated format with quotation marks around multi-word phrases.
+**Serialized length: 454 / 500 characters** using YouTube's documented space-separated format with quotation marks around multi-word phrases.
 
 ```text
-"Ilya Minin" eli_lab "digital art" "experimental animation" "sound design" "multimedia art" "contemporary digital artist" "audiovisual art" "computer graphics art" "abstract video art" "experimental sound art" "ELI LAB" "Ilya Minin Eli" "Eli Minin" "ELIAS ADAMS" エリさん イリヤミニン "experimental film" "sound art" "experimental music" "electronic music" "vocal synth" UTAU Vocaloid "Synthesizer V" VoiSona "field recordings" "performance art" folklore "digital mythology"
+"Ilya Minin" eli_lab "digital art" "experimental animation" "sound design" "multimedia art" "contemporary digital artist" "audiovisual art" "computer graphics art" "abstract video art" "experimental sound art" "Ilya Minin Eli" "Eli Minin" "ELIAS ADAMS" エリさん イリヤミニン "experimental film" "sound art" "experimental music" "electronic music" "vocal synth" UTAU Vocaloid "Synthesizer V" VoiSona "field recordings" "performance art" folklore "digital mythology"
 ```
 
 **Preserved current terms:** `Ilya Minin`, `eli_lab`, `digital art`, `experimental animation`, `sound design`, `multimedia art`, `contemporary digital artist`, `audiovisual art`, `computer graphics art`, `abstract video art`, `experimental sound art`.
 
 **Removed from current set in this proposal:** `creative animation`, `avant-garde animation`. These are not inherently inaccurate, but add less distinct meaning beside `experimental animation`.
 
-**New terms:** `ELI LAB`, `Ilya Minin Eli`, `Eli Minin`, `ELIAS ADAMS`, `エリさん`, `イリヤミニン`, `experimental film`, `sound art`, `experimental music`, `electronic music`, `vocal synth`, `UTAU`, `Vocaloid`, `Synthesizer V`, `VoiSona`, `field recordings`, `performance art`, `folklore`, `digital mythology`.
+**New terms:** `Ilya Minin Eli`, `Eli Minin`, `ELIAS ADAMS`, `エリさん`, `イリヤミニン`, `experimental film`, `sound art`, `experimental music`, `electronic music`, `vocal synth`, `UTAU`, `Vocaloid`, `Synthesizer V`, `VoiSona`, `field recordings`, `performance art`, `folklore`, `digital mythology`.
 
 The additions reflect the channel description and the actual catalogue, rather than copying the supplied competitor tag list. Individual voicebank and character names remain video-level terms.
 
@@ -117,17 +117,17 @@ experimental sound art
 
 These are defaults for future web uploads through YouTube's browser upload flow. They do not retroactively modify existing videos, and YouTube says defaults do not apply to uploads made through mobile apps or video editors.
 
-### Proposed upload-default tag set — draft only
+### Proposed upload-default tag set — creator approved
 
-Because ELI LAB uploads span music, UTAU, animation, experimental film, sound art, archive documents and other forms, default tags should avoid assigning a genre or medium to every new upload. The recommended baseline is identity-only:
+Because the channel publishes music, UTAU, animation, experimental film, sound art, archive documents and other forms, default tags should avoid assigning a genre or medium to every new upload. The creator approved this identity-only baseline:
 
 ```text
-Ilya Minin, Eli, eli_lab, ELI LAB, Ilya Minin Eli
+Ilya Minin, Eli, eli_lab, Ilya Minin Eli
 ```
 
 This keeps the creator / channel identity consistent while leaving all descriptive tags to the individual video. Remove `digital art`, `experimental animation`, `sound design art`, `multimedia art`, `avant-garde animation`, `abstract video art`, `audiovisual performance`, `experimental visuals`, `CG animation art`, `digital soundscape`, `art and animation` and `experimental sound art` from the default template—not from existing videos. Those terms can still be used on any upload where they fit.
 
-This is an operational recommendation, not an applied change. The creator should still check the tags after each upload and add the specific engine, voicebank, language, collaborator, source / song and medium as appropriate.
+This upload-default set is approved by the creator but is not applied: the connected integration has no Upload defaults write action. The creator should still check the tags after each upload and add the specific engine, voicebank, language, collaborator, source / song and medium as appropriate.
 
 ## 4. Video-tag taxonomy
 
@@ -178,7 +178,7 @@ The live read reveals several items to resolve before proposing any public tag e
 |---|---|---|
 | [二十歳 (In Her 20-s) — Akane Iirai (UTAU) `DoYyGbaN1tE`](https://www.youtube.com/watch?v=DoYyGbaN1tE) | Title and description explicitly identify this as an original UTAU excerpt, but its current tag list includes `Vocaloid`. | High-priority terminology fit check. If `Vocaloid` was not deliberately used as a broad audience synonym, remove it in a future individually approved full-list replacement. |
 | [Kasane Teto — Teto? `oEGjDnbaNYk`](https://www.youtube.com/watch?v=oEGjDnbaNYk) | Description says only that it is a 12-second video featuring Kasane Teto; current tags also include `Hatsune Miku`, `初音ミク` and lowercase `vocaloid`. | Check the actual frames / concept before deciding whether the Miku and Vocaloid tags are justified. Metadata alone cannot confirm a mismatch. |
-| [Dymohod `2fLbsIePb-U`](https://www.youtube.com/watch?v=2fLbsIePb-U) | Description and credits name `Kagarime Rin`; the supplied competitor list uses `Kagamine Rin`. The same spelling appears in the current description, credits and tag. | Do not silently normalize. Confirm whether `Kagarime Rin` is an intentional name or a spelling error before changing any metadata. The description also credits Megurine Luka and a Hatsune Miku cameo. |
+| [Dymohod `2fLbsIePb-U`](https://www.youtube.com/watch?v=2fLbsIePb-U) | Creator confirmed the correct spelling is `Kagamine Rin`; the previous live record had the typo in two description locations and one tag. | One description + complete tag replacement was accepted by the update action. The following connector read-back still returned the old values, so persistence remains unverified. Do not replay the write; confirm in Studio or a fresh independent read. Megurine Luka and Hatsune Miku credits remain untouched. |
 | [Kasane Teto — Tetopocalypsis (Gallery Version) `LqmzfxUYRPI`](https://www.youtube.com/watch?v=LqmzfxUYRPI) | Current tags include both Teto and Miku name families, plus `Tetoris` / `Triple Baka` references. Description is minimal and does not explain the exact character appearances. | Preserve pending media review; do not infer that character tags are wrong from the title alone. |
 | [Fukkireta / 吹っ切れた `yrhaxUmj_3A`](https://www.youtube.com/watch?v=yrhaxUmj_3A) and [karaoke version `cK57_pyetCY`](https://www.youtube.com/watch?v=cK57_pyetCY) | Both share a broad Teto / Miku / Tetoris tag block. The karaoke version identifies the source as `Ochame Kinou` by Gojimaji P. | Retain only terms supported by the actual source and visuals. Review the two full lists together, but preserve their distinct original / karaoke roles. |
 
@@ -189,7 +189,7 @@ This queue is not a write proposal. Each eventual tag change must include the ex
 - No per-tag views or tag-attributed discovery data is available. Tag frequency across uploads is not demand.
 - The current connector exposes video tags and channel description but not channel Keywords. It also cannot update channel Keywords.
 - YouTube's official guidance says tags are mainly useful for common spelling mistakes and otherwise play a minimal role in discovery. Its search guidance identifies title / description / video-content relevance and engagement as ranking factors.
-- The competitor list is useful for vocabulary discovery, not evidence that those terms will bring viewers to ELI LAB.
+- The competitor list is useful for vocabulary discovery, not evidence that those terms will bring viewers to the channel.
 - N17.1's manual Studio Trends validation remains a separate pending task. No new numeric search-volume estimates were obtained in this pass.
 
 ### Sources
