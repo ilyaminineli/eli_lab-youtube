@@ -460,3 +460,12 @@ The creator supplied the current 119-row public-video snapshot and Studio Analyt
 - Rolling audience on 17 Dec: 116 monthly viewers (90 new / 22 casual / 4 regular), 328 subscribers. Long-range age distribution is concentrated in ages 18–44 (83.08% of views / 84.31% of watch time). Geography export contains no location rows.
 - **Important distinction:** these files are Studio Analytics exports, not the Studio Trends cards. The first-party Search baseline is now partially validated, but Top searches / Searched on YouTube, Audience interest and breakout / recent-video cards are still required for N17.1 closure. The search-term detail is channel-wide and privacy-threshold-limited; do not infer the 87 undisclosed views.
 - Existing N17 tag sets remain unchanged (19 / 33 / 26). No YouTube write was made. N18.2 is preserved; vidIQ remains excluded.
+
+
+## N17.1 Studio Trends landing-page screenshot checkpoint — 18 December 2026
+
+The creator supplied two screenshots of the Trends landing page. They show niche recommendations and above-usual-performing videos / Shorts. The visible Language filter is closed, so its selected value is unknown. The interface is Russian-localized, but the recommendations mix English, Japanese and Russian items. The screenshots do not show query-specific Audience interest / Searched on YouTube cards.
+
+The creator clarified ELI LAB is **not oriented toward the Russian-speaking community**. Do not use Russian-language recommendations as the target benchmark or infer the creator's intended audience from the UI locale. The next comparisons should be performed separately in **English and Japanese**. For ZABIVER CITY, start with English / international terms (`Russian football culture`, `Russian football hooligan`, `offnik`, `Zabiver City`) while retaining accurate Russian work terminology in the metadata.
+
+Exact capture procedure, separate query lists and interpretation notes: [N17.1 Studio Trends landing-page review](audits/changes/2026-12-18-n17-1-studio-trends-landing-review.md). The screenshot landing page is supplementary niche-discovery evidence, not a completed query validation. N17.1 remains partially validated / per-query Trends gate open. The N17.1 tag sets remain unchanged; N18.2 stays complete; no YouTube write was made.
