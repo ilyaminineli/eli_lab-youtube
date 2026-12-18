@@ -389,3 +389,19 @@ For every new YouTube change:
 For analytics, call `get_fields` before `get_data`; use exact returned field IDs. Connector rows may repeat per playlist membership, so deduplicate by video ID for video-level counts while preserving playlist memberships separately.
 
 The next chat should begin by reading this register, [N17 recent-upload SEO review](2026-12-18-new-upload-seo-review.md), the full-catalogue editorial audit and the creator CSV snapshot. Continue **N18 — channel keywords and video-tag architecture**. Keep N17.1's manual Studio Trends validation pending until it is completed. Do not re-run completed N01–N10 updates or resume parked N10 Batch 02 without a new instruction.
+
+
+## N18.2 follow-up checkpoint — 18 December 2026 (evening)
+
+**Latest status:** second-pass catalogue-family review is recorded as read-only. The original 119-public-video baseline remains confirmed by a 119-row / 119-unique-ID Windsor.ai result. That result was cached at `2026-12-18T16:36:03Z`; candidate-level reads were also cached. The connected trial did not provide on-demand refresh, so these results are not an immediate pre-write baseline. No YouTube metadata, playlist or visibility writes were made in this follow-up.
+
+- Detailed new record: [N18.2 catalogue-family follow-up review](changes/2026-12-18-n18-2-catalogue-family-follow-up-review.md).
+- Expanded audit: [N18.2 non-Vocal-Synth catalogue family audit](2026-12-18-n18-2-non-vocal-synth-catalogue-audit.md).
+- The secondary narrow text screen found overlapping candidate counts of 19 experimental-film, 21 CGI / computer-graphics, 17 sound-art / sound-design, 3 audiovisual-performance, 60 animation / video-art and 24 archive / historical records. These counts use a narrower text-pattern screen than the original first pass; they are discovery aids, not replacements for the original 22 / 19 / 18 / 11 / 58 / 48 counts.
+- **Still pending exact approval:** Showreel 2024 `kUCLW8sF78U`. The proposed full 20-tag replacement is unchanged and is not applied. The current record reports category `Music`; review this separately, and do not change category as part of the tags-only proposal.
+- **Held for actual media / source review:** W `5YdNlRgHuuk` (archival-source use); Trurly Fierndship `B610CDVHkJY` (`mushorts` unexplained; preserve title spelling); Triple Baka `MK1-yavSP3k` (source characters and Blender are named, but source-cast membership does not prove visual depiction); DVAR – Ko Ki Ki `N0LQomFjYAY` (dance / animation distinction); Fighting Postmodernism anniversary `pqX2p3AFLTM` (actual medium unclear). Do not infer from title / tags alone.
+- REBIRTH `sFDSXxvOOHw` and Minin-Serval `ivePQpesR0w` retain existing software tags pending creator / production-record verification. No tools were added or removed.
+- Several additional records were reviewed with no change recommended because their tags already fit the written descriptions: Industrial Sanitation, RAVD Tower, Bored of Contemporary Art, Baron, Vova Lilo, Bogorodskoye, linearna zaležnosť and Taming the Serpent.
+- Metricool's independent YouTube evolution query returned 30 rows, 289 views summed across its returned `videoViews` values, a 328-subscriber snapshot on 17 December, 2 gained / 1 lost; the traffic-source connector returned zero rows. These are channel-level Metricool data and provide no per-video / tag attribution.
+- The original family-count baseline remains unchanged. N17.1's manual YouTube Studio → Analytics → Trends validation remains pending.
+- **Next gate:** use playable source video or creator-provided stills / production notes to resolve held cases. Any metadata change still requires a fresh immediate pre-write read, a complete replacement list and specific creator approval.
