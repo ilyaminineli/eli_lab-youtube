@@ -111,6 +111,35 @@ This is a complete list proposal because YouTube replaces the entire tag set whe
 - Existing legacy tags are not proof of current identity or brand positioning. The exact phrase variants removed in Section 2 were explicitly rejected by the creator.
 - All new video-level replacements require a complete proposed tag list and specific creator approval. Public writes must be read back using a fresh non-aggregated record.
 
+## 7. Connected YouTube plugin inventory and continuation routing
+
+The creator asked that the next chat use all currently connected YouTube-capable plugins except vidIQ. Current inventory checked on 2026-12-18:
+
+| Integration | State | Verified connection | Best use in this project |
+|---|---|---|---|
+| **Windsor.ai YouTube** | Installed and connected | YouTube connector account `220317` | Primary live catalogue and video metadata read / write. Supports video details (title / description / tags / privacy as exposed by action schema), thumbnails, uploads, playlists and comment actions. |
+| **Metricool** | Installed and connected | Brand `9017699`; YouTube channel `UCHGQDGcefrKtPa1kgjX20xw`; timezone `Europe/Moscow` | Independent YouTube analytics, scheduled-content review, publishing-time research and supported post scheduling / review workflows. |
+| **Supermetrics Marketing Agent** | Available in plugin directory; not installed | No connected account verified | YouTube analytics source only if the creator chooses to install / connect it. Do not assume access. |
+| **vidIQ** | Installed, but explicitly excluded by creator | Do not use | Never call its tools, scores, recommendations or keyword estimates. |
+| **TubeBuddy** | No separate plugin surfaced in the directory searches | No connection verified | Do not invent or assume a TubeBuddy integration. |
+
+Ahrefs / OpenSEO are not part of the connected YouTube operations stack and are not installed. The creator's free-first preference remains in force; do not introduce paid SEO tools or services unless explicitly requested.
+
+### Windsor.ai YouTube actions present
+
+`get_connectors`, `get_fields`, `get_data`, `show_data_report`, `get_options`, plus write actions:
+`update_video_details`, `update_video_thumbnail`, `upload_video`, `add_video_to_playlist`, `remove_video_from_playlist`, `reply_to_comment`, `moderate_comment`, `delete_comment`.
+
+The connector does not expose Channel Keywords or Upload defaults read / write.
+
+### Metricool YouTube capabilities present
+
+`getBrandSettings`, `getAnalyticsAvailableMetrics`, `getAnalyticsDataByMetrics`, `getScheduledPosts`, `getBestTimeToPostByNetwork`, `createScheduledPost`, `createScheduledPostForReview`, `updateScheduledPost`, `sendScheduledPostForReview`, `getBrandTags`, `createBrandTags`, `getConnectionsUrl`.
+
+Metricool's YouTube metric catalog currently includes channel evolution, subscribers, video views, revenue, published video count, published-video and all-video views / watch minutes / average view duration / likes / comments / shares, traffic source, country and demographic metrics, and competitor / competitor-video metrics. Discover live metric IDs first; avoid deprecated fields.
+
+**Prompt for the next chat:** [N18.2 YouTube continuation prompt — all connected plugins except vidIQ](../prompts/2026-12-18-n18-2-youtube-continuation-no-vidiq.md).
+
 ## 6. Next steps
 
 1. Review and approve / revise the complete Showreel 2024 tag proposal before any write.
