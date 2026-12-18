@@ -177,7 +177,7 @@ Exact record: [N05 Shorts enrichment batch](changes/2026-12-18-n05-shorts-enrich
 
 The full VoiceChanger version of `Get Hit Below` (`rXnb3Y-orC8`, 1,165 lifetime views at the current catalogue snapshot) contained a large unrelated tag block for VTuber channels and other vocal-synth works. A focused replacement tag set was submitted, limited to the actual track, performer, VoiceChanger method, project, creator and audiovisual technique. Title, description, lyrics, credits, category, visibility, playlists and thumbnail were not changed.
 
-The write action was accepted. The immediate read-back still returned a preceding tag-set value, so this correction is recorded as **write accepted, final read-back pending**, not fully verified. See [N06 tag cleanup](changes/2026-12-18-n06-get-hit-below-tags.md).
+The write action was accepted. A later filtered read returned the final 21-tag set, with unrelated VTuber references removed. **N06 is read-back verified.** See [N06 tag cleanup](changes/2026-12-18-n06-get-hit-below-tags.md).
 
 ## Next substantive video pass
 
@@ -186,3 +186,17 @@ Prioritize videos where a concrete metadata issue is visible in the source:
 2. Review remaining high-view Shorts with placeholder descriptions or irrelevant keyword sets.
 3. Audit playlist pathways and native Shorts Related video settings in Studio.
 4. Keep thumbnails and cover artworks creator-owned; no generated or modified covers in this work.
+
+
+## 13. N07 — real TETSTER description polish
+
+Video: `_fpZ53gjZJ0` — `ｒｅａｌ　ＴＥＴＳＴＥＲ` (25 seconds; 1,816 lifetime views at the catalogue snapshot).
+
+The original description was a raw credit list. It is now a short English description while preserving the stylized title and the original credits:
+- Starring: Ilya Minin (Eli) as Kasane Teto (重音テト)
+- Camera: artbasil
+- Music: “銀河に紡ぐラブレター～” by えぬぃ
+
+The metadata write was accepted and read back. Only the description changed; title, tags, category, visibility, playlist, captions and thumbnail were preserved.
+
+Exact record: [N07 real TETSTER description polish](changes/2026-12-18-n07-real-tetster-description.md).
