@@ -108,9 +108,28 @@ Recommended homepage sequence:
 
 This is a proposed editorial order, not a statement that the channel homepage has been changed. No channel-section read/write method is available in the connected integration, so homepage placement must be applied in YouTube Studio.
 
+## 5. October 2026 vocal-synth Shorts — N01 applied and verified
+
+On 2026-12-18, the creator approved and the channel applied title and description updates to:
+
+- `2hTLy8KKLQE` — 落ちる feat. 茜音イーライ・暁. Direct destination: `T50f0zznDXk`.
+- `cigN6qriaNU` — まだ笑える feat. 友人RE. Direct destination: `Zu42BeA9NsE`.
+
+Both writes succeeded and were read back from YouTube. Only title and description were changed. Tags, category, visibility, publication dates, playlists, captions and thumbnails were preserved. The creator confirmed that the Shorts are promotional excerpts from the full releases, that `#歌詞動画` is appropriate to まだ笑える, and that the Official Video wording was inherited from the parent titles.
+
+The exact before/after record is in [October vocal-synth Shorts metadata batch 04](changes/2026-12-18-october-vocal-synth-shorts-batch.md).
+
+## 6. N02 — legacy empty-description videos: creator worksheet prepared
+
+The live YouTube catalogue was rechecked on 2026-12-18. Eight videos remain public with empty descriptions. Instead of writing speculative copy, a structured creator worksheet has been added: [Empty-description context worksheet](2026-12-18-empty-description-context-worksheet.md).
+
+The worksheet includes the live metadata snapshot, relevant source/archive clues, uncertain relationships, and fill-in tables for the creator's factual notes. No N02 YouTube fields were changed. Continue only after the creator supplies enough context to establish the actual content, correct project relationships and credits.
+
 ## Next sequence
 
-1. Inspect actual caption tracks and prepare corrected Japanese / English timed files for the three full songs.
-2. Add or improve descriptions for the eight older videos with empty descriptions, beginning with the highest-view items after watching them and confirming credits.
-3. Audit the 19 legacy destination references individually; preserve historical artist identities and credits.
-4. Apply the proposed homepage section order in YouTube Studio and verify the six native Shorts Related video links.
+1. Complete the creator-input tables in the [N02 empty-description worksheet](2026-12-18-empty-description-context-worksheet.md) over subsequent review turns; then prepare an evidence-based description batch and request approval before publishing.
+2. Inspect actual caption tracks and prepare corrected Japanese / English timed files for the three full songs. The current connector exposes only a caption-availability flag, not track content or provenance.
+3. Audit the 19 legacy destination references individually; preserve historically valid artist identities and credits.
+4. Apply the proposed homepage section order in YouTube Studio and manually verify the six native Shorts Related video assignments.
+
+No thumbnail or cover work is part of these upgrades.
