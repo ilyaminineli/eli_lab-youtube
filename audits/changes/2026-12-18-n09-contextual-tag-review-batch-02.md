@@ -187,3 +187,32 @@ All eight proposals await creator approval. Since tag updates replace the entire
 - Live query returned all eight IDs as public.
 - Exact current tag sequences in this log matched the live `video_tags` values before the proposal was prepared.
 - No YouTube write actions were issued; no YouTube write quota was spent.
+
+## Execution update — creator-approved replacements submitted
+
+**Approval:** The creator approved all eight exact replacements in batch 02 on 2026-12-18.
+
+**Pre-write validation:** A fresh baseline read was compared with every full current list in this log. All eight records were public; all eight live tag sequences matched the logged baselines exactly; each proposed difference matched the single duplicate / placeholder removal documented above. No unrelated fields were set.
+
+**Write calls:** All eight YouTube update actions returned success messages on account `220317`:
+- `ZmDWPp12Pak` — 39 → 38 intended tags.
+- `LqmzfxUYRPI` — 38 → 37 intended tags.
+- `cK57_pyetCY` — 38 → 37 intended tags.
+- `yrhaxUmj_3A` — 38 → 37 intended tags.
+- `25iX75ntROo` — 32 → 30 intended tags.
+- `mGKYctn7TOo` — 26 → 25 intended tags.
+- `O0JdFj6ZYUQ` — 25 → 24 intended tags.
+- `XKdVkUc8q80` — 37 → 36 intended tags.
+
+**Read-back limitation:** The immediate post-write read returned all eight old lists, with the original duplicate / placeholder terms still present and no other differences. The connector reported a cache age of 23 seconds. This result cannot establish the actual post-write YouTube state. The eight updates are therefore **submitted successfully but not read-back verified**.
+
+Do not replay any of these successful update calls. Verify after the connector cache refreshes or through YouTube Studio / another genuinely live source.
+
+## Verification and action status
+
+- Pre-write exact baseline matched for 8/8 approved records.
+- All 8 update actions returned success.
+- Immediate read-back still returned the pre-write tag lists for 8/8; connector cache age was 23 seconds.
+- Post-write verification remains open. No success is claimed from the update response alone.
+- No titles, descriptions, categories, playlists, privacy settings, captions or artwork were changed.
+- No further write calls should be issued for these eight IDs unless a genuinely fresh read proves a previous update did not take effect.
