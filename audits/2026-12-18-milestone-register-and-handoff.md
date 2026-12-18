@@ -7,6 +7,14 @@
 **Connected YouTube account reference:** `220317`  
 **Status authority:** this document supersedes older “pending” wording in earlier chronological roadmap sections where a later batch log or current read-back confirms completion.
 
+## Project purpose — why this work exists
+
+ELI LAB is an artist-led, multidisciplinary practice and a living archive, not a single-genre SEO channel. This work exists to help people find the piece they came for and then discover honest connections across works, versions, projects, collaborators, places, techniques, languages and periods of the practice.
+
+Discoverability and growth are useful only insofar as they bring the right audience to the actual work. They must not flatten the practice into one genre, replace its language with generic SEO copy, or erase its historical record. Treat metadata and playlists as a navigable index into the art—not as the art itself.
+
+Preserve canonical titles, aliases, source-language forms, credits, dates, provenance, archive identifiers, genuine influences, deliberate poetic / abstract language, fictional lore and unfinished states. Do not invent missing context. The creator owns artistic judgement, visual identity and all cover / thumbnail artwork; this workspace supports research, editing, metadata, navigation and measurement around that work.
+
 ## 1. Working rules
 
 This is an artist-led archive and channel, not a single-genre SEO project. Metadata should make each work easier to identify without flattening its artistic identity.
@@ -186,29 +194,29 @@ These are the next work packages, **not completed edits**. Do not turn review qu
 
 ### N09 — contextual tag relevance audit
 
-**Status:** metadata-level review completed for all 47 public videos in the baseline 25+ tag queue. Batch 01's two duplicate-only updates are applied and read-back verified. Batch 02's eight creator-approved updates were submitted successfully but remain unverified because the connector returns cached pre-write values. Batch 03 contains three exact tag proposals awaiting creator approval; no batch 03 writes have been issued. Media / archive-dependent checks remain open for uncertain candidates.
+**Status:** complete at metadata level; all 13 approved tag updates are applied and read-back verified. All 47 public videos in the baseline 25+ tag queue were reviewed individually. The work remains an accurate-discovery audit, not an exercise in reducing every tag count.
 
-N09 is a relevance and discoverability audit, not a target-count reduction exercise.
+- **Batch 01:** 2/2 duplicate-only changes verified.
+- **Batch 02:** 8/8 duplicate / placeholder-only replacements verified as exact full-list matches. [Execution log](changes/2026-12-18-n09-contextual-tag-review-batch-02.md).
+- **Batch 03:** 3/3 contextual cleanup replacements verified as exact full-list matches. [Execution log](changes/2026-12-18-n09-contextual-tag-review-batch-03.md).
+- **Total:** 13/13 approved writes verified. No write was replayed merely to test the connector.
 
-- **Batch 01:** nine priority records reviewed; two duplicate-only updates verified; seven content-dependent records held for actual media / archive inspection. [Execution log](changes/2026-12-18-n09-contextual-tag-review-batch-01.md).
-- **Batch 02:** eight records reviewed; all eight exact duplicate / placeholder-only changes approved and submitted successfully; the immediate read returned cached old values for all eight. Do not replay the write calls. Verify through a genuinely fresh connector read or YouTube Studio. [Execution log and full lists](changes/2026-12-18-n09-contextual-tag-review-batch-02.md).
-- **Batch 03:** final 30 records reviewed at metadata level. Three exact proposals await creator approval: `_9U7qgEkcpA` (remove only `long`), `5YdNlRgHuuk` (remove only `cutting-edge art` and `innovative video art`), and `B610CDVHkJY` (remove the repetitive generic tag block while preserving concrete meme / cat / CGI / friendship terms). Complete current and replacement lists and 30-record triage are in [N09 contextual tag review — batch 03](changes/2026-12-18-n09-contextual-tag-review-batch-03.md).
+All other candidates were retained where metadata alone could not prove irrelevance. ASMR / sound-hardware terms, archival influences, cultural references, Japanese folklore, queer-culture references, historical aliases and collaborators must not be pruned without inspecting the actual work or reliable source context. Those open contextual questions are carried into N13 / future media review, not treated as N09 failures.
 
-The remaining candidates largely have strong specific metadata: bilingual places and field-recording sites, UTAU / voicebank and artist credits, named Japanese folklore concepts, Interslavic language, fictional mockumentary vocabulary, named collaborators and exact film / animation formats. Preserve these rather than pruning them for tag-count optics.
-
-Media-dependent review remains open for ASMR / production terms on older ELIAS ADAMS works, possible archival influences in `nature (2019)`, cultural / film references in `Doshirak Thief 2`, `Fight With Demon` and `Found Tape`, and the earlier held candidates. Do not guess.
-
-For remaining work, use the exact title / description / transcript / actual content as the evidence base. Keep canonical names, historical credits, collaborators, archive identifiers, proper multilingual variants and genuine influences. Every complete replacement requires creator approval, then one update, full-list read-back and a change log. No approved write should be replayed merely to test it.
-
-
-
-**Batch 03 execution:** all three exact replacements were explicitly approved and submitted on 2026-12-18 after exact live-baseline validation (3/3). Connector read-back exact full-list verification: 0/3. The remaining 3 are still unverified; do not replay any submitted update. [Execution log](changes/2026-12-18-n09-contextual-tag-review-batch-03.md).
+N09 follows the project purpose: help viewers find the actual work while preserving its artistic and historical identity. It does not optimize for fewer tags, generic search phrases or a uniform channel genre.
 
 ### N10 — playlist coverage and archive navigation
 
-**Status:** queued.
+**Status:** active; 55 public videos without playlist membership reviewed at metadata level. The first tranche is documented as an exact 21-add proposal across 11 videos; creator approval is required before any playlist writes. No N10 playlist writes have been issued.
 
-Review the 55 public videos without detected playlist memberships. Add only where an existing playlist is a genuine fit. Prefer the current established categories; do not create new playlists merely to eliminate the count. Keep Shorts / full versions together only when the work relationship is confirmed. Re-read playlist memberships before every playlist write.
+Live baseline: 119 unique public videos, 237 connector rows, 55 videos with no playlist membership, 13 existing playlists. The 237 rows include repeated videos across playlist memberships; all counts are deduplicated by video ID. The current playlists are retained as the archive's existing editorial vocabulary. No new playlist is proposed.
+
+- **Batch 01 proposal:** 11 videos / 21 adds. Three Shorts with confirmed full-version companions mirror the companion's existing thematic playlists, in addition to Shorts / Micro Works. Other placements are limited to clear existing fits. See [N10 playlist coverage review](changes/2026-12-18-n10-playlist-coverage-review.md).
+- **Follow-up:** 28 additional records have plausible existing-playlist fits but are deferred for a separate exact proposal / review.
+- **Hold:** 16 records remain unplaced pending stronger content, provenance or format context.
+- Do not treat the remaining unplaced count as a defect or a target that must reach zero. A playlist membership should be meaningful to a viewer.
+
+Every playlist add costs 50 units of the connected YouTube API quota. The proposed 21 adds therefore represent 1,050 quota units and must be approved as an exact batch. Before each write, re-read the exact video's current memberships; after approval, submit once and verify the resulting membership. No playlist is to be added just because a neighbouring video has one.
 
 ### N11 — native Shorts Related video settings
 
