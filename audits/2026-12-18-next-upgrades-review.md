@@ -200,3 +200,30 @@ The original description was a raw credit list. It is now a short English descri
 The metadata write was accepted and read back. Only the description changed; title, tags, category, visibility, playlist, captions and thumbnail were preserved.
 
 Exact record: [N07 real TETSTER description polish](changes/2026-12-18-n07-real-tetster-description.md).
+
+
+## 14. Full-channel editorial and metadata audit — 2026-12-18
+
+The creator supplied an editorial rubric for removing generic / inflated / repetitive wording while preserving authorial voice, intentional fiction, factual limits and project terminology. The audit was applied to all 202 indexed YouTube records, not only higher-view public uploads: 119 public, 44 unlisted and 39 private. It also reviewed 321 playlist-membership rows.
+
+A limited batch of 14 public records was corrected and read back:
+- two Shorts now distinguish themselves from their same-titled full videos;
+- the `二十歳` Short now links to its confirmed full work;
+- two generic Short launch descriptions were replaced with literal descriptions;
+- Dymohod, Industrial Sanitation, Story of One Temptation and W descriptions were tightened;
+- Dymohod, Micen / Breakfast, DVAR and Khlopko's Uprising tag lists were narrowed to the documented subject;
+- repeated text in the Agonal Machines Short and a generic subscribe banner in Lupen were removed.
+
+**Final catalogue facts:** no public video has an empty description; 12 public descriptions are under 100 characters; 55 public videos are not in a playlist; 47 public records have 25+ tags; 11 short uploads have no explicit full-video URL; 31 descriptions match at least one phrase-level warning pattern. These are review queues, not automatic defects. No public exact-title collision remains; two exact duplicate-title groups remain in unlisted / private archive material (Happy New Year versions and 4 July 2022 clips).
+
+The 17 remaining public records with Cyrillic contain canonical work / artist / track names, release codes or Russian source terms paired with English. No untranslated Russian narrative paragraph was identified. The phrase matches are heuristic signals only; intentional lyric, lore, first-person and poetic text was preserved.
+
+Full scope, flagged record lists, before / after examples, preserved language, unresolved companion relationships and verification are in [the full-channel editorial audit](2026-12-18-full-catalogue-editorial-audit.md).
+
+### Next sequence
+
+1. Review the 47 public tag-heavy records individually, prioritizing clearly unrelated keyword blocks.
+2. Check the 55 public videos without playlist placements, starting with higher-view works, and only place them where an existing category clearly fits.
+3. Inspect the 11 short uploads without full-video URLs; add links only where the matching full work is confirmed.
+4. Resolve the Sergaj pair and inspect the media behind remaining sparse descriptions.
+5. Inspect actual caption tracks and the Depeche Mode restriction in Studio.
