@@ -30,6 +30,8 @@ The best next work is not a blanket rewrite. Prioritize clear factual correction
 
 ### P1 — missing description / weak content context
 
+**Execution note:** On 2026-12-18, metadata was applied to `f6sq_xcMmpQ` and `sVuzaGUlmkY`. See [the next Shorts metadata batch](changes/2026-12-18-next-shorts-metadata-batch.md). The original source-work identity for `f6sq_xcMmpQ` remains only partially known; no companion link was added.
+
 **`Is this the real love?` — `f6sq_xcMmpQ`**
 - 1,380 views, 18 seconds.
 - No description returned.
@@ -45,6 +47,8 @@ The best next work is not a blanket rewrite. Prioritize clear factual correction
 **Recommendation:** move hashtags out of the title; add a short description identifying the birthday work, the music / visuals and credits once verified. Use a few relevant tags, not a generic catalogue-wide set.
 
 ### P1 — Short-to-full-video pathway
+
+**Execution note:** On 2026-12-18, both Yubikiri Shorts were updated with separate Japanese-first / English-first titles and direct links to the full version `8JsnPTdw2Gk`. See [the next Shorts metadata batch](changes/2026-12-18-next-shorts-metadata-batch.md).
 
 **`くらやみのまちかどで feat. SPIDER` Short — `RsLUl5OTRu8`**
 - 1,138 views, 10 seconds.
