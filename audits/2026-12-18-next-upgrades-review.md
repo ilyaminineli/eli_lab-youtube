@@ -1,0 +1,116 @@
+# Next upgrades review — 2026-12-18
+
+Channel: ELI LAB / @elilab  
+Branch: `main`  
+Scope: playlists, caption availability, legacy metadata and channel navigation.  
+Cover / thumbnail work remains creator-owned and out of scope.
+
+## 1. Shorts playlist organization — applied and verified
+
+The six Shorts were first matched to the thematic playlist memberships of their corresponding full videos. All 17 thematic placements succeeded. Each Short was also added to the existing `Shorts / Micro Works` playlist. Read-back verification confirmed every placement.
+
+| Short | Companion full video | Verified playlists |
+|---|---|---|
+| `J6QFkuIf070` — さよならもなく (Japanese-first) | `rVqvWdMbQkU` | Shorts / Micro Works; CGI / 3D / Computer Art; Video Art / Experimental Film; Music / UTAU / Vocal Synth |
+| `5KgM4310Gp8` — Without Farewell (English-first) | `rVqvWdMbQkU` | Shorts / Micro Works; CGI / 3D / Computer Art; Video Art / Experimental Film; Music / UTAU / Vocal Synth |
+| `CLRwBV_G_l8` — 指切りげんまん (Japanese-first) | `8JsnPTdw2Gk` | Shorts / Micro Works; Playground Rituals; Japanese Folklore; Music / UTAU / Vocal Synth |
+| `035UFa0JQvI` — Yubikiri Genman (English-first) | `8JsnPTdw2Gk` | Shorts / Micro Works; Playground Rituals; Japanese Folklore; Music / UTAU / Vocal Synth |
+| `RsLUl5OTRu8` — くらやみのまちかどで | `yKywhBjlUKI` | Shorts / Micro Works; Video Art / Experimental Film; Music / UTAU / Vocal Synth |
+| `4VDlmj1DYJo` — しあわせがこわい | `K9z59T5WcG0` | Shorts / Micro Works; Sketches / Experiments; Video Art / Experimental Film; Music / UTAU / Vocal Synth |
+
+The new memberships mirror the existing thematic grouping of each full work; they do not add each Short to unrelated playlists.
+
+Native YouTube Shorts “Related video” assignments remain a separate Studio-only step. The connected integration cannot read or write that property. Recommended destinations remain recorded in [the Shorts navigation review](2026-12-18-shorts-navigation-review.md). Verify those six assignments manually in YouTube Studio → Content → Short → Related video. YouTube requires advanced feature access and a public or unlisted destination: https://support.google.com/youtube/answer/14075157
+
+## 2. Captions and localization — availability checked, content not yet audited
+
+The connected YouTube data reports a caption-availability flag, but does not expose track language, caption text, timestamps, or the distinction between manually uploaded and automatically generated tracks.
+
+| Work | Full video | Full-video caption flag | Companion Short | Short caption flag |
+|---|---|---:|---|---:|
+| Yubikiri Genman | `8JsnPTdw2Gk` | available | `CLRwBV_G_l8`, `035UFa0JQvI` | not available |
+| SPIDER — くらやみのまちかどで | `yKywhBjlUKI` | available | `RsLUl5OTRu8` | not available |
+| しあわせがこわい | `K9z59T5WcG0` | available | `4VDlmj1DYJo` | not available |
+
+“Available” means only that the connector returned `video_has_captions=true`. It does not prove that a Japanese lyric track is published or accurate, nor that English subtitles exist.
+
+**Required next check in YouTube Studio:** open Subtitles for each full video, record the published track languages and whether each is automatic or manual, download the source caption file, then compare Japanese lyrics line-by-line against the approved lyric source. Check the English translation separately for meaning, register and singable phrasing. Do not overwrite a published track until a corrected replacement has been reviewed.
+
+For the six Shorts, determine whether the on-screen / sung lyric content warrants captions. Where useful, prepare timed Japanese and English caption files rather than assuming that the full video’s tracks carry over.
+
+YouTube Studio supports adding a language and uploading a timed subtitle file or supplying transcript text for auto-sync; existing tracks can be edited and downloaded in Studio. Official guides:
+- https://support.google.com/youtube/answer/2734796
+- https://support.google.com/youtube/answer/2734705
+
+The YouTube Data API exposes caption list, download, insert and update methods, but the current connected tool surface does not expose these operations or the actual tracks:
+- https://developers.google.com/youtube/data/reference/rest/v3/captions
+- https://developers.google.com/youtube/data/guides/implementation/captions
+
+## 3. Older catalogue — read-only audit plus two applied repairs
+
+Read-only scan covered **91 unique public videos published before 2026**.
+
+Initial rule-based flags (overlapping categories):
+- 8 videos have no description.
+- 19 descriptions contain one of the legacy social / service destinations checked by the audit. These destinations need individual verification; do not blindly replace every occurrence.
+- 27 videos mention the historical ELIAS ADAMS alias in their description or tags. Many mentions are period-correct artist credits and should be preserved where historically accurate.
+- No remaining literal placeholder link was found after the Minin-Serval repair.
+
+The eight missing descriptions, ranked by current view count at audit time:
+
+| Video ID | Title | Views |
+|---|---|---:|
+| `a-ml9PY4dRg` | Never meme #meme #mushorts | 833 |
+| `SzK9wA1_RqU` | 4 июля 2022 г. | 362 |
+| `xpfjvoySHk8` | sergaj #meme #mushorts | 233 |
+| `6I0punPLvZE` | Убить Нози | 188 |
+| `oNOWJwHAuuo` | elias adams - coryx tetraque | 165 |
+| `5Zc2ybLKIzE` | Bored of #contemporaryart | 74 |
+| `JchqmZXJ6vQ` | Баронъ — Experimental Film / Digital Folklore | 48 |
+| `wPzSisEuKkY` | Depeche Mode cover | 19 |
+
+The view counts are a prioritization snapshot, not a performance evaluation. Before drafting descriptions for these videos, inspect the actual content and preserve the original collaborators, source works and context.
+
+### Applied repair A — Geztålt / Minin-Serval
+
+Video: https://www.youtube.com/watch?v=ivePQpesR0w
+
+- Replaced the placeholder `[Link]` / `[Link to your channel / music playlist]` section with working links to the existing Geztålt and Video Art playlists.
+- Rewrote the introductory copy to identify the work as an early audiovisual experiment with video synthesizers and generative moving images.
+- Preserved the supplied Russian lyrics and the creator credit for music, visuals and sound design.
+- Replaced noisy tags with a focused list. Tag read-back was separately verified after the first metadata update had not changed the tags.
+
+### Applied repair B — Agonal Machines short recap
+
+Video: https://www.youtube.com/watch?v=YavJ8I_g74I
+
+- Preserved the documented date, venue, timestamps, performer / work labels, camera, visuals and sound credit.
+- Removed the obsolete `vk.com/eliasadams` footer.
+- Added a link to the longer documentation of the same evening: https://www.youtube.com/watch?v=HSd6hCtQogI
+- Added a link to the existing Performance / Installation playlist.
+- Added the Short recap to Performance / Installation. Membership and metadata were read back successfully.
+
+## 4. Channel navigation — proposed structure, not yet applied to the channel homepage
+
+The existing playlist inventory already contains the main editorial categories: Music / UTAU / Vocal Synth; Video Art / Experimental Film; CGI / 3D / Computer Art; Sound Art / Experimental Audio; Performance / Installation; Selected Works; Japan / Field Recordings / Rituals; Playground Rituals; Japanese Folklore; Geztålt; ELIAS ADAMS Archive; Shorts / Micro Works; Sketches / Experiments.
+
+Recommended homepage sequence:
+
+1. **Featured / start here** — one current representative work that communicates ELI LAB's audiovisual practice.
+2. **Original music and vocal synthesis** — Music / UTAU / Vocal Synth; make the Yubikiri, SPIDER, Eugene and Chis-A works easy to enter.
+3. **Shorts / Micro Works** — now includes the six Shorts in this batch; descriptions and native Related video links should lead onward to their full works.
+4. **Experimental films and video art** — Video Art / Experimental Film.
+5. **CGI, 3D and computer art** — CGI / 3D / Computer Art.
+6. **Sound art and experimental audio** — Sound Art / Experimental Audio.
+7. **Performance and installation** — Performance / Installation.
+8. **Voicebank and UTAU projects** — currently discoverable through Music / UTAU / Vocal Synth; consider a dedicated voicebank-project playlist only if the catalogue has enough distinct demos, configuration material and downloadable / project links to justify a separate destination.
+9. **Selected works / project archives** — Selected Works, Geztålt and ELIAS ADAMS Archive as deeper archive routes rather than the first things shown to new visitors.
+
+This is a proposed editorial order, not a statement that the channel homepage has been changed. No channel-section read/write method is available in the connected integration, so homepage placement must be applied in YouTube Studio.
+
+## Next sequence
+
+1. Inspect actual caption tracks and prepare corrected Japanese / English timed files for the three full songs.
+2. Add or improve descriptions for the eight older videos with empty descriptions, beginning with the highest-view items after watching them and confirming credits.
+3. Audit the 19 legacy destination references individually; preserve historical artist identities and credits.
+4. Apply the proposed homepage section order in YouTube Studio and verify the six native Shorts Related video links.
