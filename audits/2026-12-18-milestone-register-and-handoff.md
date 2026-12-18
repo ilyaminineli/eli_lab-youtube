@@ -436,3 +436,14 @@ The next chat should begin by reading this register, [N17 recent-upload SEO revi
 - Only `tags` was supplied to the write action. Titles, descriptions, categories, privacy states, playlists, schedule and thumbnails were not changed. Total quota cost: 150 units (50 per write).
 - Detailed exact lists, pre-write timestamps, write results and read-back timestamps: [N18.2 media tag replacements execution log](audits/changes/2026-12-18-n18-2-media-tag-replacements-execution.md). The media review log and catalogue audit now mark these three cases complete.
 - **N18.2 media-dependent tag cases: complete. N17.1 remains open** for the first-party Studio Trends screenshots / transcribed cards. Continue to exclude vidIQ.
+
+
+## Latest priority checkpoint — N17.1 public evidence refreshed, Studio gate remains open
+
+- N18.2's three media-dependent tag replacements remain complete and verified (W 24/24, Trurly Fierndship 8/8, Triple Baka 17/17); do not replay or modify these writes.
+- N17.1 current target metadata was re-read at `2026-12-18T18:44:21`: Ain't No Sunshine / Kasane Teto remains 19 tags / 326 lifetime views, The Mountain Remembers 33 tags / 183 views, ZABIVER CITY 26 tags / 25 views. All remain public with titles / descriptions / categories unchanged.
+- A 30-day per-video traffic-source check for `2026-11-19`–`2026-12-18` returned 1 YouTube Search view for the Teto cover, no Search row for The Mountain Remembers, and no named source row for ZABIVER CITY. The sample is too small for causality or tag attribution.
+- Fresh public corroboration: Teto topic activity is visible, but the exact Bill Withers cover phrase is highly competitive; Mount Fuji topic results skew to travel / climbing and recent Aokigahara results skew to haunted-forest exploration; no dependable YouTube-specific volume evidence was found for the Russian slang cluster. Full sources and cautions: [N17.1 public trend recheck](audits/changes/2026-12-18-n17-1-public-trend-recheck.md). Existing 19 / 33 / 26 tags remain unchanged.
+- **Remaining gate:** first-party YouTube Studio → Analytics → Trends screenshots / transcribed cards for the three query groups. Current Studio docs describe Top searches as audience-and-saves based over 28 days and Audience interest as qualitative, based on videos watched more than 1,000 times per week over 28 days. Availability can vary by country / language / device.
+- Direct Google Trends numerical charts, YouTube autocomplete / search endpoints and logged-in Studio cards were inaccessible in this session. Do not invent indices or substitute channel-wide Analytics traffic sources. N17.1 is not complete until the Studio evidence is reviewed.
+- No public metadata writes were made. Continue excluding vidIQ.
