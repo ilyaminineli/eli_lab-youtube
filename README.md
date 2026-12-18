@@ -99,3 +99,6 @@ See [EXP-001](experiments/2026/EXP-001-sayonara-mo-naku/README.md).
 | measuring | Change is live; data collection in progress |
 | concluded | Results reviewed and decision recorded      |
 | archived  | Experiment closed; retained for reference   |
+
+
+**Current priority — N17.1 Studio Trends validation:** public evidence was refreshed on 18 December 2026; the existing N17 tag sets (19 / 33 / 26) remain unchanged. The 30-day video-level Analytics sample is too small to infer tag performance. Teto topic activity remains visible, Mount Fuji / Aokigahara search results skew toward travel / horror intent, and no reliable current YouTube volume evidence was found for ZABIVER's Russian slang group. The remaining gate is first-party Studio → Analytics → Trends cards for the three query groups. See [N17.1 audit](audits/2026-12-18-n17-1-free-tag-demand-audit.md) and [public recheck](audits/changes/2026-12-18-n17-1-public-trend-recheck.md). N18.2 remains complete and must be preserved.
