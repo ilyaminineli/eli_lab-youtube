@@ -96,7 +96,11 @@ This removes generic genre / medium tags from the default template. The creator 
 
 The six completed video corrections are documented in `audits/changes/2026-12-18-n18-video-metadata-corrections.md`, `audits/changes/2026-12-18-n18-teto-only-metadata-corrections.md`, and `audits/changes/2026-12-18-n18-fukkireta-source-and-karaoke-metadata.md`. Fukkireta main (`yrhaxUmj_3A`) and karaoke (`cK57_pyetCY`) both have Miku / Triple Baka tags removed and now have source-song / producer tags for おちゃめ機能 / Ochame Kinou, Gojimaji-P / LamazeP; main description includes source credit and karaoke description retains the link. Final tag counts are 36 / 40 and both fresh reads contain no Miku / Triple Baka terms. Do not repeat successful writes. Any new video tag replacement still requires a complete exact list and approval.
 
-**Next N18 stage:** review non-Vocal-Synth catalogue families (experimental film, CGI, sound art, performance and archive / historical works). Preserve provenance and project-specific language; use live metadata reads and exact individually approved replacements.
+**N18.2 first pass:** removed erroneous space / concatenated channel-name tag variants (`ELI LAB`, `Eli Lab`, `Eli LAB`, `EliLab`) from 32 public videos, preserving `eli_lab`; all 32 were verified with a fresh non-aggregated read. See `audits/changes/2026-12-18-n18-channel-name-variant-cleanup.md`. Started the non-Vocal-Synth family audit: `audits/2026-12-18-n18-2-non-vocal-synth-catalogue-audit.md`.
+
+**Pending proposal:** Showreel 2024 (`kUCLW8sF78U`) has 8 tags including unsupported `controversial content`. A complete 20-tag replacement is proposed in the audit, but not applied; obtain creator approval first. Other review holds: `W` collage (`5YdNlRgHuuk`) for archive / collage context; `Trurly Fierndship` (`B610CDVHkJY`) for the `mushorts` term; `Triple Baka` (`MK1-yavSP3k`) for source / character / CGI taxonomy. The description explicitly mentions Teto, Miku and Neru, so do not apply Teto-only Miku removal to this distinct work.
+
+Continue N18.2 across experimental film, CGI, sound art, performance and archive / historical works. Preserve provenance and project-specific language; use fresh metadata reads and exact individually approved replacements.
 
 
 ### N10 — parked execution checkpoint
