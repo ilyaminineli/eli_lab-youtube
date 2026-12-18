@@ -257,3 +257,8 @@ Read `audits/2026-12-18-n17-youtube-action-summary.md`. Current live metadata / 
 - ZABIVER CITY: 26 tags; Film & Animation; ELIAS ADAMS Archive only; caption flag true. Preserve English-facing metadata and accurate Russian source vocabulary; do not benchmark / optimize for the Russian-speaking Vocaloid community. Verify English / Japanese subtitle tracks.
 
 Studio Analytics shows YouTube Search 40.5% of recent views and playlists 40% of watch time. This supports careful navigation but does not prove the value of a specific playlist addition. N10 Batch 02 remains parked. No YouTube write was made. N17.1 still needs per-query English / Japanese Trends cards. Preserve N18.2. Continue excluding vidIQ.
+
+
+## Latest N17 playlist action — Teto Video Art placement verified
+
+Creator approved adding `LhG2-rGY2eY` (Ain't No Sunshine / Kasane Teto) to `Video Art / Experimental Film`. The action succeeded and independent per-video read-back confirms the new membership alongside the original `Music / UTAU / Vocal Synth`. No other field / placement changed. Read `audits/changes/2026-12-18-n17-teto-video-art-playlist-add-execution.md`. Do not treat this as reactivation of N10 Batch 02. N17.1 remains open for Studio subtitle-track inspection and English / Japanese per-query Trends cards. Preserve N18.2. Continue excluding vidIQ.
