@@ -3,7 +3,7 @@
 **Date:** 2026-12-18  
 **Account:** YouTube `220317`  
 **Branch:** `main`  
-**Status:** eight exact proposals documented; creator approval required; no YouTube writes issued.
+**Status:** all eight creator-approved updates applied and read-back verified.
 
 ## Review principle
 
@@ -180,13 +180,13 @@ art, videoart, варвара кулешова, vladey, организация �
 
 ## Execution protocol
 
-All eight proposals await creator approval. Since tag updates replace the entire list, only after approval for the exact batch should the updates be applied. Then read back the complete lists and record the result. No video title, description, category, playlist, privacy, caption or artwork changes are included.
+The creator approved all eight exact replacements and they were submitted once. Full-list verification is recorded in the execution update and final read-back section below. No video title, description, category, playlist, privacy, caption or artwork changes were included.
 
 ## Baseline verification
 
 - Live query returned all eight IDs as public.
 - Exact current tag sequences in this log matched the live `video_tags` values before the proposal was prepared.
-- No YouTube write actions were issued; no YouTube write quota was spent.
+- At baseline-document creation, no YouTube write actions had yet been issued. The subsequent approved submissions and final read-back are recorded below.
 
 ## Execution update — creator-approved replacements submitted
 
@@ -216,3 +216,23 @@ Do not replay any of these successful update calls. Verify after the connector c
 - Post-write verification remains open. No success is claimed from the update response alone.
 - No titles, descriptions, categories, playlists, privacy settings, captions or artwork were changed.
 - No further write calls should be issued for these eight IDs unless a genuinely fresh read proves a previous update did not take effect.
+
+
+## Verification update — final read-back
+
+**Result:** all eight creator-approved batch 02 tag updates are now read-back verified.
+
+A subsequent YouTube catalogue read returned the exact approved replacement sets for all eight public videos. Each list was compared as a complete set, not only by count; there were no missing or additional terms.
+
+| Video ID | Verified tags |
+|---|---:|
+| `ZmDWPp12Pak` | 38 |
+| `LqmzfxUYRPI` | 37 |
+| `cK57_pyetCY` | 37 |
+| `yrhaxUmj_3A` | 37 |
+| `25iX75ntROo` | 30 |
+| `mGKYctn7TOo` | 25 |
+| `O0JdFj6ZYUQ` | 24 |
+| `XKdVkUc8q80` | 36 |
+
+**Final state:** 8/8 exact full-list matches; all eight remain public. The earlier immediate read was cached and has been superseded by this verification. No write calls were replayed.
