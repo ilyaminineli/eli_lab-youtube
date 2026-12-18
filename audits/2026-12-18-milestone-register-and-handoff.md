@@ -427,3 +427,12 @@ The next chat should begin by reading this register, [N17 recent-upload SEO revi
 - **Triple Baka:** stills show the Teto / Miku / Neru source imagery within the artist's separate 3D story; creator identifies the work as an ambient cover and music video of Lamaze-P's track. Exact 17-tag proposal adds the trio's English and Japanese names, `ambient cover`, `ambient music`, `Blender 4.4.3` and `Triple Baka`. Do not conflate the blue-haired story character with Miku, or add private contextual identities as public tags.
 - **No YouTube writes have been made.** All three complete replacement lists are pending explicit approval. Read [creator-supplied media review](../audits/changes/2026-12-18-n18-2-creator-supplied-media-review.md) for exact lists, reasoning and constraints. The Telegram posts linked by the creator could not be opened in the available browser session; the additional context is taken from the creator's direct explanation.
 - N17.1 remains open for first-party Studio Trends cards; this media review does not close it. vidIQ remains excluded.
+
+
+## Latest execution checkpoint — all three N18.2 media tag replacements complete
+
+- Creator-approved tags-only replacements for W `5YdNlRgHuuk`, Trurly Fierndship `B610CDVHkJY` and Triple Baka `MK1-yavSP3k` were each applied successfully.
+- Alternate independent per-video read-backs confirmed exact set equality and unique counts: **W 24/24**, **Trurly 8/8**, **Triple Baka 17/17**. Each initial read-back returned the pre-write cache; no successful action was replayed.
+- Only `tags` was supplied to the write action. Titles, descriptions, categories, privacy states, playlists, schedule and thumbnails were not changed. Total quota cost: 150 units (50 per write).
+- Detailed exact lists, pre-write timestamps, write results and read-back timestamps: [N18.2 media tag replacements execution log](audits/changes/2026-12-18-n18-2-media-tag-replacements-execution.md). The media review log and catalogue audit now mark these three cases complete.
+- **N18.2 media-dependent tag cases: complete. N17.1 remains open** for the first-party Studio Trends screenshots / transcribed cards. Continue to exclude vidIQ.
