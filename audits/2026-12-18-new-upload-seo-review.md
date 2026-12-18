@@ -4,7 +4,7 @@
 **Channel:** ELI LAB / @elilab  
 **Repository:** `ilyaminineli/eli_lab-youtube`  
 **Branch:** `main`  
-**Status:** initial N17 proposals approved and partially applied. The cover tag update and ZABIVER City opening-description update are read-back verified. Two longer tag replacements were rejected; shorter revised tag lists are awaiting renewed approval. See the execution record.
+**Status:** N17 Batch 01 is complete and all approved metadata edits are read-back verified. N17.1 — tag demand, trend and competition validation — is now the next research-only pass. No virality or ranking improvement is claimed until demand evidence is reviewed.
 
 ## Purpose and editorial rule
 
@@ -216,7 +216,7 @@ The glossary's culturally specific terms remain. The proposal narrows the repeat
 
 ## Approval and execution gate
 
-**Proposal only — no changes have been published.**
+**Historical gate — superseded:** the approved Batch 01 edits have now been published and read-back verified. For any new change, keep the approval sequence below.
 
 Before any approved metadata update:
 1. Re-read the exact current video record, privacy status, title, description and complete tag set.
@@ -261,7 +261,7 @@ Two longer complete tag replacements were rejected by YouTube with HTTP 400, "Th
 
 Do not replay those rejected requests. The old tag lists remain on both records. The likely issue is an effective tag-character validation boundary near 450 characters in this write path; the precise limit was not identified. Two shorter full replacement sets are proposed below and require renewed approval. They have not been applied.
 
-### Revised proposal — wpBQbRItMnc
+### Current verified tag list — wpBQbRItMnc (33 tags)
 
 **33 tags; 371 characters / 475 UTF-8 bytes.** This preserves the bilingual title and key place terms while removing redundant or secondary tags.
 
@@ -301,7 +301,7 @@ ELI LAB
 Japan field recordings
 ```
 
-### Revised proposal — jAOHy_f2_mw
+### Current verified tag list — jAOHy_f2_mw (26 tags)
 
 **26 tags; 433 characters / 438 UTF-8 bytes.** This keeps project, football-culture terminology, episode and film-intent terms while reducing generic overlap.
 
@@ -334,4 +334,48 @@ In Search of the Patch
 Russian absurdist short film
 ```
 
-Full before / after values, action responses and read-back evidence are in [N17 Batch 01 execution record](changes/2026-12-18-n17-recent-upload-seo-batch-01-execution.md). The revised tag proposals are awaiting renewed creator approval.
+Full before / after values, action responses and read-back evidence are in [N17 Batch 01 execution record](changes/2026-12-18-n17-recent-upload-seo-batch-01-execution.md). The revised tag lists were subsequently approved, applied and read-back verified. They are the current live lists; demand / trend validation is tracked in N17.1 below.
+
+
+## N17.1 — tag demand, trend and competitive validation
+
+**Status:** next active pass; research only. The three Batch 01 videos now have verified live tag sets, but these sets have not yet been tested against current search demand, trend direction or competitive difficulty. “Virality” cannot be guaranteed by a tag list. The aim is to find relevant phrases with genuine audience interest and plausible discoverability, without chasing unrelated spikes.
+
+### What to measure
+
+For each applied tag and a small number of relevant alternatives:
+
+1. **YouTube search interest:** exact phrase and sensible language variants. Record language, geography, source, access date and measurement window. Compare a recent 28–90 day window with a 12-month baseline where available.
+2. **Trend direction:** rising, stable, seasonal, declining or insufficient data. A large historical volume is not proof of current momentum.
+3. **Competition:** inspect the first 10 relevant YouTube results: channel size, recency, exact phrase placement in title / description, result quality, and whether the ELI LAB work genuinely satisfies the search intent.
+4. **Channel fit:** score relevance to the actual work separately from popularity. Preserve Japanese / English / Russian work names, proper names, voicebank names, collaborators, locations and provenance, even when search volume is low.
+5. **Observed channel evidence:** use YouTube Studio Search traffic and search queries where available. Combine with impressions, CTR, watch time and retention at the video level. Do not claim that a particular tag produced a particular view; YouTube does not expose per-tag attribution.
+
+### Decision categories
+
+- **Keep:** accurate identity, proper noun / spelling variant, or a phrase with demonstrable audience relevance.
+- **Test:** relevant phrase with promising demand and manageable competition, but incomplete evidence.
+- **Replace / remove:** misleading, off-topic, ambiguous or redundant phrase, or a low-fit term displaced by a demonstrably better one.
+
+Do not remove unique archival or identity terms only because their general search volume is modest. Do not add unrelated trending phrases. Do not call a keyword “viral” based solely on an SEO-tool score.
+
+### Recommended research stack — organic discovery only
+
+- **YouTube Studio → Analytics → Trends:** first-party audience-oriented discovery. Its Trends tab includes top searches based on the channel audience and saved searches over the last 28 days, breakout videos from similar creators and, for Shorts, content-gap queries. Availability varies by country, language and device.
+- **Google Trends → Search type: YouTube Search:** free comparison of relative interest over time and geography. This is an index, not absolute search volume.
+- **TubeBuddy browser extension → Keyword Explorer / Search Explorer:** the most directly relevant extension to test for per-query search estimates, relative demand, competition, related terms and competing video/tag inspection. TubeBuddy acknowledges that YouTube does not publish public keyword search volumes and that its monthly figures are estimates. Start with its free tier and confirm which functions are limited before paying.
+- **Do not use Ahrefs as the project's primary tool:** the creator reports that the integration does not work well for this use case. Paid advertising and campaign optimisation are outside this project's goal. Do not spend time on ad-oriented tools.
+
+### Research output
+
+For every term record: current tag; language / geography; source + date; demand estimate / relative interest; trend window and direction; competition; top-result observations; semantic fit; confidence; Keep / Test / Replace / Remove recommendation.
+
+Cross-check important findings with at least two sources. Label estimates clearly. Any suggested tag replacement must be presented as a complete list and receive separate creator approval before changing YouTube.
+
+References:
+- YouTube tag guidance: https://support.google.com/youtube/answer/146402
+- YouTube Studio Trends: https://support.google.com/youtube/answer/11962757
+- TubeBuddy Keyword Explorer: https://www.tubebuddy.com/tools/keyword-explorer/
+- TubeBuddy Search Explorer: https://www.tubebuddy.com/tools/search-explorer/
+- TubeBuddy search-volume methodology: https://tubebuddyhelp.zendesk.com/hc/en-us/articles/53959062030739-How-is-of-Searches-Per-Month-in-Keyword-Explorer-Calculated
+- Google Trends data interpretation: https://newsinitiative.withgoogle.com/resources/trainings/data-journalism/google-trends-understanding-the-data/
