@@ -4,7 +4,7 @@
 **Channel:** ELI LAB / @elilab  
 **Repository:** ilyaminineli/eli_lab-youtube  
 **Branch:** main  
-**Status:** proposed; awaiting creator approval. **No Batch 02 YouTube writes have been made.**
+**Status:** parked at creator direction; not in the active execution queue. **No Batch 02 YouTube writes have been made.**
 
 ## Editorial purpose
 
