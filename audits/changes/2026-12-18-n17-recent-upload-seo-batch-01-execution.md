@@ -1,0 +1,191 @@
+# N17 — Recent-upload SEO Batch 01 execution record
+
+**Date:** 2026-12-18  
+**Channel:** ELI LAB / @elilab  
+**Account:** connected YouTube account 220317  
+**Branch:** `main`  
+**Status:** partially applied. Two approved changes succeeded and were read-back verified. Two attempted tag replacements were rejected by YouTube; no replacement tags were applied to those records.
+
+## Approved scope
+
+The creator approved the exact three-record N17 proposal. No title, category, visibility, playlist, caption, thumbnail or artwork changes were authorized.
+
+## Execution summary
+
+| Video | Approved operation | Result | Read-back |
+|---|---|---|---|
+| `LhG2-rGY2eY` — Ain't No Sunshine / Kasane Teto | Replace full tag list with 19 approved tags | Accepted | Exact tag set read back; title, public status and category unchanged. |
+| `wpBQbRItMnc` — The Mountain Remembers | Replace full tag list with 40 approved tags | Rejected: HTTP 400, “The request metadata specifies invalid video keywords.” | Old 40-tag set remains; no change verified. |
+| `jAOHy_f2_mw` — ZABIVER CITY | Replace full tag list with 28 approved tags and replace only the first description sentence | Combined request rejected: HTTP 400, “The request metadata specifies invalid video keywords.” | No tag change applied. |
+| `jAOHy_f2_mw` — ZABIVER CITY | Apply the already-approved first-sentence description replacement independently | Accepted | Exact new opening read back. Title, tags, public status and category unchanged. |
+
+Four update requests were submitted. The action documentation states 50 quota units per update request (nominal 200 units across four requests); the connected interface does not expose a remaining-quota counter or separately report quota charging for rejected requests. Do not repeat any successful update.
+
+## 1. LhG2-rGY2eY — Ain't No Sunshine / Kasane Teto
+
+**Title:** unchanged  
+**Description:** unchanged  
+**Category:** Music, unchanged  
+**Privacy:** public, unchanged
+
+The approved replacement tag set was applied and then read back exactly.
+
+**Verified final tags (19; 331 characters including separators):**
+
+```text
+Ain't No Sunshine cover
+Bill Withers cover
+dark cover
+experimental arrangement
+ambient soul cover
+Experimental MV
+video art
+surreal animation
+liminal space aesthetic
+psychological horror music video
+found footage aesthetic
+conceptual video art
+Ilya Minin
+Ilya Minin Eli
+Eli Minin
+Kasane Teto
+重音テト
+Kasane Teto cover
+Aint No Sunshine
+```
+
+Read-back confirmed:
+- 19 tags and 331 characters.
+- Both `Kasane Teto` and `重音テト` are present.
+- `Kasane Teto cover` and `Aint No Sunshine` are present.
+- The title, description, category and public status remain unchanged.
+
+## 2. wpBQbRItMnc — 山は覚えている｜The Mountain Remembers
+
+**Title:** unchanged  
+**Description:** unchanged  
+**Category:** Music, unchanged  
+**Privacy:** public, unchanged
+
+The approved 40-tag replacement was rejected by YouTube with HTTP 400: `The request metadata specifies invalid video keywords.` No retry was made.
+
+Subsequent read-back still returns the prior 40 tags (443 characters), including `yama` and `shrine Japan`. The attempted replacement did not change the video.
+
+### Revised tag proposal — awaiting renewed approval
+
+The initial proposed 40-tag list was 461 characters and was rejected. The following shorter candidate retains the original title / place identity, principal English and Japanese place names, the actual medium, credited voicebanks and field-recording context. It deliberately removes several low-priority overlaps. It is **not approved or applied**.
+
+**Proposed complete 33-tag list (371 characters; UTF-8 encoded size 475 bytes):**
+
+```text
+山は覚えている
+The Mountain Remembers
+山は覚えている MV
+富士山
+Mount Fuji
+Fuji Five Lakes
+富士五湖
+青木ヶ原樹海
+Aokigahara
+西湖
+Lake Saiko
+河口湖
+Lake Kawaguchi
+本栖湖
+Lake Motosuko
+精進湖
+Lake Shojiko
+Japan
+Japanese experimental music
+experimental music
+ambient music
+audiovisual art
+experimental film
+UTAU
+Vocal Synth
+茜音イーライ
+Akane Iirai
+友人 Eugene
+Eugene UTAU
+Ilya Minin
+イリヤミニン
+ELI LAB
+Japan field recordings
+```
+
+## 3. jAOHy_f2_mw — ZABIVER CITY
+
+**Title:** unchanged  
+**Category:** Film & Animation, unchanged  
+**Privacy:** public, unchanged
+
+The combined description-and-tag request was rejected with HTTP 400: `The request metadata specifies invalid video keywords.` No retry was made.
+
+The already-approved description change was then applied independently by sending only the description field. A subsequent read-back confirmed the exact new opening sentence:
+
+Old:
+```text
+A drunk offnik wakes up and realizes that his most valuable possession is missing: his Stone Island patch.
+```
+
+New:
+```text
+ZABIVER CITY is an absurdist short film about an offnik who wakes up to find his Stone Island patch missing.
+```
+
+The rest of the description was preserved exactly. Read-back confirmed the old title, old tag set, public status and category remain unchanged.
+
+### Revised tag proposal — awaiting renewed approval
+
+The initial proposed 28-tag list was 463 characters and was rejected. The following shorter candidate removes additional broad overlap while retaining the project name, source terminology, cultural context, episode identity and film format. It is **not approved or applied**.
+
+**Proposed complete 26-tag list (433 characters; UTF-8 encoded size 438 bytes):**
+
+```text
+Zabiver City
+Zabiv
+zabiv culture
+offnik
+офник
+Russian football hooligan
+Russian hooligans
+Russian ultras
+football hooligan culture
+Stone Island patch
+Stone Island
+Russian slang
+Russian dark comedy
+absurdist comedy
+surreal short film
+Russian short film
+Moscow
+Moscow football culture
+hooligan comedy
+offnik culture
+zabiv film
+Russian street culture
+Ilya Minin
+Zabiver City Episode 1
+In Search of the Patch
+Russian absurdist short film
+```
+
+## Why the tag revisions need separate approval
+
+The connected action returned the same invalid-keywords error for both longer tag replacements. The rejected lists were 461 and 463 characters, while the existing accepted lists were 443 and 447 characters. This suggests a stricter effective limit around the 450-character range in this update path, though the precise validation rule was not identified from the error text alone.
+
+The revised candidates are below 450 characters and, for the Japanese-heavy Mountain list, below 500 UTF-8 bytes as well. Because they are different complete replacement lists from the creator-approved versions, they are presented for renewed approval and have not been applied.
+
+## No other changes
+
+- No titles were changed.
+- No other descriptions were changed.
+- No categories or visibility settings were changed.
+- No playlists were modified.
+- No captions or subtitle tracks were modified.
+- No thumbnails, covers or visual artwork were modified.
+- No rejected tag update was replayed.
+
+## Next step
+
+Request renewed approval only for the two revised complete tag lists above. If approved, re-read both exact current tag lists immediately before one write per video, apply only the revised tags, and verify the final full lists. No further changes to ZABIVER CITY's description are needed; its approved opening sentence is already read-back verified.
