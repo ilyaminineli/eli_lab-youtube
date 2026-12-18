@@ -481,3 +481,8 @@ The current live metadata and playlist memberships for the three N17 targets wer
 - Studio's recent channel report shows Search 40.5% of views and playlists 40.0% of watch time; this supports careful navigation, not an unmeasured bulk playlist write. N10 Batch 02 remains parked.
 
 No YouTube writes were made. Exact current state, reasoning and proposed one playlist addition are in [N17 YouTube action summary](audits/changes/2026-12-18-n17-youtube-action-summary.md). N17.1 remains open for English / Japanese per-query Studio Trends cards; N18.2 remains complete and preserved.
+
+
+## N17 YouTube action — approved Teto playlist cross-placement complete
+
+The creator approved one additional playlist placement for `LhG2-rGY2eY` (Ain't No Sunshine / Kasane Teto). The video was pre-read in its original `Music / UTAU / Vocal Synth` playlist; exact destination `Video Art / Experimental Film` was resolved separately. The add action succeeded, and an independent per-video read-back confirmed both memberships at `2026-12-18T19:40:46`. No existing placement was removed; no other YouTube metadata or artwork changed. See [execution log](changes/2026-12-18-n17-teto-video-art-playlist-add-execution.md). Quota cost: 50 units. This one-off approved action does not reactivate N10 Batch 02. N17.1's English / Japanese per-query Trends review and subtitle inspection remain open.
