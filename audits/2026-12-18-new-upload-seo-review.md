@@ -4,7 +4,7 @@
 **Channel:** ELI LAB / @elilab  
 **Repository:** `ilyaminineli/eli_lab-youtube`  
 **Branch:** `main`  
-**Status:** read-only review complete; exact metadata proposals prepared; awaiting creator approval. No YouTube metadata has been changed by N17.
+**Status:** initial N17 proposals approved and partially applied. The cover tag update and ZABIVER City opening-description update are read-back verified. Two longer tag replacements were rejected; shorter revised tag lists are awaiting renewed approval. See the execution record.
 
 ## Purpose and editorial rule
 
@@ -88,6 +88,8 @@ The four additions cover the named performer, Japanese search form, cover relati
 
 ### 2. 山は覚えている｜The Mountain Remembers
 
+**Execution note:** The initial 40-tag list (461 characters) was rejected by YouTube as invalid keywords and was not applied. The current 40-tag list remains unchanged. See the revised 33-tag proposal in the N17 execution section below; renewed approval is required.
+
 **Video:** `wpBQbRItMnc`  
 **Current title:** `山は覚えている｜The Mountain Remembers — Experimental MV | Ilya Minin (Eli)`  
 **Decision:** keep title and description unchanged.
@@ -144,6 +146,8 @@ Lake Shojiko
 The Japanese and English place names are intentionally retained as bilingual search paths, not treated as duplicate noise.
 
 ### 3. ZABIVER CITY — Episode 1
+
+**Execution note:** The initial 28-tag list (463 characters) was rejected as invalid keywords and was not applied. The approved description-opening change was applied separately and read-back verified. The existing tags remain unchanged. See the revised 26-tag proposal in the N17 execution section below; renewed approval is required.
 
 **Video:** `jAOHy_f2_mw`  
 **Current title:** `ZABIVER CITY — EP. 1: IN SEARCH OF THE PATCH. 2018`  
