@@ -417,3 +417,13 @@ The next chat should begin by reading this register, [N17 recent-upload SEO revi
 - W, Trurly Fierndship and Triple Baka remain held for actual media review. Request source videos / short excerpts or creator-exported stills with timestamps and production notes. Do not infer depiction or correct title / tag spellings from metadata alone.
 - N17.1's Studio Trends validation remains open: the logged-in Studio Trends cards are not exposed through Windsor.ai or Metricool. Obtain first-party screenshots / transcribed values for the query groups in the N17.1 audit. Do not treat channel-wide Analytics search terms as a substitute.
 - No titles, descriptions, tags, categories, privacy states, playlists or thumbnails were changed. All public write paths remain approval-gated; vidIQ remains excluded.
+
+
+## Newest checkpoint — creator-supplied media review, 18 December 2026
+
+- The creator supplied 12 stills (3 W, 2 Trurly Fierndship, 7 Triple Baka) and direct context. A new non-aggregated Windsor.ai read at `2026-12-18T18:35:00` confirmed exact current tag sets for all three public videos; cache age was empty.
+- **W:** archive material is used to create an associative montage. Exact 24-tag proposal preserves the existing 22 and adds `archival footage` and `Internet Archive`.
+- **Trurly Fierndship:** stills show the stylised cat model, identified by the creator as a caracal. Exact 8-tag proposal removes `mushorts` (interpreted as the misspelled term), retains `karacal` exactly, and preserves title spelling. Separate description hashtag `#frienship` is not changed.
+- **Triple Baka:** stills show the Teto / Miku / Neru source imagery within the artist's separate 3D story; creator identifies the work as an ambient cover and music video of Lamaze-P's track. Exact 17-tag proposal adds the trio's English and Japanese names, `ambient cover`, `ambient music`, `Blender 4.4.3` and `Triple Baka`. Do not conflate the blue-haired story character with Miku, or add private contextual identities as public tags.
+- **No YouTube writes have been made.** All three complete replacement lists are pending explicit approval. Read [creator-supplied media review](../audits/changes/2026-12-18-n18-2-creator-supplied-media-review.md) for exact lists, reasoning and constraints. The Telegram posts linked by the creator could not be opened in the available browser session; the additional context is taken from the creator's direct explanation.
+- N17.1 remains open for first-party Studio Trends cards; this media review does not close it. vidIQ remains excluded.
