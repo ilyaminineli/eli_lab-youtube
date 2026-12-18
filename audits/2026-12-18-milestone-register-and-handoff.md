@@ -207,7 +207,7 @@ N09 follows the project purpose: help viewers find the actual work while preserv
 
 ### N10 — playlist coverage and archive navigation
 
-**Status:** paused after Batch 01 complete and independently verified (21/21 exact additions across 11 public videos). Batch 02 exact proposal (40 additions across 27 videos) is parked at creator direction; no Batch 02 YouTube writes have been made. One candidate remains intentionally deferred pending direct media review. Current priority has moved to N17 recent-upload SEO.
+**Status:** paused after Batch 01 complete and independently verified (21/21 exact additions across 11 public videos). Batch 02 exact proposal (40 additions across 27 videos) is parked at creator direction; no Batch 02 YouTube writes have been made. One candidate remains intentionally deferred pending direct media review. Current priority has moved to N18 channel-keyword and video-tag architecture; N17.1's manual Studio Trends validation remains pending.
 
 Pre-write baseline: 119 unique public videos, 237 connector rows, 55 videos without playlist membership, and 13 existing playlists. All 11 Batch 01 videos were re-read immediately before writing; each remained public and all target memberships were absent.
 
@@ -315,6 +315,21 @@ The connected integration cannot read or write channel homepage sections. Apply 
 - Free-only stack: YouTube Studio Trends, YouTube autocomplete, Google Trends and manual YouTube results. No TubeBuddy, vidIQ, Ahrefs, paid subscriptions or ad tools.
 - Research only: any proposed tag replacement requires a complete exact creator-approved list before a YouTube write. The creator will approve future public metadata edits individually. Preserve human-authored subtitles / translations and creator-owned visual artwork.
 
+### N18 — channel keywords and video-tag architecture
+
+**Status:** N18.1 first-pass live metadata audit complete; current channel Keywords baseline and four individual fit checks require Studio / creator review. **No YouTube metadata changes have been made.**
+
+- Detailed report: [N18.1 channel keywords and Vocal Synth tag audit](2026-12-18-n18-channel-keywords-and-vocal-synth-tag-audit.md).
+- Live inventory: 202 classified records, 119 public. The N18.1 search identified 43 public Vocal Synth-related candidates across titles, descriptions and tags.
+- Existing public-tag families include `vocal synth` / `vocal synthesis` umbrella terms on 32 videos, UTAU-specific terms on 23, Vocaloid / Teto / Miku-related terms on 23, Synthesizer V on 6, VoiSona / Chis-A on 3, and Voice Changer on 3. The families overlap; they are not interchangeable.
+- Compared with the creator's supplied list: only `Vocaloid` (case-insensitive, 6 videos) and `初音ミク` (5 videos) already occur in current public tags among 66 distinct source terms. Do not add unrelated song / producer / meme tags just because they appear on competitor uploads.
+- Draft channel Keywords string: 403 characters, prioritizing ELI LAB / Ilya Minin aliases, experimental film, video art, audiovisual art, digital art, CGI, sound art, experimental music, UTAU, Vocaloid, Synthesizer V, VoiSona, field recordings, performance art, folklore and digital mythology.
+- **Baseline gate:** the Windsor.ai YouTube connector does not expose the current channel Keywords field or a channel-keyword write action. Capture the exact current value in YouTube Studio → Settings → Channel → Basic info before considering the draft. YouTube's Data API documents channel keywords as space-separated terms, quoted multi-word phrases, with a 500-character overall maximum.
+- **Media / spelling fit checks:** `DoYyGbaN1tE` is described as an original UTAU work but carries a `Vocaloid` tag; `oEGjDnbaNYk` is described as a Teto-only short but carries Miku / Vocaloid tags; `2fLbsIePb-U` uses `Kagarime Rin` in the description, credits and tag; `LqmzfxUYRPI` carries Teto / Miku-related tags with insufficient description context. Do not silently correct or remove these without checking the media or obtaining creator confirmation.
+- All public tag replacements still require exact complete-list proposals and individual creator approval. N18.1 was research and documentation only.
+
+**Next N18 step:** compare the Studio Keywords baseline to the 403-character candidate and resolve the four fit checks. Then prepare only the exact video-specific changes supported by the actual work. N17.1's first-party Studio Trends validation remains separately pending; this does not close or replace it.
+
 ## 6. Verification and handoff protocol
 
 For every new YouTube change:
@@ -329,4 +344,4 @@ For every new YouTube change:
 
 For analytics, call `get_fields` before `get_data`; use exact returned field IDs. Connector rows may repeat per playlist membership, so deduplicate by video ID for video-level counts while preserving playlist memberships separately.
 
-The next chat should begin by reading this register, [N17 recent-upload SEO review](2026-12-18-new-upload-seo-review.md), the full-catalogue editorial audit and the creator CSV snapshot. Continue **N17 — recent-upload SEO and metadata quality**. Do not re-run completed N01–N10 updates or resume parked N10 Batch 02 without a new instruction.
+The next chat should begin by reading this register, [N17 recent-upload SEO review](2026-12-18-new-upload-seo-review.md), the full-catalogue editorial audit and the creator CSV snapshot. Continue **N18 — channel keywords and video-tag architecture**. Keep N17.1's manual Studio Trends validation pending until it is completed. Do not re-run completed N01–N10 updates or resume parked N10 Batch 02 without a new instruction.
