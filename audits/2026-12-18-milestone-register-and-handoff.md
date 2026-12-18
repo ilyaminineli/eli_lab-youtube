@@ -513,3 +513,15 @@ The current channel title / About description was also read: `エリさん` and 
 - Channel title / About description read remains aligned with the English-facing multidisciplinary archive; no change recommended.
 - The creator will handle subtitle tracks and covers personally. Do not pursue caption or thumbnail changes in this task queue.
 - No public metadata / playlist write occurred in this pass. N18.2 and the approved Teto playlist addition remain preserved; N10 Batch 02 remains parked; vidIQ excluded.
+
+
+## 19 December 2026 — N17 Shorts companion navigation applied
+
+The creator explicitly approved the two exact one-line description additions from the 18 December companion-link recheck. Both writes are complete and independently read-back verified:
+
+- `_fpZ53gjZJ0` (`ｒｅａｌ　ＴＥＴＳＴＥＲ`) now links to full Teto Cooking Performance `73vCFQFnsBs` with `Full performance: https://www.youtube.com/watch?v=73vCFQFnsBs`.
+- `oEGjDnbaNYk` (`Kasane Teto – Teto? (Official Video)`) now links to `dMIQJYp796A` with `Full music video: https://www.youtube.com/watch?v=dMIQJYp796A`.
+
+Both descriptions were read immediately before the individual writes; only the description field was sent; independent reads confirmed the exact appended lines and preserved prior wording / credits. Total YouTube API quota cost: 100 units. Full record: [Shorts companion-link execution](changes/2026-12-19-shorts-companion-links-execution.md).
+
+Sergaj remains held pending creator confirmation of the relationship between the Short and longer upload. The Serval pair remains unlinked. The playlist-placement shortlist remains separately approval-gated and unchanged. Subtitle tracks and covers remain creator-handled. Preserve N18.2, the verified N17 Teto Video Art playlist cross-placement, and all earlier work; N10 Batch 02 remains parked. Continue excluding vidIQ.
