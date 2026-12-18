@@ -547,3 +547,25 @@ Next public-edit gate: creator must approve the exact legacy footer cleanup / ca
 A follow-up read of all 15 footer-bearing videos at `2026-12-18T23:43:15Z` found that **12 can have only the generic footer removed while retaining the preceding work / release text**, and 3 would be left with an empty description. Exact complete proposed descriptions for the 12 are in [legacy footer cleanup preview](changes/2026-12-19-legacy-footer-cleanup-preview.md). Held: `zmMRJ03uvOI` CAKELINK!, `kzXCImPNeTk` ASMR Nuggets and `LKpVG9MCpA8` DVAR Was Drawn. `WZVXwfq9-GM` is a separate social/contact-only case.
 
 The preview also records `xpfjvoySHk8` Comedy → Music as a category-only candidate, and `997vBAqNjm0` Comedy → Film & Animation as a medium-confidence question. All are approval-gated; no public edits have been made.
+
+
+## 19 December 2026 — legacy description footer cleanup applied
+
+The creator approved the exact 12 full description replacements in [legacy footer cleanup preview](changes/2026-12-19-legacy-footer-cleanup-preview.md). All 12 were applied as description-only writes and independently read-back verified. Each video was checked immediately before its individual write; its current pre-footer content was matched against the approved text; exact final description was compared after the write.
+
+- `ZmDWPp12Pak` — 1nsects
+- `Vs-0XkFOY_c` — PTICESS
+- `qn902QYS6ik` — 35
+- `GdSdsJz1VAc` — Micen — Breakfast
+- `_9U7qgEkcpA` — Idiopathic
+- `3oamvbU_wmE` — EYES SEQUE
+- `25iX75ntROo` — Muscarine 421N
+- `nWsUhtZun9g` — FRR
+- `RRhBiiKcAIE` — How to Prepare Mushrooms
+- `lq6aIPjuTcw` — Magnetic Demon — cclhxn1
+- `OJjkh9s5bpw` — Creative Search for ELIAS ADAMS
+- `155inL5YMjI` — HEHD
+
+Total cost: 600 YouTube API quota units. Exact pre-write / read-back timestamps and safeguards: [execution log](changes/2026-12-19-legacy-footer-cleanup-execution.md).
+
+Not changed: CAKELINK! `zmMRJ03uvOI`, ASMR Nuggets `kzXCImPNeTk` and DVAR Was Drawn `LKpVG9MCpA8` (removal would leave empty descriptions); separate social/contact case `WZVXwfq9-GM`; category candidates `xpfjvoySHk8` and `997vBAqNjm0`; all playlist suggestions. Only descriptions changed. Historical release / label / collaborator / source details were retained. Preserve earlier N17 / N18.2 work; N10 Batch 02 remains parked. The creator handles subtitles and covers. Continue excluding vidIQ.
