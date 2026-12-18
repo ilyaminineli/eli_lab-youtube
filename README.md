@@ -1,18 +1,38 @@
-# ELI LAB — YouTube Experiment Lab
+# ELI LAB — YouTube Content Lab
 
-A versioned research and experiment log for the ELI LAB YouTube channel.
+A versioned research and optimization workspace for the ELI LAB YouTube channel.
 
-This repository stores hypotheses, creative systems, metadata decisions, measurement snapshots, experiment outcomes, and reusable workflows. Every record distinguishes **proposed**, **approved**, **applied**, and **measured** states.
+This repository tracks video content, metadata, discoverability, channel navigation, analytics, audience behavior and controlled publishing experiments. **All cover artwork and thumbnail design are owned by the channel creator.** This workspace does not generate, edit or replace thumbnails.
+
+## Working split
+
+### Channel creator owns
+- All thumbnail / cover artwork and visual design decisions.
+- Final artistic judgement over how each work is presented visually.
+- Approval of public changes.
+
+### Assistant supports
+- Video and channel content audits.
+- Japanese / English title strategy and localization.
+- Descriptions, credits, links, hashtags and tags.
+- Video language, translated metadata and caption / subtitle review where supported.
+- Category, playlists, cards, end screens and channel homepage structure.
+- Content organization, series naming, archive structure and cross-linking.
+- Analytics, search terms, traffic sources, retention and subscriber conversion.
+- Experiment design, read-only measurement and documenting conclusions.
+- Applying explicitly approved public metadata / settings through connected integrations when the relevant write operation is available.
 
 ## Operating principles
 
-- Preserve the artistic identity of each work; optimize packaging without flattening every upload into one genre.
-- Keep Japanese titles and terminology accurate. Add English localization where it helps reach international viewers.
+- Preserve each work's identity; optimize without flattening a multidisciplinary channel into one genre.
+- Keep Japanese titles and terminology accurate. Use English localization where it helps international discovery.
 - Prefer precise metadata over tag stuffing. Tags are supporting context, not the primary discovery lever.
-- Use controlled experiments. Change one group of variables at a time where possible.
-- Record baseline, dates, traffic source, sample size, and results before drawing conclusions.
-- Never publish, replace a thumbnail, or alter public metadata without explicit approval for the specific change.
-- Never store credentials, API tokens, private viewer data, or personally identifying audience data.
+- Make content changes in controlled batches and record exact before / after values.
+- Separate observational reports from randomized tests.
+- Record reporting dates, traffic sources, sample sizes and data caveats.
+- Never publish, alter metadata, playlist membership or other public settings without explicit approval for the specific change.
+- Do not generate, modify, upload or replace thumbnails; the creator supplies and manages all covers.
+- Never store credentials, API tokens, private viewer data or personally identifying audience data.
 
 ## Repository structure
 
@@ -32,34 +52,22 @@ visual-systems/
 workflows/
   experiment-lifecycle.md
   metadata-review-checklist.md
+  channel-content-audit.md
 data/
   README.md
 ```
 
-## Current experiments
+## Current work
 
 ### EXP-001 — さよならもなく / Without Farewell
 
 - Video: https://www.youtube.com/watch?v=rVqvWdMbQkU
-- Status: title, description and 22 tags applied and verified; Archive Plate thumbnail prepared but not uploaded.
-- Thumbnail direction: current collage remains live; Archive Plate is the prepared candidate.
-- Native YouTube Test & Compare is not running.
-- Scope: thumbnail, title/localizations, description, tags, language/captions, playlist placement, end screens, and measurement.
+- Title, description and 22 tags were updated and verified on 2026-12-18.
+- Current category, public status, captions availability and existing playlist memberships were preserved.
+- Thumbnail artwork is creator-owned and outside assistant scope.
+- Next work: observe metadata performance, verify caption language / localization and review video navigation elements where tools allow.
 
 See [EXP-001](experiments/2026/EXP-001-sayonara-mo-naku/README.md).
-
-### EXP-002 — Archive Plate Minimalism
-
-- Status: selected visual direction; first 1280×720 cover created from a genuine video still.
-- Design: monochrome archive / specimen plate, single figure, vertical Japanese lyric, strict focus geometry and negative space.
-- The character is not AI-redrawn; Japanese lettering is typeset deterministically.
-- Binary assets are supplied separately; the design specification is versioned here.
-
-See [EXP-002](experiments/2026/EXP-002-minimal-cover/README.md) and [the visual-system specification](visual-systems/minimal-cover-exploration.md).
-
-## Asset handoff
-
-The GitHub integration used for this work writes text files and Git metadata. Binary PNG / SVG masters are delivered separately in the asset package. The repository does not claim that image binaries are committed when they are not.
 
 ## Status vocabulary
 
