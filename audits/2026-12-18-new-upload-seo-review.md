@@ -60,7 +60,7 @@ The following sections preserve the original reviewed proposal and its rationale
 
 The opening description already identifies Bill Withers as the original songwriter, Kasane Teto as the vocal, and Ilya Minin as arranger / visual artist. It also contains chapters and relevant companion-work links. The material gap is in the tags: the title and description name Kasane Teto, but the tag set does not include either the English stage name or Japanese alias.
 
-**Proposed complete 19-tag list** (15 existing + 4 targeted additions):
+**Applied and read-back verified complete 19-tag list** (15 existing + 4 targeted additions):
 
 ```text
 Ain't No Sunshine cover
@@ -98,7 +98,7 @@ The description is already a strong model: it identifies the work as an experime
 
 The initial review identified `yama` as ambiguous and `shrine Japan` as unnatural. The final approved 33-tag set also removed redundant and secondary terms to stay within the write-path validation; the exact current list appears below.
 
-**Proposed complete 40-tag list** (38 retained + 2 replacements):
+**Initial rejected 40-tag proposal** (preserved here for audit history; not the current live list):
 
 ```text
 山は覚えている
@@ -153,7 +153,7 @@ The Japanese and English place names are intentionally retained as bilingual sea
 **Current title:** `ZABIVER CITY — EP. 1: IN SEARCH OF THE PATCH. 2018`  
 **Decision:** keep the title unchanged. The uppercase series name and original episode / year structure are retained as project identity and provenance.
 
-**Proposed description opening — replace only the first sentence:**
+**Approved description-opening change — applied and read-back verified:**
 
 Current:
 ```text
@@ -167,7 +167,7 @@ ZABIVER CITY is an absurdist short film about an offnik who wakes up to find his
 
 Keep the remainder of the description unchanged. The new lead surfaces the project name, medium and central search terms before the synopsis while preserving the original narrative, terminology glossary, disclaimer, English / Japanese subtitle note, and credits to Ilya Minin and Nerual (2018).
 
-**Proposed complete 28-tag list** (replace three broad overlapping tags):
+**Initial rejected 28-tag proposal** (preserved here for audit history; not the current live list):
 
 Remove:
 - `Russian football fans`
