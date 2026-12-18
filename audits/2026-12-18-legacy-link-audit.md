@@ -1,7 +1,7 @@
 # Legacy destination link audit — 2026-12-18
 
 **Milestone:** N04 — legacy destination references  
-**Status:** public descriptions re-read; narrow cleanup proposal prepared; no URL changes made  
+**Status:** approved cleanup applied to 14 public descriptions; read-back confirms both obsolete URL patterns are absent  
 **Source:** connected Windsor.ai YouTube connector, account 220317  
 **Snapshot:** 2026-12-18  
 **Scope:** 202 unique video records returned by the live catalogue read.
@@ -91,15 +91,16 @@ Muscarine 421N (`25iX75ntROo`) was re-read individually. The cleanup proposal re
 - [ ] Creator confirms preferred current replacement for personal / artist social destinations.
 - [ ] Remaining VK / Facebook / Galactikka destinations checked in a browser with access.
 - [x] Exact two-line / 14-video cleanup proposal prepared: `audits/changes/2026-12-18-n04-legacy-link-cleanup-proposal.md`.
-- [ ] Creator approval for the exact proposed patch.
-- [ ] Public updates applied and read back.
+- [x] Creator approval for the exact two-line / 14-video patch received.
+- [x] Public updates applied to all 14 descriptions.
+- [x] Filtered read-back confirms all 14 remain public and neither Google+ nor Yandex Passport URL remains.
 
-## Follow-up review — 2026-12-18
+## Execution — 2026-12-18
 
-A fresh read of the 20 public candidates was completed. Fourteen descriptions contain both the deprecated Google+ URL and the Yandex Passport `/profile` account-management URL inside the repeated legacy boilerplate. A narrowly scoped proposal removes only those two exact lines from those 14 descriptions. The remaining description content is preserved, including unverified VK / Facebook / Galactikka links, BAOS / project context and collaborator URLs.
+The creator approved the exact two-line cleanup. All 14 public updates were accepted by YouTube and a subsequent filtered catalogue read returned the updated descriptions for all 14 IDs. Every record remained public; neither the Google+ URL nor the Yandex Passport `/profile` URL remained.
 
-The six other public records do not contain both target lines and are excluded from the first patch. The Muscarine 421N collaborator and track links remain protected. The supplied Bandcamp artist page was checked live and is a possible selective follow-on destination, but no blanket insertion is proposed.
+The operation did not replace or delete any other destination, paragraph, title, tag, category, playlist, privacy setting, caption or thumbnail. In particular, Muscarine 421N retains the TL Records Bandcamp track URL, the ELIAS ADAMS group URL, the KNOB TECH collaborator/shop URL, the original thank-you, and the QIWI support line. The remaining VK, Facebook and Galactikka links remain pending individual verification.
 
-**Proposal:** `audits/changes/2026-12-18-n04-legacy-link-cleanup-proposal.md`.
+Exact before / after and verification details: `audits/changes/2026-12-18-n04-legacy-link-cleanup-execution.md`.
 
-**No YouTube descriptions, links, titles, tags, privacy settings, playlists, captions or thumbnails have been changed during N04 review.**
+**N04 execution complete: 14/14 updated and read-back verified.**
