@@ -1,11 +1,11 @@
-# ELI LAB — Minimal Cover Visual System
+# eli_lab — Minimal Cover Visual System
 
 **Status:** Archive Plate selected; implementation established with first cover  
-**Purpose:** provide a repeatable minimal visual language that feels authored, source-faithful and recognizably ELI LAB without looking AI-generated.
+**Purpose:** provide a repeatable minimal visual language that feels authored, source-faithful and recognizably eli_lab without looking AI-generated.
 
 ## Design thesis
 
-Minimalism for ELI LAB is not merely fewer elements. It is a stricter relationship between the source image, the frame, typography and empty space. The cover should feel like an archival plate, a scanned image or a page from an artist's visual notebook—not a generic YouTube thumbnail template.
+Minimalism for eli_lab is not merely fewer elements. It is a stricter relationship between the source image, the frame, typography and empty space. The cover should feel like an archival plate, a scanned image or a page from an artist's visual notebook—not a generic YouTube thumbnail template.
 
 ## Selected direction — Archive Plate
 

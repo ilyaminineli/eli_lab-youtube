@@ -87,7 +87,7 @@ Suggested focused list (review against the Studio tag character limit before app
 - Eli Minin
 - イリヤ・ミニン
 - eli_lab
-- ELI LAB
+- eli_lab
 
 Do not add:
 - Synthesizer V / SynthV (not this voice platform)

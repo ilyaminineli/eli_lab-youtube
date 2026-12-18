@@ -74,7 +74,7 @@ Japanese vocal synth
 Ilya Minin
 Eli Minin
 イリヤ・ミニン
-ELI LAB
+eli_lab
 ```
 
 22 tags; serialized tag string length returned by the write request: 323 characters.

@@ -1,4 +1,4 @@
-# ELI LAB YouTube — Access and Operation Model
+# eli_lab YouTube — Access and Operation Model
 
 **Recorded:** 2026-12-18
 

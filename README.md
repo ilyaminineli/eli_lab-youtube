@@ -1,6 +1,6 @@
-# ELI LAB — YouTube Content Lab
+# eli_lab — YouTube Content Lab
 
-A versioned research and optimization workspace for the ELI LAB YouTube channel.
+A versioned research and optimization workspace for the eli_lab YouTube channel.
 
 This repository tracks video content, metadata, discoverability, channel navigation, analytics, audience behavior and controlled publishing experiments. **All cover artwork and thumbnail design are owned by the channel creator.** This workspace does not generate, edit or replace thumbnails.
 

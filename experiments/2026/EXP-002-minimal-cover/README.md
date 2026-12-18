@@ -2,11 +2,11 @@
 
 **Status:** direction selected; first cover created; not applied to YouTube  
 **Owner decision:** 2026-12-18  
-**Purpose:** establish a distinctly authored ELI LAB minimal cover language built from genuine source frames rather than AI-generated character art.
+**Purpose:** establish a distinctly authored eli_lab minimal cover language built from genuine source frames rather than AI-generated character art.
 
 ## Decision
 
-**Archive Plate is now the selected minimalism direction for ELI LAB.**
+**Archive Plate is now the selected minimalism direction for eli_lab.**
 
 The user-supplied monochrome draft establishes the visual grammar: one isolated figure, a heavy rectangular frame, a dashed focus box, a white paper field, a vertical Japanese lyric annotation, and restrained archive-like indexing. This is not a generic clean thumbnail or a simplified collage. It treats the image as a recorded / observed fragment.
 

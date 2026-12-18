@@ -5,7 +5,7 @@
 **Published:** 2026-11-13  
 **Duration:** 3:13  
 **Status:** title, description and tags applied and verified; content measurement ongoing  
-**Owner:** ELI LAB
+**Owner:** eli_lab
 
 ## Current public content
 
@@ -50,7 +50,7 @@ See [original baseline](metrics-baseline.md) and [weekly review — 2026-12-18](
 1. Review performance after the metadata intervention over a comparable, sufficiently large window.
 2. Verify Japanese video-language metadata and caption-track language / quality in Studio.
 3. Review whether the existing three playlist placements provide useful audience pathways; preserve them unless evidence supports a change.
-4. Inspect cards and end-screen destinations and propose relevant links to other ELI LAB works.
+4. Inspect cards and end-screen destinations and propose relevant links to other eli_lab works.
 5. Do not mix any cover design work into this experiment.
 
 ## Related records

@@ -1,4 +1,4 @@
-# ELI LAB — 2026 Public Catalogue Content Audit
+# eli_lab — 2026 Public Catalogue Content Audit
 
 **Retrieved:** 2026-12-18  
 **Source:** connected Windsor.ai YouTube connector (read-only)  
