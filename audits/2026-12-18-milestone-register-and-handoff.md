@@ -582,3 +582,16 @@ A fresh Windsor.ai read of account `220317` completed at `2026-12-19T00:04:34Z`.
 - No YouTube changes were made during this reconciliation. Preserve the completed 12-item legacy-footer cleanup, the two approved Shorts companion links, the N17 Teto playlist cross-placement and all N18.2 corrections. N10 Batch 02 remains parked. Subtitle tracks and cover artwork remain creator-handled. N17.1's per-query Studio Research validation remains pending. Continue excluding vidIQ.
 
 **Next approval gate:** the creator may approve the exact 11 playlist additions as a single batch and the Sergaj category-only change separately. If approved, re-read each target immediately before writing and independently verify every result.
+
+
+## 19 December 2026 — playlist coverage tranche applied
+
+The creator approved the exact 11-addition navigation tranche. Immediately before writing, a fresh Windsor.ai read at `2026-12-19T00:10:19Z` confirmed all nine target videos were public and all 11 target memberships absent. All 11 add actions succeeded. An initial video-filtered read-back was cached at the pre-write timestamp and was not treated as verification; a separate playlist-centric read fetched at `2026-12-19T00:10:52Z` (no cache age) independently confirmed **11/11 exact memberships**.
+
+- Execution log: [playlist coverage tranche execution](changes/2026-12-19-playlist-coverage-tranche-execution.md).
+- Updated audit: [live public catalogue and playlist reconciliation](changes/2026-12-19-live-catalogue-playlist-reconciliation.md).
+- Added: nature → Video Art / Experimental Film; Evocation Turtur → Performance / Installation; Triple Baka → Video Art / Experimental Film + CGI / 3D / Computer Art; The Kuleshov Effect → Video Art / Experimental Film; Kill Nozi → Video Art / Experimental Film; coryx tetraque → Sound Art / Experimental Audio; REBIRTH → Video Art / Experimental Film + CGI / 3D / Computer Art; W → Video Art / Experimental Film; Happy birthday, Hatsune Miku → Music / UTAU / Vocal Synth.
+- Quota cost: 550 YouTube API units. Existing memberships retained; no playlist created or renamed.
+- No titles, descriptions, tags, categories, privacy settings, captions or artwork were changed. The separate Sergaj category-only proposal (Comedy → Music) remains unapproved and unchanged. EWP remains unchanged. N10 Batch 02 remains parked.
+- Preserve the completed N17 / N18.2 corrections, the two approved Shorts companion links, and the 12-item legacy-footer cleanup. Creator-owned subtitles and cover artwork remain owner-handled. N17.1 Studio Research validation remains pending. Continue excluding vidIQ.
+
