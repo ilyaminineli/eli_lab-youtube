@@ -1,3 +1,5 @@
+> **Latest focused continuation:** [DVAR media review, Minin-Serval production-tool confirmation and N17.1 Studio Research validation](prompts/2026-12-19-dvar-minin-serval-n17-1-continuation.md). The latest checkpoint is also recorded in [the milestone handoff](audits/2026-12-18-milestone-register-and-handoff.md).
+
 # Continue ELI LAB YouTube work in a new chat
 
 Use this repository as the source of project continuity:
