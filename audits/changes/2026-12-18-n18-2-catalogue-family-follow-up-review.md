@@ -222,3 +222,15 @@ The update action returned: Updated title, description, tags of YouTube video sF
 **Read-back caveat:** the immediate follow-up connector read returned the same data_fetched_at=2026-12-19T02:29:00 snapshot as the pre-write read, with all three pre-write values still present. This is a stale connector snapshot, not evidence that the update failed. The update action was accepted, but independent post-write verification remains pending. Do not replay any part of the successful update. Retry only a read when the connector cache has refreshed or another independent current source is available.
 
 The YouTube watch page was not accessible in the browser tool during this verification attempt. Privacy remained Public and category remained Film & Animation in the returned snapshot; the update request did not include either field. Duration and chapter markers were not targeted.
+
+## 10. Creator correction — Japanese localised metadata is owner-managed (19 December 2026)
+
+The creator clarified that Japanese is handled as YouTube language-specific localisation and was created manually by the creator. The Japanese draft in Section 8 is therefore superseded as an action for the primary description: keep the default description English-only, and do not touch the creator-managed Japanese localised title / description.
+
+The accepted REBIRTH update in Section 8 did submit the Japanese translation appended to the primary description. The immediate read-back was a stale pre-write English-only snapshot, so actual current state is unresolved. On a future fresh read, if the Japanese block appears in the default description, remove only that block, preserving the original English text, chapters and credits. Do not replay the title or tags update. The title and complete 22-tag set remain action-accepted / read-back pending.
+
+## 11. Current catalogue coverage and category review (19 December 2026)
+
+The public playlist catalogue was refreshed after the older 44-unassigned snapshot. The current read returned 118 Public videos, 95 assigned to playlists and 23 unassigned. The exact unassigned queue and four high-confidence additions to Video Art / Experimental Film are documented in [the current public catalogue coverage and category review](2026-12-19-public-catalogue-coverage-and-category-review.md). The proposed four additions are Winter Tale, Spring Tale, Baron and Insomnia; no playlist changes were made.
+
+Three category-only proposals are also documented: geztålt — Sergaj (Comedy → Music), Micen — Breakfast (Film & Animation → Music), and EWP Project (Comedy → Film & Animation). These remain approval-gated. N10 Batch 02 stays parked; vidIQ excluded.
