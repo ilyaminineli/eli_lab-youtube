@@ -3,7 +3,7 @@
 **Branch:** `main`  
 **Source:** fresh Windsor.ai read of account `220317`, 19 December 2026 at `00:13:16Z`.  
 **Target playlist:** `ELIAS ADAMS Archive` — `PLaxbt4XxsbdY`  
-**Status:** proposed / approval required. No playlist writes made.
+**Status:** approved / applied on 19 December 2026. See execution record below.
 
 ## Editorial basis
 
@@ -70,3 +70,23 @@ The ten proposed targets were independently checked against `ilyaminineli/eli_la
 
 A new Windsor.ai read at `2026-12-19T00:19:20Z` confirms all ten are still Public and have no playlist memberships. The proposal remains exactly ten additions to `ELIAS ADAMS Archive` (`PLaxbt4XxsbdY`). No playlist write was made.
 
+
+
+## Execution status — approved and applied, 19 December 2026
+
+The creator approved this exact ten-addition proposal. All ten videos were reread immediately before writing and remained Public with no playlist membership. All ten add actions returned success:
+
+- `ZmDWPp12Pak` — ELIAS ADAMS - 1nsects (Single)
+- `_9U7qgEkcpA` — ELIAS ADAMS - Idiopathic (with age-dependent debut)
+- `QR332-HNIPU` — elias adams -- arctic (2019)
+- `Z85lawGhz7c` — elias adams -- receiver (2019)
+- `WZVXwfq9-GM` — elias adams -- balance 2020
+- `m5F8hrWrmro` — elias adams -- m3adows (2018)
+- `Vs-0XkFOY_c` — PTICESS — ELIAS ADAMS / Experimental Video Work
+- `nWsUhtZun9g` — FRR — ELIAS ADAMS / Experimental Audiovisual Work
+- `qn902QYS6ik` — 35 — ELIAS ADAMS / Experimental Ambient Film (2018)
+- `155inL5YMjI` — HEHD (High End Hard Dead)
+
+The post-write video-filtered read returned all ten with `playlist_id=PLaxbt4XxsbdY` and `playlist_title=ELIAS ADAMS Archive`. The connector's read included a cache notice; its playlist-filtered aggregate remained at an earlier cached snapshot, and on-demand refresh is unavailable on the current plan. Matching per-video membership is recorded, while an independently fresh playlist-centric check remains pending cache refresh.
+
+Full 11-item execution log (including the separate Fight With Demon → geztålt action): [historical archive playlist execution](2026-12-19-historical-archive-playlist-execution.md).
