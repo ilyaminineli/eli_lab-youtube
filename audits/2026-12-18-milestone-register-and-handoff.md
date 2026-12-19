@@ -688,3 +688,17 @@ The creator approved the six original additions-only tag sets and then asked to 
 - Nature, Bogorodskoye and The Kuleshov Effect were all Public before their updates. Only tag arrays were supplied; no other metadata fields were changed.
 - Other N09 holds and media-dependent tag decisions remain held. No speculative cleanup of Mudak, Tetopocalypsis, Story of One Temptation, legacy ELIAS ADAMS releases, or culturally / archivally significant terms.
 - No titles, descriptions, categories, playlists, privacy settings, captions, thumbnails or artwork were changed. Creator-owned covers and subtitles remain out of scope. Continue excluding vidIQ.
+
+
+## N13 follow-up — Tetopocalypsis canonical archive reconciliation (19 December 2026)
+
+The prior conflict between the newer canonical archive and the older official-site inventory has been resolved at the work-identity level:
+
+- `eli_lab-archive/data/works.json` and `data/dossiers.json` both confirm canonical work `tetopocalypsis`, title Tetopocalypsis, year 2025, Kasane Teto experimental gallery video / video-art work, and exact source video ID `LqmzfxUYRPI`.
+- `data/video_relations.json` independently matches the exact Gallery Version source. The archive media slots remain empty / staged, so the full process, exhibition, chronology and selected-media record is not complete.
+- The stale “project metadata/page still to be verified” wording in `eli_lab_official/ARCHIVE_INVENTORY.md` was corrected on `main`. The canonical record is confirmed; archive media integration remains unfinished.
+- The current YouTube record is Public, category Film & Animation. An exact conservative description draft removes the temporary “I will provide more information soon” placeholder, includes only the confirmed 2025 / experimental gallery video-art classification, and preserves the five original marker lines, hashtags and creator links.
+- **No YouTube description write was made.** Exact draft and source reconciliation: [historical archive and sparse-description review](changes/2026-12-19-historical-archive-and-sparse-description-review.md). Creator approval is required before writing.
+- `1_01`, `Countdown 9`, the encoded EYES SEQUE text, Magnetic Demon title-only description, The Postman repetition and The Doshirak Thief 2 work-description mismatch remain held for source / media context. Do not invent replacements.
+
+This does not close N13 as a whole. N17.1's logged-in Studio Research evidence remains owner-side; N10 Batch 02 remains parked; creator-owned captions and covers remain out of scope. Continue excluding vidIQ.
