@@ -5,7 +5,7 @@
 **Branch:** `main`  
 **Source catalogue:** creator-supplied *Moving Image Works* (English and Russian editions; 41 works / 8 groups).  
 **Live source:** YouTube account `220317`.  
-**Status:** creator approved all six additions-only sets; **4/6 applied and read-back verified**. Two complete sets exceed YouTube's API tag-length calculation and remain unchanged pending a revised, creator-approved list.
+**Status:** creator approved execution and quota-safe revisions; **7 video records have successful YouTube update responses**. Four earlier updates are read-back verified; the three latest updates (Bogorodskoye, The Kuleshov Effect and nature) are accepted by YouTube but the connector read-back remains cached at the pre-write snapshot.
 
 ## Editorial boundary
 
@@ -107,7 +107,7 @@ DVAR, Pleiir, animation, fan tribute, music video, indie music, 3D animation, di
 
 ## Deliberately unchanged / held
 
-- **`zHZmUDA9Yao` — nature (2019):** the exact Japanese-haiku / haiku-structure tags are missing, but the current list is already 455 characters. Adding the three clear terms would exceed YouTube's 500-character tag limit (502). No existing tags are removed without a creator-approved prioritization decision. Its title and description already carry the haiku context.
+- **`zHZmUDA9Yao` — nature (2019):** initially held because the Japanese-haiku additions did not fit. A quota-safe revised set was later submitted successfully: it adds `Japanese haiku`, `haiku structure` and `haiku video art`, while removing five broad / duplicate tags (`видео`, `art`, `videos`, `contemporary art`, `современное искусство`). The exact set and read-back caveat are recorded in the follow-up execution section.
 - **`5YdNlRgHuuk` — W:** current tags already include `Internet Archive` and `archival footage`, matching the catalogue. No change.
 - **`gL7di-eXDmE` / `997vBAqNjm0` — EWP Project cuts:** current tags already cover the project, CGI / 3D animation, short-film format and credited collaborators. No change.
 - **`wpBQbRItMnc` — The Mountain Remembers:** retain its unusually specific place names, field-recording and voicebank tags.
@@ -146,3 +146,62 @@ The earlier draft compared only the comma-joined string length. YouTube's API ad
 The rejected Bogorodskoye request made no partial change; its read-back retains the baseline 24 tags. The Kuleshov Effect list was deliberately not submitted after the corrected calculation. No tags were removed or shortened to make either list fit. Any revised set for those two works requires a separate creator-approved decision about which existing tags to shorten, replace or prioritize.
 
 No title, description, category, playlist, visibility, caption, thumbnail or artwork field was changed. No successful tag write was replayed.
+
+
+## Execution follow-up — 19 December 2026: quota-safe revisions
+
+At the creator's request, the three records that could not accept the first proposed additions were revised and submitted. The baseline read returned the exact current tag arrays and Public visibility for all three. The revised arrays below were checked against the 500-character API-equivalent limit before any write.
+
+### Bogorodskoye — `_KpvIF-fgs8`
+
+**Accepted update:** 26 tags; 442 comma-joined characters; 48 quote characters counted for multi-word tags; **490/500 effective characters**.
+
+**Removed:** `digital art` (broad and redundant beside the retained experimental-film, video-art and Russian-art descriptors).
+
+**Added:** `historical reconstruction`, `fairground traditions`, `19th-century Bogorodskoye`.
+
+**Submitted replacement list:**
+
+```text
+Bogorodskoye, Bogorodskoye 2022, Bogorodskoye film, Bogorodskoe film, Богородское, Богородское 2022, Богородское фильм, Ilya Minin, Ilya Minin Eli, Yulia Baranyuk, experimental film, experimental short film, video art, Russian video art, contemporary art, local history, Russian history, Russian culture, historical comedy, performance art, experimental video, art film, comedy video series, historical reconstruction, fairground traditions, 19th-century Bogorodskoye
+```
+
+**Action:** YouTube returned success.
+
+### The Kuleshov Effect — `XKdVkUc8q80`
+
+**Accepted update:** 37 tags; 463 comma-joined characters; 32 quote characters counted for multi-word tags; **495/500 effective characters**.
+
+**Removed:** `art`, `audio`, `опыт`, `эффект`. These were broad standalone terms; the exact work / exhibition names, artist and curator identity, Russian conceptual vocabulary, `soundart`, `videoart`, and `эффект кулешова` remain.
+
+**Added:** `dichotomous thinking`, `cognitive dissonance`, `hard montage`, `visual hallucinations`, `spoken hallucinations`.
+
+**Submitted replacement list:**
+
+```text
+2000, contemporary art, eli, elias adams, iphone, shot on iphone, soundart, videoart, vladey, Илья Минин, абстракция, бессознательное, варвара кулешова, видеомонтаж, виды искусства, живопись, искусство, монтаж, нулевые, одаренная, организация пространства, психология, сознание, сон, творение, творческий, фонд сфера, художница, эксперимент, эстетика это, эффект зловещей долины, эффект кулешова, dichotomous thinking, cognitive dissonance, hard montage, visual hallucinations, spoken hallucinations
+```
+
+**Action:** YouTube returned success.
+
+### nature (2019) — `zHZmUDA9Yao`
+
+**Accepted update:** 31 tags; 446 comma-joined characters; 46 quote characters counted for multi-word tags; **492/500 effective characters**.
+
+**Removed:** `видео`, `art`, `videos`, `contemporary art`, `современное искусство` — broad, overlapping category terms. Retained the specific video-art, experimental-film, sound-art, installation, archive / artist / school and event references.
+
+**Added:** `Japanese haiku`, `haiku structure`, `haiku video art`.
+
+**Submitted replacement list:**
+
+```text
+Cakelink, экспериментальное кино, фестиваль кино, фильмы 2019, новое кино, новая волна, фильмы, видеоарт, нам джун пайк, видеоарт лекции, что такое видеоарт, video art, important video artists, артхаус, арт-хаус, experimental video, short experimental video, experimental video art, sound art, sonic art, interactive sound art, installation, elias adams, tanerlach, night talks, rodchenko art school, школа родченко, искусство, Japanese haiku, haiku structure, haiku video art
+```
+
+**Action:** YouTube returned success.
+
+### Verification status for these three actions
+
+The immediate follow-up `get_data` returned the same cached pre-write rows for all three records, with `data_fetched_at=2026-12-19T02:06:31` and `cache_age.youtube=71` seconds. This is not a successful read-back of the new values. The three update actions themselves returned explicit success responses, and no action was replayed. A new non-cached connector read is still required to independently verify the arrays. All three pre-write records were Public; no privacy field was supplied in any update.
+
+No title, description, category, playlist, visibility, caption, thumbnail or artwork field was changed.
