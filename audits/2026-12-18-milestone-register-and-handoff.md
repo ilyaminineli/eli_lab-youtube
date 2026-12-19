@@ -569,3 +569,16 @@ The creator approved the exact 12 full description replacements in [legacy foote
 Total cost: 600 YouTube API quota units. Exact pre-write / read-back timestamps and safeguards: [execution log](changes/2026-12-19-legacy-footer-cleanup-execution.md).
 
 Not changed: CAKELINK! `zmMRJ03uvOI`, ASMR Nuggets `kzXCImPNeTk` and DVAR Was Drawn `LKpVG9MCpA8` (removal would leave empty descriptions); separate social/contact case `WZVXwfq9-GM`; category candidates `xpfjvoySHk8` and `997vBAqNjm0`; all playlist suggestions. Only descriptions changed. Historical release / label / collaborator / source details were retained. Preserve earlier N17 / N18.2 work; N10 Batch 02 remains parked. The creator handles subtitles and covers. Continue excluding vidIQ.
+
+
+## 19 December 2026 — live public catalogue and playlist reconciliation
+
+A fresh Windsor.ai read of account `220317` completed at `2026-12-19T00:04:34Z`. It returned 248 public playlist-membership rows, representing 119 unique public videos: **75 with playlists and 44 without**. An exact ID-set comparison with the 18 December playlist coverage report found no additions or removals; all 44 unplaced candidates remain the same. The 18 December creator CSV remains a historical 119-row snapshot, not a substitute for the live catalogue read.
+
+- New report: [Live public catalogue and playlist reconciliation](changes/2026-12-19-live-catalogue-playlist-reconciliation.md).
+- **Playlist proposal:** nine currently unplaced high-confidence candidates remain eligible for the same 11 exact additions across existing playlists. No writes were made. This approval-gated proposal is separate from parked N10 Batch 02; do not execute either without a new exact approval.
+- **Category proposal:** `xpfjvoySHk8` remains Comedy despite the explicit Music Video title / description; its longer `c9MV8CoR-Ls` remains Music. A category-only Comedy → Music proposal is prepared, not applied. `997vBAqNjm0` remains a medium-confidence editorial question and is unchanged.
+- Metricool brand `9017699` returned 280 daily views summed over 2026-11-19–2026-12-19, 2 subscribers gained / 2 lost, and 328 subscribers on 17–18 December. This differs from the prior 18 December aggregate (289 views, 2 gained / 1 lost); do not treat the difference as a verified performance change. These are channel-level figures, not video / tag / playlist attribution.
+- No YouTube changes were made during this reconciliation. Preserve the completed 12-item legacy-footer cleanup, the two approved Shorts companion links, the N17 Teto playlist cross-placement and all N18.2 corrections. N10 Batch 02 remains parked. Subtitle tracks and cover artwork remain creator-handled. N17.1's per-query Studio Research validation remains pending. Continue excluding vidIQ.
+
+**Next approval gate:** the creator may approve the exact 11 playlist additions as a single batch and the Sergaj category-only change separately. If approved, re-read each target immediately before writing and independently verify every result.
