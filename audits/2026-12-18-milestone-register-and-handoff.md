@@ -595,3 +595,8 @@ The creator approved the exact 11-addition navigation tranche. Immediately befor
 - No titles, descriptions, tags, categories, privacy settings, captions or artwork were changed. The separate Sergaj category-only proposal (Comedy → Music) remains unapproved and unchanged. EWP remains unchanged. N10 Batch 02 remains parked.
 - Preserve the completed N17 / N18.2 corrections, the two approved Shorts companion links, and the 12-item legacy-footer cleanup. Creator-owned subtitles and cover artwork remain owner-handled. N17.1 Studio Research validation remains pending. Continue excluding vidIQ.
 
+
+
+## 19 December 2026 — post-write playlist coverage read-back
+
+A full-public Windsor.ai read fetched at `2026-12-19T00:11:29Z` returned 250 playlist rows representing 119 unique public videos. The refreshed inventory confirms **84/119 public videos now have at least one playlist (up from 75), and 35 remain unplaced (down from 44)**. The 11 newly approved membership additions are present. See the execution log for exact playlist item IDs and independent target verification.
