@@ -113,3 +113,77 @@ Applied to YouTube account `220317`, video `pqX2p3AFLTM`.
 - Follow-up read at `2026-12-19T02:22:33` returned 21 tags. Set membership matches the exact approved list, including all 18 original tags and additions `Fighting Postmodernism`, `Basil Ivanov`, `anniversary edit`. YouTube normalized tag order in the response.
 - Privacy remained Public and category remained Film & Animation.
 - Only the `tags` field was supplied. No title, description, category, playlist, privacy, caption, thumbnail or artwork field was changed. No successful write was replayed.
+
+
+## 8. REBIRTH — creator correction and Japanese localization proposal (19 December 2026)
+
+The creator confirms that REBIRTH was one of their early films and **contains no CG effects**. This first-party correction supersedes the older CGI classification in the archive and the prior metadata-only hold.
+
+### Archive reconciliation
+
+The canonical archive record identifies REBIRTH as a confirmed 2019 short film and links its source URL to YouTube video sFDSXxvOOHw. The archive had incorrectly classified its medium as video / CGI / audio. That classification has now been corrected on the archive repository's main branch:
+
+- data/works.json: medium changed from video / CGI / audio to video / audio.
+- research/audit/verified-artistic-content-inventory.md: matching inventory classification corrected.
+- data/dossiers.json: a creator-correction archival note records that the film contains no CG effects and that the former CGI classification was incorrect.
+
+No production process, software, or visual technique was inferred. The dossier still has staged media, no selected archival media, and no production / technical notes. The archive's video_relations entry still has no canonicalWorkId; that linkage remains a separate data-integrity item.
+
+### Current YouTube record
+
+Fresh per-video read at 2026-12-19T02:24:33 returned video sFDSXxvOOHw as Public.
+
+- Current title: REBIRTH — Experimental CGI Film | ELIAS ADAMS
+- Current description: the full English text is already published on YouTube and matches the older Russian-language archive description as its English translation. It identifies the film as the musician's debut short film, describes transformation / abstract forms / digital aesthetics, retains the parable's deliberately unusual wording, four chapter markers, and Art & Motion credit.
+- Current tags: 26. The set includes 3D Animation, CGI, Cinema 4D and Unreal Engine, none of which should be asserted without support.
+
+### Proposed title
+
+REBIRTH — Experimental Short Film | ELIAS ADAMS
+
+This removes the directly contradicted CGI label while preserving the work title and historical creator credit. "Short film" is supported by the existing description and canonical archive record.
+
+### Proposed tag correction — not submitted
+
+Remove only these four unsupported technical labels:
+
+- 3D Animation
+- CGI
+- Cinema 4D
+- Unreal Engine
+
+The remaining 22-tag set is:
+
+~~~text
+Abstract Animation, Aesthetic, Avant-garde, Digital Art, Dreamcore, Eli Art, Experimental Film, Ilya Minin, Meditation Visuals, Metamorphosis, Mindful Art, Motion Graphics, Philosophical Art, Rebirth, Spiritual Journey, Transformation, Video Art, Visual Poetry, Weirdcore, Илья Минин, Перерождение, Трансформация
+~~~
+
+- Proposed count: 22 tags.
+- API-equivalent length: 317/500 characters.
+- "Abstract Animation" and "Motion Graphics" are left unchanged for now; the creator's correction rules out CG effects but does not by itself establish whether those broader format labels describe the film.
+- The software terms are removed from the proposal because no production record supports their use; the absence of CG effects is not being used to invent a different process.
+
+### Japanese translation draft — not submitted
+
+The English description should remain intact as the primary description. The following Japanese translation can be appended as a separate language block; it preserves the existing meaning, chapter order and credit rather than replacing or modernizing the text:
+
+~~~text
+音楽家 ELIAS ADAMS による初の短編映画。
+
+『REBIRTH』は、変容の循環をめぐる映像的な探求である。抽象的な形態とデジタルな美学を通して、古い構造の崩壊と、新たな意識の構造の出現を描く。
+
+フェティシズムについての寓話。人間が反転した新たな世界へと生まれ変わること、そして心が錯乱した存在の精神世界へ踏み込み、その倒錯を理解し、退廃を植えつけ、それを支配しようとする欲望を描く。
+
+ご鑑賞ください。
+
+0:00 — The Void（虚無）
+0:25 — Fragmentation（断片化）
+0:45 — The New Core（新たな核）
+1:05 — Completion（完了）
+
+Art & Motion: Ilya Minin (Eli)
+~~~
+
+### Status
+
+No YouTube title, description or tag change has been made. Exact live state was read, but this proposal still requires explicit approval before any public write. The title, complete tag array and full description must be re-read immediately before an approved write. DVAR – Ko Ki Ki and Minin-Serval remain separate source-dependent cases; this correction does not resolve their media / production details.
