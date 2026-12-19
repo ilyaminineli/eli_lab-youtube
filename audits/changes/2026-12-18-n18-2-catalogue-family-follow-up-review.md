@@ -187,3 +187,17 @@ Art & Motion: Ilya Minin (Eli)
 ### Status
 
 No YouTube title, description or tag change has been made. Exact live state was read, but this proposal still requires explicit approval before any public write. The title, complete tag array and full description must be re-read immediately before an approved write. DVAR – Ko Ki Ki and Minin-Serval remain separate source-dependent cases; this correction does not resolve their media / production details.
+
+
+## 9. Minin-Serval — production-tool evidence recheck (19 December 2026)
+
+A fresh per-video read at 2026-12-19T02:27:06 returned video ivePQpesR0w as Public.
+
+- Current title: Geztålt — Minin-Serval | Experimental Music Video.
+- Current description explicitly identifies an early audiovisual experiment with video synthesizers and generative moving images. It credits music, visuals and sound design to Ilya Minin (Eli), includes the original lyrics, and links the Geztålt works and Video Art / Experimental Film playlists.
+- The existing tags include video synthesis, video synthesizer and generative video; these are supported by the description and should be preserved.
+- The existing tags also include Gen-2 and Luma Labs. Neither service is named in the current description or the inspected archive record.
+
+The canonical archive confirms the exact video ID as part of Geztålt in data/works.json, data/dossiers.json and data/video_relations.json. The dossier credits Ilya Minin (Eli) and includes the video in its source_video_ids, but its process, materials and technical_notes arrays are empty. The older CSV / video_context snapshot contains a generic promotional description and does not document software use.
+
+**Disposition:** keep the Geztålt relationship and supported generative-video / video-synthesis vocabulary. Gen-2 and Luma Labs remain unverified production-tool tags; do not infer either tool from the phrase "generative moving images". No YouTube write was made. A creator production-history confirmation is needed before retaining or removing those two tool names. DVAR – Ko Ki Ki remains held for actual media review.
