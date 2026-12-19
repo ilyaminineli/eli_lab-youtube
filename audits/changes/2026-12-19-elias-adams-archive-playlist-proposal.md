@@ -49,3 +49,24 @@ This is playlist navigation only. Do not change titles, descriptions, tags, cate
 ## Execution protocol if approved
 
 Immediately reread all ten records for public status and target membership in `PLaxbt4XxsbdY`. Confirm each membership is absent, add one at a time, and verify through a fresh playlist-centric read. If any target is already present or has changed visibility, stop and reconcile that item rather than replaying it.
+
+
+## 7. Cross-check against the canonical archive registry — 19 December 2026
+
+The ten proposed targets were independently checked against `ilyaminineli/eli_lab-archive/data/works.json` and its `video_source_ids`:
+
+| Video ID | Canonical archive work ID | Archive status |
+| --- | --- | --- |
+| `ZmDWPp12Pak` | `insects-2018` | confirmed |
+| `_9U7qgEkcpA` | `idiopathic` | confirmed |
+| `QR332-HNIPU` | `arctic-2019` | confirmed |
+| `Z85lawGhz7c` | `receiver-2019` | confirmed |
+| `WZVXwfq9-GM` | `balance-2020` | confirmed |
+| `m5F8hrWrmro` | `m3adows` | documented |
+| `Vs-0XkFOY_c` | `pticess` | confirmed |
+| `nWsUhtZun9g` | `frr` | confirmed |
+| `qn902QYS6ik` | `thirty-five-elias-adams` | documented |
+| `155inL5YMjI` | `hehd` | documented |
+
+A new Windsor.ai read at `2026-12-19T00:19:20Z` confirms all ten are still Public and have no playlist memberships. The proposal remains exactly ten additions to `ELIAS ADAMS Archive` (`PLaxbt4XxsbdY`). No playlist write was made.
+
