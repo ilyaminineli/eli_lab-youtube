@@ -833,3 +833,15 @@ The post-execution unfiltered catalogue recount still returned the cached pre-wr
 - The creator handles all cover / thumbnail artwork, caption and subtitle tracks, and Japanese language-specific YouTube localisations. Do not edit or ask to inspect those as part of this continuation. Keep default descriptions English-only.
 - Preserve the artist-led archive framing, exact titles, credits, source terminology and unresolved context. Do not invent production details.
 - Focus the next pass on the three remaining creator-evidence gates: DVAR media, Minin-Serval tools, and N17.1 Research cards. See the focused prompt at `prompts/2026-12-19-dvar-minin-serval-n17-1-continuation.md`.
+
+
+## Continuation checkpoint — 19 December 2026, 10:06 UTC — evidence gates unchanged
+
+The focused follow-up review is recorded in [DVAR / Minin-Serval / N17.1 evidence-gate review](changes/2026-12-19-dvar-minin-serval-n17-1-evidence-gate-review.md).
+
+- **DVAR — Ko Ki Ki (`N0LQomFjYAY`):** the only new-chat attachment was the continuation text prompt; no MP4 or playable excerpt was supplied. The latest attempted Windsor.ai read returned cached metadata (its response note says this account plan cannot refresh on request), matching the earlier 09:53:34Z record. The dance-video description does not prove whether the moving image is filmed, animated, composited or hybrid. Keep the current title, `DVAR animation` tag and `#SurrealAnimation` claim unchanged until the original MP4 or representative excerpts can be reviewed around 0:00, 0:28, 1:00 and 1:25. No proposal or write.
+- **Minin-Serval (`ivePQpesR0w`):** current metadata and playlist memberships remain as previously recorded. The Geztålt archive dossier confirms the source-video relationship but has no process / materials / technical notes. The exact Gen-2 and Luma Labs products, their role, affected assets / segments and accuracy of each tag remain unconfirmed. No tag proposal, YouTube write or archive dossier change.
+- **N17.1:** no per-query Studio Research cards or transcriptions were attached. Studio Research remains owner-side and is not supplied by Windsor.ai / Metricool channel analytics. Preserve the existing 19 / 33 / 26 tag sets. Continue with the exact English / international and Japanese query families in the Research status review; record Videos / Shorts, `Watched by my viewers`, Language and other filters plus the visible card fields. Missing cards are “not shown”, not zero demand.
+- The requested free-tag audit exists at `audits/2026-12-18-n17-1-free-tag-demand-audit.md` (root `audits/`, not `audits/changes/`). The focused continuation prompt remains [here](../prompts/2026-12-19-dvar-minin-serval-n17-1-continuation.md).
+
+Only the text prompt was supplied in this continuation. No public YouTube writes, caption / subtitle work, artwork / thumbnail changes, Japanese localisation changes or archive-dossier edits were made. N10 Batch 02 stays parked; never use vidIQ.
