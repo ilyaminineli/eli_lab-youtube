@@ -42,7 +42,7 @@ These counts are a secondary discovery aid only. They use a narrower text-patter
 | `sFDSXxvOOHw` — REBIRTH | Description identifies an experimental CGI film and credits Art & Motion. Current tags include Cinema 4D and Unreal Engine, which are not named in the description. | Preserve the existing technical terms pending creator / production-record verification; do not infer or remove software tags from the description gap alone. No write. |
 | `ivePQpesR0w` — Minin-Serval | Description explicitly credits an early video-synthesis / generative-moving-image experiment, with music, visuals and sound design by Ilya Minin. Tags include Gen-2 and Luma Labs, not independently named in the description. | Keep the existing tool tags pending project-record verification. No additional software tag or removal recommended from this text-only pass. |
 | `N0LQomFjYAY` — DVAR – Ko Ki Ki | Title and description call it a dancing video; current tags include `DVAR animation`. | Possible format mismatch, but the text does not establish whether the dance footage is animated, composited or otherwise transformed. Inspect the video before changing the term. No write. |
-| `pqX2p3AFLTM` — Fighting Postmodernism (Official Basil Anniversary Video) | Description is a single sentence identifying a 10-second anniversary video. The 18 current tags reproduce a broad former upload-default vocabulary. | Strong review candidate, but the actual medium and sound / animation content are unknown from the description. Do not replace the inherited-looking tags with guessed medium terms. No write. |
+| `pqX2p3AFLTM` — Fighting Postmodernism (Official Basil Anniversary Video) | The 10-second upload is one of five same-title anniversary edits published on 15 March 2026; the confirmed canonical dossier describes a 1:42 audiovisual retrospective and five short edits dedicated to Basil Ivanov. | Work / recipient / anniversary context is now source-grounded. Prepare only exact project-name, recipient and short-edit additions; do not infer a visual medium or rewrite existing generic tags from the broader work. |
 | `xM8jVXDDoa8` — RAVD Tower (Floor 211) | Description specifies a conceptual audiovisual gathering, RAVD Tower, the 211th floor, guest of honor Artem and chapter structure. Its 12 tags already cover the stated work and setting. | No change recommended. Preserve the location and event context. |
 | `5xEy5C2iNIY` — Industrial Sanitation and Occupational Hygiene | Description identifies mixed-media collage, cut-up, Dada, Gestalt associations, sound design and video collage. Current 14 tags closely reflect these specifics. | No change recommended. |
 | `5Zc2ybLKIzE` — Bored of Contemporary Art | The deliberately short description calls it an old ironic short; all 7 tags identify the title, contemporary art, irony and video form. | Brevity is intentional and the current tags are proportionate. No change recommended. |
@@ -72,7 +72,32 @@ For the requested 18 November–19 December 2026 window, Metricool returned 30 e
 - No YouTube metadata writes were made in this follow-up.
 - The Showreel 2024 20-tag replacement remains the only prepared exact replacement in this tranche; it requires the creator's explicit approval of the complete list before any write.
 - W, Trurly Fierndship and Triple Baka remain held for media/source verification. Do not remove `mushorts`, normalize the title spelling, or generalize Teto-only exclusions.
-- Also hold `N0LQomFjYAY` (dance / animation distinction), `pqX2p3AFLTM` (unknown medium) and software-tool terms on REBIRTH / Minin-Serval pending video or production-record review.
+- Continue holding `N0LQomFjYAY` (dance / animation distinction) and the software-tool terms on REBIRTH / Minin-Serval pending playable video or production-record review. `pqX2p3AFLTM` now has a source-grounded 3-tag additions proposal recorded in Section 7; it still requires creator approval.
 - The original first-pass family counts remain unchanged. This follow-up's narrow text-screen counts are not a replacement baseline.
 - N17.1's manual YouTube Studio → Analytics → Trends validation remains pending and is not superseded by this work.
 - The next meaningful step for the held records is access to playable source videos or creator-supplied stills / production notes. Do not manufacture certainty from titles, thumbnails or tags alone.
+
+
+## 7. Source-grounded tag proposal — Fighting Postmodernism anniversary edit (19 December 2026)
+
+A new archive cross-check resolves the work / dedication context that was missing from the earlier metadata-only screen:
+
+- Canonical work record `fighting-postmodernism` in `eli_lab-archive/data/works.json` and `data/dossiers.json` is confirmed for 2026.
+- Its summary identifies a 1:42 audiovisual retrospective tracing the development of an eli_lab project about finding meaning in chaos. Five short anniversary edits dedicated to **Basil Ivanov** were published alongside it on 15 March 2026.
+- The current `pqX2p3AFLTM` upload is 10 seconds long, titled `Fighting Postmodernism (Official Basil Anniversary Video)`, and its description says it is a short anniversary video for Basil titled “Fighting Postmodernism”. The archive duplicate audit groups it with the other short anniversary edits from the same date.
+- The relation is strongly supported by title / date / description, but the archive `video_relations.json` has not assigned a canonicalWorkId to this exact short. The proposal is therefore restricted to the title, named recipient and short-anniversary format; it does not infer the clip's visual medium or sound.
+
+**Exact proposed additions:** `Fighting Postmodernism`, `Basil Ivanov`, `anniversary edit`.
+
+**Complete proposed replacement list** (all 18 current tags retained):
+
+```text
+Ilya Minin, Eli, eli_lab, digital art, computer graphics art, experimental animation, sound design art, multimedia art, contemporary digital artist, avant-garde animation, abstract video art, audiovisual performance, experimental visuals, CG animation art, digital soundscape, art and animation, creative animation, experimental sound art, Fighting Postmodernism, Basil Ivanov, anniversary edit
+```
+
+- Proposed tag count: 21.
+- Comma-joined length: 374 characters.
+- API-equivalent length including two quote characters per multi-word tag: **412/500**.
+- Pre-proposal live read at `2026-12-19T02:12:38`: Public; category Film & Animation; duration 10 seconds; current 18-tag list exactly matches the proposal baseline.
+- **No YouTube write was made.** Creator approval of this exact complete list is required before execution.
+
