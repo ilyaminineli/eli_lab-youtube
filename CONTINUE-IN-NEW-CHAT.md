@@ -1,3 +1,5 @@
+> **Latest evidence checkpoint — 19 December 2026:** DVAR still needs the original MP4 / playable excerpts; Minin-Serval still needs exact creator-confirmed Gen-2 / Luma production history; N17.1 still needs per-query Studio Research cards. The continuation supplied in the current chat contained the prompt text only, not those source materials. No YouTube metadata or archive changes were made. See the [dated evidence-gate log](audits/changes/2026-12-19-dvar-minin-serval-n17-1-evidence-gate-review.md) and [latest milestone handoff](audits/2026-12-18-milestone-register-and-handoff.md). Do not inspect captions / subtitles, alter covers, or change Japanese localisations; these remain creator-managed. N10 Batch 02 remains parked; never use vidIQ.
+
 > **Latest focused continuation:** [DVAR media review, Minin-Serval production-tool confirmation and N17.1 Studio Research validation](prompts/2026-12-19-dvar-minin-serval-n17-1-continuation.md). The latest checkpoint is also recorded in [the milestone handoff](audits/2026-12-18-milestone-register-and-handoff.md).
 
 # Continue ELI LAB YouTube work in a new chat
