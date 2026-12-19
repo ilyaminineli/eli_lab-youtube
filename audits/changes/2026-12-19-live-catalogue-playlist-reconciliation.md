@@ -21,9 +21,9 @@ The previous `2026-12-18-public-playlist-coverage-review.md` also listed 44 unpl
 
 The creator-supplied CSV at `data/snapshots/2026-12-18-eli-lab-channel-export.csv` remains a historical 119-row / 17-column snapshot, not a replacement for this connector read.
 
-## 2. Approval-gated high-confidence playlist tranche
+## 2. High-confidence playlist tranche — applied and verified
 
-All nine videos below remain public and currently have no playlist memberships. The recommendations are unchanged from the 18 December semantic review. This is a proposed tranche of **11 additions across 9 videos**; no playlist write was made.
+All nine videos below remain public and currently have no playlist memberships. The recommendations are unchanged from the 18 December semantic review. The creator approved and the platform applied this tranche: **11 additions across 9 videos**. All 11 were independently verified by a fresh playlist-centric read. Full details and playlist item IDs: [execution log](2026-12-19-playlist-coverage-tranche-execution.md).
 
 | Video ID | Work | Proposed existing playlist(s) | Evidence / rationale |
 | --- | --- | --- | --- |
@@ -37,7 +37,7 @@ All nine videos below remain public and currently have no playlist memberships. 
 | `5YdNlRgHuuk` | W — Experimental Video Collage | Video Art / Experimental Film (`PLLDIWztQf_Co`) | Creator-supplied stills and the description support archival associative video collage. |
 | `sVuzaGUlmkY` | Happy birthday, Hatsune Miku! — 初音ミク | Music / UTAU / Vocal Synth (`PLdqz7NYK4oF4`) | The bilingual description identifies a tribute featuring Hatsune Miku and Kasane Teto. |
 
-**Approval gate:** do not add any of these memberships until the creator approves the exact 11-addition set. If approved, re-read all nine videos for current public status and all 11 target memberships immediately before writing. Add one membership at a time and independently verify the result. This is a separate proposal; it does not reactivate the parked N10 Batch 02 proposal.
+**Execution:** all nine videos were re-read immediately before writing and all 11 target memberships were absent. Each add action succeeded. A stale video-filter read was not accepted as verification; a fresh playlist-centric read confirmed 11/11 memberships. Quota: 550 units. This separate tranche does not reactivate parked N10 Batch 02.
 
 ## 3. Category-only review
 
@@ -53,7 +53,7 @@ Fresh read at `2026-12-19T00:05:01Z`:
 
 Its longer upload `c9MV8CoR-Ls` — `geztålt — Sergaj (Official Video)` — is currently categorized Music (399 lifetime views) and is placed in Sound Art / Experimental Audio, CGI / 3D / Computer Art, and Video Art / Experimental Film.
 
-**Proposal:** category-only change for `xpfjvoySHk8`, Comedy → Music. Do not modify its title, description, tags, visibility or playlists. This still requires separate explicit approval.
+**Unchanged / approval still required:** category-only change for `xpfjvoySHk8`, Comedy → Music. The playlist approval did not authorize a category change; no category, title, description, tag, visibility or playlist field was changed in this review.
 
 ### Medium-confidence case — `997vBAqNjm0`
 
@@ -81,6 +81,8 @@ Metricool brand `9017699` is connected to YouTube channel `UCHGQDGcefrKtPa1kgjX2
 The 18 December checkpoint previously recorded 289 views and 2 gained / 1 lost. These returned aggregates differ; do not interpret the difference as a verified change in channel performance or merge the two snapshots. This is channel-level data only, not per-video, per-tag or playlist attribution. Metricool's video-level connector metrics were marked deprecated in its metric catalogue during this read.
 
 ## 6. Non-actions and continuation rules
+
+- The 11 approved playlist additions are applied and verified: [execution log](2026-12-19-playlist-coverage-tranche-execution.md).
 
 - No YouTube metadata, category, playlist, visibility, caption, thumbnail or channel-setting write was made in this reconciliation.
 - Do not replay any successful N01–N18.2, N17 Shorts-link or 12-item legacy-footer writes.
