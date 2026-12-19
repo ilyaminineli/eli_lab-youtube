@@ -87,7 +87,7 @@ A new archive cross-check resolves the work / dedication context that was missin
 - The current `pqX2p3AFLTM` upload is 10 seconds long, titled `Fighting Postmodernism (Official Basil Anniversary Video)`, and its description says it is a short anniversary video for Basil titled “Fighting Postmodernism”. The archive duplicate audit groups it with the other short anniversary edits from the same date.
 - The relation is strongly supported by title / date / description, but the archive `video_relations.json` has not assigned a canonicalWorkId to this exact short. The proposal is therefore restricted to the title, named recipient and short-anniversary format; it does not infer the clip's visual medium or sound.
 
-**Exact proposed additions:** `Fighting Postmodernism`, `Basil Ivanov`, `anniversary edit`.
+**Approved additions and execution:** `Fighting Postmodernism`, `Basil Ivanov`, `anniversary edit`.
 
 **Complete proposed replacement list** (all 18 current tags retained):
 
@@ -99,5 +99,17 @@ Ilya Minin, Eli, eli_lab, digital art, computer graphics art, experimental anima
 - Comma-joined length: 374 characters.
 - API-equivalent length including two quote characters per multi-word tag: **412/500**.
 - Pre-proposal live read at `2026-12-19T02:12:38`: Public; category Film & Animation; duration 10 seconds; current 18-tag list exactly matches the proposal baseline.
-- **No YouTube write was made.** Creator approval of this exact complete list is required before execution.
+- Creator approved the exact complete list. A fresh pre-write read at `2026-12-19T02:22:25` confirmed the 18-tag baseline, Public visibility, Film & Animation category and 10-second duration. The tag-only update returned success.
 
+
+
+### Execution — creator-approved Fighting Postmodernism tag update (19 December 2026)
+
+Applied to YouTube account `220317`, video `pqX2p3AFLTM`.
+
+- Pre-write tag set: exact 18-tag baseline shown above; video Public; category Film & Animation.
+- Submitted complete replacement: 21 tags; 374 comma-joined characters + 38 quote characters = **412/500 API-equivalent characters**.
+- Action response: `Updated tags of YouTube video pqX2p3AFLTM of account 220317.`
+- Follow-up read at `2026-12-19T02:22:33` returned 21 tags. Set membership matches the exact approved list, including all 18 original tags and additions `Fighting Postmodernism`, `Basil Ivanov`, `anniversary edit`. YouTube normalized tag order in the response.
+- Privacy remained Public and category remained Film & Animation.
+- Only the `tags` field was supplied. No title, description, category, playlist, privacy, caption, thumbnail or artwork field was changed. No successful write was replayed.
