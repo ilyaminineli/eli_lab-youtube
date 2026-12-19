@@ -786,3 +786,8 @@ The creator approved all four playlist additions and all three category correcti
 Full pre-write / action / verification record: [public catalogue coverage and category review](changes/2026-12-19-public-catalogue-coverage-and-category-review.md).
 
 Japanese localised metadata is creator-managed and was made manually by the creator. Do not alter those language-specific fields. REBIRTH's earlier title / tags / description update remains action-accepted but read-back pending because the connector still returned its pre-write snapshot; if the Japanese block is found in the default description on a fresh read, remove only that duplicate block, preserving the full English description. Do not replay the title / tags update.
+## REBIRTH — final independent read-back verified (19 December 2026)
+
+A later non-cached per-video read at 2026-12-19T02:41:44Z supersedes the earlier stale-cache caveat. The current record confirms the exact approved title `REBIRTH — Experimental Short Film | ELIAS ADAMS`, exact 22-tag replacement (all 22 approved tags present; 3D Animation, CGI, Cinema 4D and Unreal Engine absent), and the complete original English description with its four chapter markers and Art & Motion credit. No Japanese block was appended to the primary description. The video remains Public and Film & Animation. The manually managed Japanese language-specific localisation was not inspected or modified. No write was replayed.
+
+Full read-back and exact tag verification: [N18.2 catalogue-family follow-up review, Section 12](changes/2026-12-18-n18-2-catalogue-family-follow-up-review.md).
