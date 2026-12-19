@@ -775,3 +775,14 @@ The source-dependent N18.2 cases still open are DVAR – Ko Ki Ki (actual media 
 The exact current unassigned queue, descriptions / evidence, category baseline and write gates are in [the 19 December public catalogue coverage and category review](changes/2026-12-19-public-catalogue-coverage-and-category-review.md). No YouTube changes were made in this catalogue review.
 
 N18.2 source holds remain: DVAR – Ko Ki Ki requires a playable source / creator-provided footage to resolve dance vs animation; Minin-Serval requires creator / production-history confirmation for Gen-2 and Luma Labs. REBIRTH title / tags / default-description action is accepted but independent read-back remains pending. Continue excluding vidIQ; captions, cover artwork and Japanese localised metadata are creator-managed.
+## Approved playlist and category batch — completed and verified (19 December 2026)
+
+The creator approved all four playlist additions and all three category corrections in the 19 December catalogue review. All seven writes succeeded and have independent verification:
+
+- Added Winter Tale (`P-SJO5ZmFTo`), Spring Tale (`xTysVDBJwpE`), Baron (`JchqmZXJ6vQ`) and Insomnia (`C3VIPDPRKlg`) to `Video Art / Experimental Film` (`PLLDIWztQf_Co`). A separate playlist-centric read at `2026-12-19T02:41:01Z` confirmed all four memberships; all remained Public.
+- Changed geztålt — Sergaj (`xpfjvoySHk8`) from Comedy to Music; Micen — Breakfast (`GdSdsJz1VAc`) from Film & Animation to Music; EWP Project (`997vBAqNjm0`) from Comedy to Film & Animation. An independent video-filtered read at `2026-12-19T02:41:12Z` confirmed all three category values and Public visibility.
+- No writes were replayed. No other metadata fields were included. The remaining items in the unassigned queue were not force-placed; N10 Batch 02 remains parked.
+
+Full pre-write / action / verification record: [public catalogue coverage and category review](changes/2026-12-19-public-catalogue-coverage-and-category-review.md).
+
+Japanese localised metadata is creator-managed and was made manually by the creator. Do not alter those language-specific fields. REBIRTH's earlier title / tags / description update remains action-accepted but read-back pending because the connector still returned its pre-write snapshot; if the Japanese block is found in the default description on a fresh read, remove only that duplicate block, preserving the full English description. Do not replay the title / tags update.
