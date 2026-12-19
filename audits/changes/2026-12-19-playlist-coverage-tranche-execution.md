@@ -35,3 +35,6 @@ All nine target videos were freshly re-read immediately before writing. The read
 - No titles, descriptions, tags, categories, visibility settings, captions or artwork were changed.
 - The separate Sergaj category proposal (`xpfjvoySHk8`, Comedy → Music) was **not** approved by this batch and remains unchanged.
 - N10 Batch 02 (the parked 40-addition proposal) remains parked and was not executed.
+
+
+**Post-write catalogue reconciliation:** a fresh full-public read at `2026-12-19T00:11:29Z` returned 250 playlist rows representing 119 unique public videos. It confirms **84 videos with at least one playlist and 35 without** (previously 75 / 44). The added memberships appear in the refreshed inventory. No other membership change is asserted.
