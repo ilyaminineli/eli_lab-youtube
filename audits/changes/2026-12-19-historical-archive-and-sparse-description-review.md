@@ -220,3 +220,46 @@ The earlier descriptions derived from the old video-art interface (“Glitch Art
 - Existing tags (including slow-motion / reverse cues), Film & Animation category and privacy were left unchanged.
 
 Exact write payloads and verification limitation: [Winter / Spring Tale diptych metadata update](2026-12-19-winter-spring-tale-diptych-metadata-update.md).
+
+
+## 10. Tetopocalypsis source reconciliation — canonical identity confirmed; YouTube description draft prepared (19 December 2026)
+
+The earlier apparent archive conflict is now resolved at the work-identity level. The newer canonical archive repository contains matching records across `data/works.json` and `data/dossiers.json`:
+
+- Canonical work ID: `tetopocalypsis`; title: `Tetopocalypsis`; year: `2025`; status: `confirmed`.
+- Canonical summary: `Kasane Teto experimental gallery video / video-art work.`
+- Both records map the exact source video ID `LqmzfxUYRPI`.
+- `data/video_relations.json` records the exact Gallery Version title / source relationship.
+- `data/assets.json` documents the 10 primary and 6 additional Tetopocalypsis image files in the animation cluster.
+- The evidence is still intentionally limited: `data/media.json` has no selected media in `media/works/tetopocalypsis/`; its README describes the folder as reserved for real archival media; the dossier's process, materials, chronology, exhibitions, publications, technical notes and archival notes remain empty. `data/content_queue.json` still lists the work as HIGH priority with zero selected media. Therefore the work is confirmed, but its expanded history and archive-page media presentation remain unfinished.
+
+The older `eli_lab_official/ARCHIVE_INVENTORY.md` wording that treated the work as unverified was stale. It has now been corrected on `main` to distinguish confirmed work identity from the still-incomplete dossier / media integration. No site page or image assets were changed.
+
+### Current YouTube record
+
+A current Windsor.ai read returned `LqmzfxUYRPI` as Public, category Film & Animation, with title `Kasane Teto - Tetopocalypsis (Gallery Version)`. The description still contains the placeholder `I will provide more information soon` and five existing marker lines. The read timestamp was `2026-12-19T02:10:56`.
+
+### Conservative description proposal — not submitted
+
+The following removes only the temporary placeholder and adds the confirmed year / work classification. It preserves all existing marker labels, hashtags, and creator links:
+
+```text
+Tetopocalypsis (Gallery Version)
+
+A 2025 experimental gallery video / video-art work featuring Kasane Teto.
+
+#videoart #art #kasaneteto
+00:00 - Start
+00:52 - Marker 3
+01:48 - Marker 4
+03:05 - Marker 2
+04:32 - Marker 1
+
+Follow Eli:
+Instagram: @magnetic_demon
+Telegram: @ilyaminineli
+```
+
+Only the description field is proposed. The title, 25 existing tags (including the Tetoris-related terms), category, Public visibility and all five marker lines are deliberately unchanged. The source record does not explain the marker numbering or establish more detailed process / exhibition context, so no further language is invented.
+
+**Approval required before any YouTube write.** The exact draft above is prepared for creator review; no public description change has been made.
