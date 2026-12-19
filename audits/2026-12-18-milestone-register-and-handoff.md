@@ -608,7 +608,7 @@ A full-public Windsor.ai read fetched at `2026-12-19T00:11:29Z` returned 250 pla
 
 **Next archive-navigation proposal:** [ELIAS ADAMS Archive playlist proposal](changes/2026-12-19-elias-adams-archive-playlist-proposal.md) identifies 10 currently unassigned public uploads whose current metadata explicitly credits ELIAS ADAMS as artist / release. The existing `ELIAS ADAMS Archive` playlist contains archive-era releases and associated historical works; it is better supported than adding these records to a generic Sound Art list. The exact 10 additions are approval-gated; no playlist writes were made. Micen, Magnetic Demon, Creative Search, cryptic studies and equipment review records are deliberately excluded where authorship / archival fit is uncertain.
 
-**N13 remains media/context-gated:** current metadata review alone does not authorize expanding `Eli 2021`, `Eli 2022`, `I'm scared`, `1_01` or `Countdown 9`. An exact-ID public search for the Winter / Spring Fairy Tale, Fight With Demon, Experimental Video Study and tensh1 records returned no useful indexed source evidence in this pass. Keep canonical minimalist language and identifiers unchanged until the creator supplies context / media.
+**N13 remains media/context-gated:** current metadata review alone does not authorize expanding `I'm scared`, `1_01` or `Countdown 9`. Winter Tale and Spring Tale have since been corrected from the creator's bilingual catalogue and clarified diptych / slow-motion context. An exact-ID public search for the Winter / Spring Fairy Tale, Fight With Demon, Experimental Video Study and tensh1 records returned no useful indexed source evidence in this pass. Keep canonical minimalist language and identifiers unchanged until the creator supplies context / media.
 
 **Still owner-side / integration-limited:** N11 native Shorts Related-video settings, N12 caption-track QA, N15 channel homepage section order, N17.1 per-query Studio Research evidence, and the Depeche Mode restriction notice require Studio-side action / information. No such work was represented as completed. Preserve all verified N17 / N18.2 edits, 11 playlist additions, 12 footer cleanups, Shorts companion links, and keep N10 Batch 02 parked. Continue excluding vidIQ.
 
@@ -640,4 +640,21 @@ The creator approved the ten-video ELIAS ADAMS Archive proposal and the separate
 - Quota: 550 YouTube API units.
 - Execution log: [historical archive playlist execution](changes/2026-12-19-historical-archive-playlist-execution.md).
 
-Winter Story and Spring Story description drafts remain approval-gated and unchanged. The Tetopocalypsis status conflict remains held. N10 Batch 02 remains parked; existing playlists were not renamed or removed. The creator still handles subtitles and covers. Continue excluding vidIQ.
+Winter Tale and Spring Tale titles / descriptions were subsequently corrected and submitted to YouTube; see the Tale Diptych execution log for the connector cache limitation. The Tetopocalypsis status conflict remains held. N10 Batch 02 remains parked; existing playlists were not renamed or removed. The creator still handles subtitles and covers. Continue excluding vidIQ.
+
+
+## 19 December 2026 — Tale Diptych metadata corrected
+
+The creator clarified that the original titles are **Winter Tale** (2021) and **Spring Tale** (2022), paired as a video-art diptych built around a slow-motion study. The user-provided English and Russian *Moving Image Works* catalogues list both works together in group 06 (Tale Diptych / «Сказки»).
+
+Applied to YouTube account `220317`:
+- `P-SJO5ZmFTo`: title → `Winter Tale`; description updated to a concise winter slow-motion / reverse-motion video-art study, paired with Spring Tale (2022) and linking to it.
+- `xTysVDBJwpE`: title → `Spring Tale`; description updated to the corresponding spring video-art study, paired with Winter Tale (2021) and linking to it.
+
+The old interface labels “Glitch Art Experiment” and “Abstract Shapes Animation” were superseded by the creator's corrected work framing. No other videos or metadata were changed. Existing tags, category, privacy and playlist state were preserved.
+
+Both YouTube update actions returned success. The pre-write read was fresh at `2026-12-19T01:49:58`; immediate read-back returned the same cached pre-write values, and the public watch pages could not be fetched in this session. Independent fresh read-back is still pending connector cache refresh; do not replay either write.
+
+Execution log: [Winter / Spring Tale diptych metadata update](changes/2026-12-19-winter-spring-tale-diptych-metadata-update.md).
+
+The rest of the 41-work / 8-group bilingual catalogue should be used as a creator-supplied source of canonical names, years, group relations and concise descriptions for subsequent metadata review. It does not authorize rewriting unrelated entries without matching the exact YouTube video and preserving the creator's wording.
