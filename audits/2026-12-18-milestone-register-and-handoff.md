@@ -674,12 +674,15 @@ The creator requested execution of the canonical names and tag alignment for the
 No other catalogue titles or tags were changed in this pass. Continue using the creator's *Moving Image Works* catalogue as the canonical source for future work-by-work alignment; match exact video IDs and distinguish full works from Shorts / alternate versions.
 
 
-## 19 December 2026 — Moving Image Works tag review
+## 19 December 2026 — Moving Image Works catalogue-led tag review and execution
 
-A catalogue-led tag review was prepared against the creator's bilingual *Moving Image Works* catalogue (41 works / 8 groups) and the live YouTube metadata. Six exact additions-only tag sets are proposed for Afterparty, Enlightenment I, Bogorodskoye, Triple Baka, Pleiir and The Kuleshov Effect. Each retains the full existing tag list and adds only terms directly supported by the catalogue. All proposed strings remain within YouTube's 500-character tag limit.
+The creator approved all six exact additions-only tag sets from the bilingual *Moving Image Works* catalogue (41 works / 8 groups). Four updates were successfully applied and independently read back; two records remain unchanged because the YouTube API's actual tag-length calculation exceeds 500 characters.
 
-- Proposal: [Moving Image Works catalogue-led tag review](changes/2026-12-19-moving-image-catalogue-tag-review.md).
-- No YouTube writes were made in this review; exact creator approval is required before applying the six complete replacement lists.
-- Nature (2019) has clear missing haiku terms, but its existing tag list is already 455 characters; adding all three would exceed the 500-character limit. No tags were removed to make room.
+- Proposal and execution detail: [Moving Image Works catalogue-led tag review](changes/2026-12-19-moving-image-catalogue-tag-review.md).
+- **Applied and read-back verified:** Afterparty `3VlOyJrGz9I` (14 tags); Enlightenment I `j1hq6xUp420` (23); Triple Baka `MK1-yavSP3k` (20); Pleiir `fVjXju_4J5E` (15). All original tags were retained and all approved additions appear in the read-back.
+- **Bogorodskoye** `_KpvIF-fgs8`: YouTube rejected the request with HTTP 400 `invalidTags`. Its effective API count is 504/500, because each multi-word tag incurs two additional quote characters in the API's length calculation. The read-back confirms no change; its original 24 tags remain.
+- **The Kuleshov Effect** `XKdVkUc8q80`: not submitted after correcting the same calculation. The full proposed set is 517/500; the original 36 tags remain.
+- The first draft's raw comma-joined counts (454 and 485) were not the API-equivalent counts. The proposal now records corrected effective counts for all six lists; the four applied sets are safely below the limit.
+- Nature (2019) remains unchanged: its existing set still cannot accept the planned haiku additions without prioritization.
 - Existing N09 holds and media-dependent tag decisions remain held. No speculative cleanup of Mudak, Tetopocalypsis, Story of One Temptation, legacy ELIAS ADAMS releases, or culturally / archivally significant terms.
-- Creator-owned covers and subtitles remain out of scope. Continue excluding vidIQ.
+- No titles, descriptions, categories, playlists, privacy settings, captions, thumbnails or artwork were changed. Creator-owned covers and subtitles remain out of scope. Continue excluding vidIQ.
