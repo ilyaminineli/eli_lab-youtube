@@ -672,3 +672,14 @@ The creator requested execution of the canonical names and tag alignment for the
 - Exact arrays and verification note: [Winter / Spring Tale diptych metadata update](changes/2026-12-19-winter-spring-tale-diptych-metadata-update.md).
 
 No other catalogue titles or tags were changed in this pass. Continue using the creator's *Moving Image Works* catalogue as the canonical source for future work-by-work alignment; match exact video IDs and distinguish full works from Shorts / alternate versions.
+
+
+## 19 December 2026 — Moving Image Works tag review
+
+A catalogue-led tag review was prepared against the creator's bilingual *Moving Image Works* catalogue (41 works / 8 groups) and the live YouTube metadata. Six exact additions-only tag sets are proposed for Afterparty, Enlightenment I, Bogorodskoye, Triple Baka, Pleiir and The Kuleshov Effect. Each retains the full existing tag list and adds only terms directly supported by the catalogue. All proposed strings remain within YouTube's 500-character tag limit.
+
+- Proposal: [Moving Image Works catalogue-led tag review](changes/2026-12-19-moving-image-catalogue-tag-review.md).
+- No YouTube writes were made in this review; exact creator approval is required before applying the six complete replacement lists.
+- Nature (2019) has clear missing haiku terms, but its existing tag list is already 455 characters; adding all three would exceed the 500-character limit. No tags were removed to make room.
+- Existing N09 holds and media-dependent tag decisions remain held. No speculative cleanup of Mudak, Tetopocalypsis, Story of One Temptation, legacy ELIAS ADAMS releases, or culturally / archivally significant terms.
+- Creator-owned covers and subtitles remain out of scope. Continue excluding vidIQ.
