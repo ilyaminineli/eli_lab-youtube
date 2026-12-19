@@ -611,3 +611,18 @@ A full-public Windsor.ai read fetched at `2026-12-19T00:11:29Z` returned 250 pla
 **N13 remains media/context-gated:** current metadata review alone does not authorize expanding `Eli 2021`, `Eli 2022`, `I'm scared`, `1_01` or `Countdown 9`. An exact-ID public search for the Winter / Spring Fairy Tale, Fight With Demon, Experimental Video Study and tensh1 records returned no useful indexed source evidence in this pass. Keep canonical minimalist language and identifiers unchanged until the creator supplies context / media.
 
 **Still owner-side / integration-limited:** N11 native Shorts Related-video settings, N12 caption-track QA, N15 channel homepage section order, N17.1 per-query Studio Research evidence, and the Depeche Mode restriction notice require Studio-side action / information. No such work was represented as completed. Preserve all verified N17 / N18.2 edits, 11 playlist additions, 12 footer cleanups, Shorts companion links, and keep N10 Batch 02 parked. Continue excluding vidIQ.
+
+
+## 19 December 2026 — historical archive and sparse-description review
+
+The Depeche Mode cover `wPzSisEuKkY` is now Unlisted; the YouTube read-back confirms the privacy change. The resulting live public catalogue contains 118 unique public videos.
+
+- New review: [Historical archive and sparse-description review](changes/2026-12-19-historical-archive-and-sparse-description-review.md).
+- **ELIAS ADAMS Archive:** the existing exact ten-video proposal has been revalidated against a fresh YouTube read at `2026-12-19T00:19:20Z`; all ten are still Public and unassigned. All ten IDs are directly listed as source IDs in canonical archive work records. No playlist writes made.
+- **Geztålt:** `55Hi5qjUAto` (GEZTÅLT - Fight With Demon) is a confirmed source video for the Geztålt project, remains Public and unassigned, and is absent from the existing `geztålt` playlist. Propose one separate addition to `PLdASvbNS2CXA`; preserve the current fragment `I'm scared` unchanged.
+- **Winter / Spring Fairy Tale:** the old video-art interface provides exact descriptions for Winter Story (Glitch Art Experiment / digital glitches and data decay) and Spring Story (Abstract Shapes Animation / fluid motion study of spatial relationships). Exact conservative description drafts are in the report; neither was applied.
+- **Sparse records held:** preserve `I'm scared`, `1_01`, `Countdown 9`, the encoded EYES SEQUE text and Magnetic Demon title-only description pending actual media / source context. Afterparty is not sparse; Found Tape already has a complete logline; The Postman repetition is preserved pending media review.
+- **Tetopocalypsis:** the newer `eli_lab-archive/data/works.json` has a confirmed minimal work description, while `eli_lab_official/ARCHIVE_INVENTORY.md` still says the project metadata/page require verification. Hold the public description until that source conflict is reconciled.
+- **Archive data integrity:** fixed a leading-apostrophe typo in the tensh1 video ID across the archive CSV, three JSON indexes, catalog map and unclassified-audit document. All three JSONs parse; read-back has zero malformed occurrences. The YouTube video itself was not changed. [Correction log](https://github.com/ilyaminineli/eli_lab-archive/blob/main/research/audit/2026-12-19-tensh1-id-correction.md).
+
+No description or playlist writes were made in this review. The exact pending approval gates are in the report. Keep N10 Batch 02 parked and continue excluding vidIQ.
