@@ -752,3 +752,11 @@ A fresh read of ivePQpesR0w confirms the Public title Geztålt — Minin-Serval 
 The archive's Geztålt dossier maps this exact video ID and credits Ilya Minin (Eli), but has empty process, materials and technical_notes. It does not substantiate the two tool-specific tags Gen-2 and Luma Labs. Both remain unverified; no tag edit was made and no production tool has been inferred from "generative moving images". The exact findings are in [the N18.2 catalogue-family follow-up review](changes/2026-12-18-n18-2-catalogue-family-follow-up-review.md).
 
 Open N18.2 source-dependent cases: creator confirmation of whether Gen-2 and Luma Labs were actually used for Minin-Serval; actual media review for DVAR – Ko Ki Ki. REBIRTH's source correction and proposed YouTube edits are documented separately and remain approval-gated.
+
+## N18.2 — REBIRTH YouTube metadata update accepted (19 December 2026)
+
+The creator approved all three prepared REBIRTH metadata changes. On 2026-12-19, the YouTube video-details update for sFDSXxvOOHw returned success for the proposed title, complete 22-tag set and English-plus-Japanese description. The English description was preserved, with Japanese appended; the four chapter markers and Art & Motion credit were retained.
+
+The immediate post-write connector read returned the same pre-write snapshot timestamp (2026-12-19T02:29:00) and the old title, old 26-tag set and English-only description. This is a stale snapshot, not a confirmed failed write. Record the update as action-accepted; independent read-back verification is pending. Do not replay the write. The YouTube watch page was inaccessible in the browser tool at verification time. Exact baseline, submitted values and caveat: [N18.2 catalogue-family follow-up review](changes/2026-12-18-n18-2-catalogue-family-follow-up-review.md).
+
+The source-dependent N18.2 cases still open are DVAR – Ko Ki Ki (actual media review) and Minin-Serval (production confirmation for Gen-2 / Luma Labs). Continue excluding vidIQ.
