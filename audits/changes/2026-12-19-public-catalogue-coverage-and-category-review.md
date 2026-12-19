@@ -4,7 +4,7 @@
 **Branch:** `main`  
 **Account:** Windsor.ai `220317`  
 **Read timestamps:** `2026-12-19T02:35:10Z` (catalogue / playlists); `2026-12-19T02:34:50Z` (category candidates).  
-**Status:** read-only review; all proposals approval-gated. No YouTube writes were made in this pass.
+**Status:** review and approved execution complete; all seven changes independently read-back verified.
 
 ## 1. Current inventory
 
@@ -101,8 +101,43 @@ Minin-Serval and DVAR remain source-dependent N18.2 holds: Gen-2 / Luma Labs pro
 
 ## 5. Approval / execution guardrails
 
-- No YouTube writes were made in this review.
-- The four playlist additions require approval of the exact pairs. Before each addition, reread Public status and current membership, add once, then verify per-video membership.
-- The three category-only changes require approval and a fresh individual pre-write read; change category only.
+- The approved four playlist additions and three category-only changes are completed and recorded in Section 6 below.
+- All target videos were checked Public immediately before their individual writes. Playlist actions were followed by an independent playlist-centric read; category actions by an independent video-filtered read.
+- No other field was changed in the playlist / category batch.
 - Do not resume N10 Batch 02, create new playlists, or place every remaining video for coverage's sake.
 - Continue excluding vidIQ. Japanese localisation, captions and cover artwork remain creator-managed.
+
+## 6. Approved execution — playlist additions and category corrections (19 December 2026)
+
+The creator approved all four playlist pairs and all three category-only changes. Each item was handled individually with an immediate pre-write read, one write, and a later independent read-back.
+
+### Playlist additions
+
+All four add actions returned success. The initial per-video read-back was served from the pre-write snapshot. A separate playlist-centric query at `2026-12-19T02:41:01Z` independently confirmed all four memberships in `Video Art / Experimental Film` (`PLLDIWztQf_Co`); every record remained Public.
+
+| Video | Action | Verification |
+| --- | --- | --- |
+| `P-SJO5ZmFTo` — Winter Tale | Add to `PLLDIWztQf_Co`; accepted; playlist item `UExMRElXenRRZl9Dby5GNjAwN0Y0QTFGOTVDMEMy` | Present in playlist-centric read at `02:41:01Z` |
+| `xTysVDBJwpE` — Spring Tale | Add to `PLLDIWztQf_Co`; accepted; playlist item `UExMRElXenRRZl9Dby5CQkEwRDA0MDkwNUM2MDY1` | Present in playlist-centric read at `02:41:01Z` |
+| `JchqmZXJ6vQ` — Baron | Add to `PLLDIWztQf_Co`; accepted; playlist item `UExMRElXenRRZl9Dby4wNEU1MTI4NkZEMzVBN0JF` | Present in playlist-centric read at `02:41:01Z` |
+| `C3VIPDPRKlg` — Insomnia | Add to `PLLDIWztQf_Co`; accepted; playlist item `UExMRElXenRRZl9Dby4wMTYxQzVBRDI1NEVDQUZE` | Present in playlist-centric read at `02:41:01Z` |
+
+### Category-only corrections
+
+All three updates returned success. An independent video-filtered read at `2026-12-19T02:41:12Z` returned the intended category labels for every target and confirmed they remained Public.
+
+| Video | Previous category | Submitted category ID | Verified category |
+| --- | --- | ---: | --- |
+| `xpfjvoySHk8` — geztålt — Sergaj | Comedy | `10` | Music |
+| `GdSdsJz1VAc` — Micen — Breakfast (Завтрак) | Film & Animation | `10` | Music |
+| `997vBAqNjm0` — EWP Project | Comedy | `1` | Film & Animation |
+
+Only the category field was supplied for these three actions. No title, description, tags, playlist memberships, privacy, subtitles or thumbnail fields were changed.
+
+### Final disposition
+
+- All 4 playlist placements are independently verified.
+- All 3 category changes are independently verified.
+- No action was replayed.
+- The rest of the 23-video unassigned queue remains curated / unassigned; no blanket placement was applied.
+- N10 Batch 02 remains parked. Japanese language-specific localisation remains creator-managed.
