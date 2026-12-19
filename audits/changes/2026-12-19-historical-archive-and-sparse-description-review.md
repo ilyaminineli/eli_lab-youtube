@@ -1,0 +1,164 @@
+# Historical archive and sparse-description review — 19 December 2026
+
+**Repository:** `ilyaminineli/eli_lab-youtube`  
+**Branch:** `main`  
+**Live YouTube account:** Windsor.ai `220317`  
+**Live metadata snapshot:** `2026-12-19T00:19:49Z` for the sparse-record sample; archive-placement target sample at `2026-12-19T00:19:20Z`.  
+**Cross-check sources:** `ilyaminineli/eli_lab-archive` and `ilyaminineli/eli_lab_official`.  
+**Status:** review and proposals only. No description or playlist writes were made in this review.
+
+## 1. Current catalogue scope
+
+The Depeche Mode cover `wPzSisEuKkY` is now Unlisted, verified by a YouTube read-back. A refreshed public catalogue therefore contains 118 unique public videos, with 34 still unassigned to playlists. The prior 119-public-video baseline has been superseded by this privacy change.
+
+## 2. Historical ELIAS ADAMS archive proposal — revalidated
+
+The existing [10-video ELIAS ADAMS Archive proposal](2026-12-19-elias-adams-archive-playlist-proposal.md) remains exact and current:
+
+- Ten target videos were freshly re-read at `2026-12-19T00:19:20Z`.
+- All ten remain Public and unassigned.
+- All ten source IDs match `video_source_ids` in the canonical archive registry `eli_lab-archive/data/works.json`.
+- Their canonical archive work IDs and statuses are appended to the proposal.
+- Exact proposed destination: `ELIAS ADAMS Archive` (`PLaxbt4XxsbdY`).
+- No playlist writes were made.
+
+This proposal intentionally excludes Micen / Breakfast, the Muscarine 421N review, Creative Search for ELIAS ADAMS, Magnetic Demon and other records where artist identity / release role or archival fit is not established strongly enough.
+
+## 3. Additional Geztålt archive candidate
+
+### `55Hi5qjUAto` — GEZTÅLT - Fight With Demon
+
+Fresh YouTube read at `2026-12-19T00:19:20Z` confirms:
+
+- Public; 2:21; category Music; currently no playlists.
+- Current description is exactly `I'm scared`.
+- `eli_lab-archive/data/works.json` includes this ID in the confirmed Geztålt project's `video_source_ids`.
+- `VIDEO_CATALOG_MAP.md` marks it as related to `geztalt`.
+- The existing `geztålt` playlist is `PLdASvbNS2CXA`; a fresh playlist-centric read at `2026-12-19T00:19:21Z` confirms that this ID is not already present.
+
+**Proposal:** add this one video to the existing `geztålt` playlist. Keep `I'm scared` unchanged: it may be an intentional fragment, and no fuller work-specific description has been confirmed.
+
+This is a separate one-item proposal, not part of the ten-video ELIAS ADAMS Archive batch. No write was made.
+
+## 4. Sparse-description review and exact findings
+
+### A. Winter Story — description can be improved from an archived source
+
+- Video: `P-SJO5ZmFTo`
+- Current title: `A Winter Fairy Tale (Зимняя Сказка)`
+- Current description: `Eli 2021`
+- Current archive folder: `media/works/winter-story/`
+
+The older `eli_lab_official/html/extra/videoart.html` identifies this exact video as **“Glitch Art Experiment”** and describes its subject as playing with digital glitches and distortion effects to emulate data decay. The canonical work record in `eli_lab-archive/data/works.json` identifies it as `Winter Story`, 2021.
+
+**Proposed complete description (not applied):**
+
+```text
+A glitch-art experiment using digital glitches and distortion effects to evoke data decay.
+
+Зимняя Сказка (Winter Story), 2021.
+```
+
+This uses the archived description of the exact video, not an inferred synopsis.
+
+### B. Spring Story — description can be improved from an archived source
+
+- Video: `xTysVDBJwpE`
+- Current title: `A Spring Fairy Tale (Весенняя Сказка)`
+- Current description: `Eli 2022`
+- Current archive folder: `media/works/spring-story/`
+
+The older `eli_lab_official/html/extra/videoart.html` identifies this exact video as **“Abstract Shapes Animation”** and describes it as a fluid motion study with abstract shapes exploring spatial relationships. The canonical work record identifies `Spring Story`, 2022.
+
+**Proposed complete description (not applied):**
+
+```text
+An abstract-shapes animation and fluid motion study exploring spatial relationships.
+
+Весенняя Сказка (Spring Story), 2022.
+```
+
+This is grounded in the exact archived entry and does not add unverified production details.
+
+### C. Fight With Demon — preserve the one-line phrase
+
+- Video: `55Hi5qjUAto`
+- Current description: `I'm scared`
+- Canonical archive relation: Geztålt project (confirmed).
+
+No source establishes whether the phrase is a lyric, caption, title fragment or intentionally minimal description. Preserve it. The playlist suggestion above is supported by the project's source list, not by an invented description.
+
+### D. Experimental Video Study — preserve identifier and tags
+
+- Video: `4iDHaZ6RXg4`
+- Current description: `1_01`
+- Archive candidate ID: `video-study-1`, not a confirmed canonical work.
+- Current tags are five hash-like strings.
+
+The archive has no confirmed work record explaining the code or tags. Preserve the title, `1_01` and all five tags until the source plate / project record is checked. Do not replace them with generic SEO tags.
+
+### E. tensh1 — preserve the title and Countdown 9
+
+- Video: `-0PSfYzfCto`
+- Current title: `↹➑∑∷ᆰ⇝ tensh1`
+- Current description: `Countdown 9`
+- Archive status: candidate work `tensh1`, not a confirmed canonical record.
+
+The source catalogue provides no further context establishing whether `Countdown 9` is a chapter marker, work fragment or placeholder. Preserve it.
+
+### F. Tetopocalypsis (Gallery Version) — archive conflict; hold
+
+- Video: `LqmzfxUYRPI`
+- Current description begins with `Tetopocalypsis (Gallery Version)` and contains `I will provide more information soon`, followed by five timestamp / marker lines.
+- Newer `eli_lab-archive/data/works.json` contains a confirmed work record describing it as a Kasane Teto experimental gallery video / video-art work.
+- However, `eli_lab_official/ARCHIVE_INVENTORY.md` still says the Tetopocalypsis image cluster is identifiable but the project metadata / page needs verification.
+
+These two archive sources disagree on the degree of confirmation. Do not remove the placeholder or rewrite the public description until the canonical record's evidence / status is reconciled. Retain all five timestamp markers in any future replacement.
+
+### G. Other historical records
+
+| Video | Current description | Review disposition |
+| --- | --- | --- |
+| `3oamvbU_wmE` — EYES SEQUE… | Encoded-looking alphanumeric string | Preserve. It may be part of the work's text / visual language; no source interpretation found. |
+| `lq6aIPjuTcw` — Magnetic Demon | Repeats the title only | Hold for media / source review; archive relation alone does not establish a synopsis. |
+| `iegoR8KeFcc` — The Postman | Repeats “The Postman” many times | Preserve pending media review; repetition may be intentional. |
+| `3VlOyJrGz9I` — Afterparty | Substantial description of Chaplin's *The Cure* and the creator's radical re-edit | Not sparse. No edit recommended. |
+| `zLqJ2I8nlPg` — The Doshirak Thief 2 | Factual Doshirak brand-history text | Possible description / work mismatch, but no synopsis or media context to correct it safely. Hold. |
+| `w5zqAkpGa_c` — Found Tape | Complete story logline | No description edit required. The canonical archive work is confirmed. |
+| `OJjkh9s5bpw` — Creative Search for ELIAS ADAMS | Full contextual description | Not sparse; keep. |
+| `25iX75ntROo` — Muscarine 421N review | Identifies instrument, collaborator and track link | Not sparse; keep the Danya Chronic / KNOB TECH and track context. |
+| `GdSdsJz1VAc` — Micen — Breakfast | Release metadata and tracklisting | Not sparse; preserve Micen as credited artist. |
+
+No speculative rewrites are prepared for the items in the hold list.
+
+## 5. Archive data integrity repair
+
+The `tensh1` ID appeared with a stray leading apostrophe in six archive files, despite its URL and thumbnail URLs containing the correct ID `-0PSfYzfCto`. The ID was corrected in:
+
+- `eli_lab-archive/Ilya-Minin-Eli.csv`
+- `data/video_context.json`
+- `data/video_candidates.json`
+- `data/video_relations.json`
+- `VIDEO_CATALOG_MAP.md`
+- `research/audit/video-unclassified.md`
+
+All three JSON files parse successfully after the change; read-back confirms the corrected ID and zero malformed occurrences in each file. The existing `updated: 2026-09-23` values remain unchanged because the underlying 126-row export was not refreshed; only one identifier was corrected. Correction log: [tensh1 ID correction](https://github.com/ilyaminineli/eli_lab-archive/blob/main/research/audit/2026-12-19-tensh1-id-correction.md).
+
+No YouTube video metadata was changed for this repair.
+
+## 6. Approval-gated next actions
+
+1. Approve the ten ELIAS ADAMS Archive playlist additions in [the existing exact proposal](2026-12-19-elias-adams-archive-playlist-proposal.md).
+2. Separately approve `55Hi5qjUAto` → `geztålt` (`PLdASvbNS2CXA`).
+3. Approve the exact Winter Story and Spring Story description replacements above, or keep their minimalist current descriptions.
+4. Resolve the Tetopocalypsis archive-status conflict before changing its description.
+
+Immediately reread target privacy and memberships before any playlist write; change only the approved field; independently read back every write. Preserve N10 Batch 02 as parked.
+
+## 7. Explicit non-actions
+
+- No playlist placements or description rewrites were applied in this review.
+- No titles, tags, categories, captions, thumbnails or artwork were changed.
+- Depeche Mode cover `wPzSisEuKkY` remains Unlisted; this was the separate creator-directed privacy change and was already verified.
+- Preserve previous N17 / N18.2 updates, the eleven playlist additions and the twelve legacy-footer cleanups.
+- Continue excluding vidIQ.
