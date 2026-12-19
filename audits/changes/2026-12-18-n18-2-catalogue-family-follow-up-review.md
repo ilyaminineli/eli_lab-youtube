@@ -201,3 +201,24 @@ A fresh per-video read at 2026-12-19T02:27:06 returned video ivePQpesR0w as Publ
 The canonical archive confirms the exact video ID as part of Geztålt in data/works.json, data/dossiers.json and data/video_relations.json. The dossier credits Ilya Minin (Eli) and includes the video in its source_video_ids, but its process, materials and technical_notes arrays are empty. The older CSV / video_context snapshot contains a generic promotional description and does not document software use.
 
 **Disposition:** keep the Geztålt relationship and supported generative-video / video-synthesis vocabulary. Gen-2 and Luma Labs remain unverified production-tool tags; do not infer either tool from the phrase "generative moving images". No YouTube write was made. A creator production-history confirmation is needed before retaining or removing those two tool names. DVAR – Ko Ki Ki remains held for actual media review.
+
+### Execution — creator-approved REBIRTH metadata update (19 December 2026)
+
+The creator explicitly approved the complete REBIRTH YouTube proposal. A fresh immediate pre-write read at 2026-12-19T02:29:00 returned the exact prior values:
+
+- Video: sFDSXxvOOHw; Public; Film & Animation; 20:43.
+- Previous title: REBIRTH — Experimental CGI Film | ELIAS ADAMS.
+- Previous tag count: 26.
+- The existing English description, four chapter markers and Art & Motion credit were intact.
+
+Submitted together in one YouTube video-details update:
+
+1. Title: REBIRTH — Experimental Short Film | ELIAS ADAMS.
+2. Complete 22-tag replacement, retaining the other 22 tags and removing only 3D Animation, CGI, Cinema 4D, Unreal Engine.
+3. Description: preserved the entire existing English text verbatim and appended the Japanese translation, with the same four chapter markers and Art & Motion credit.
+
+The update action returned: Updated title, description, tags of YouTube video sFDSXxvOOHw of account 220317.
+
+**Read-back caveat:** the immediate follow-up connector read returned the same data_fetched_at=2026-12-19T02:29:00 snapshot as the pre-write read, with all three pre-write values still present. This is a stale connector snapshot, not evidence that the update failed. The update action was accepted, but independent post-write verification remains pending. Do not replay any part of the successful update. Retry only a read when the connector cache has refreshed or another independent current source is available.
+
+The YouTube watch page was not accessible in the browser tool during this verification attempt. Privacy remained Public and category remained Film & Animation in the returned snapshot; the update request did not include either field. Duration and chapter markers were not targeted.
