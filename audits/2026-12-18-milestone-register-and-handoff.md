@@ -713,3 +713,17 @@ A source recheck resolved the work / recipient information for `pqX2p3AFLTM` wit
 - A complete additions-only 21-tag list is prepared, adding only `Fighting Postmodernism`, `Basil Ivanov` and `anniversary edit`. API-equivalent length is 412/500; all existing tags are preserved.
 - **Not applied:** exact creator approval is still required. Full baseline, source reasoning and replacement list: [N18.2 catalogue-family follow-up review](changes/2026-12-18-n18-2-catalogue-family-follow-up-review.md).
 - `N0LQomFjYAY` (DVAR – Ko Ki Ki) remains held because metadata identifies a dance video but does not settle animation / compositing. REBIRTH and Minin-Serval tool-specific tags remain held pending production evidence. No media was claimed as viewed.
+
+
+## N18.2 — Fighting Postmodernism anniversary edit tags applied and verified (19 December 2026)
+
+The creator approved the exact 21-tag replacement for `pqX2p3AFLTM` (Fighting Postmodernism (Official Basil Anniversary Video)).
+
+- Immediate pre-write read at `2026-12-19T02:22:25` confirmed the complete 18-tag baseline, Public visibility, Film & Animation category and 10-second duration.
+- Added `Fighting Postmodernism`, `Basil Ivanov`, and `anniversary edit`, preserving every existing tag.
+- YouTube update action returned success. Effective tag length: 412/500 API-equivalent characters.
+- Follow-up read at `2026-12-19T02:22:33` returned 21 tags with exact set equality after normalizing order; all 18 previous tags and all 3 additions are present. Privacy and category remained unchanged.
+- Only the tags field was written. No description, title, category, playlist, privacy, caption, thumbnail or artwork field was changed.
+- Exact list, source rationale and execution record: [N18.2 catalogue-family follow-up review](changes/2026-12-18-n18-2-catalogue-family-follow-up-review.md).
+
+This closes the metadata-only N18.2 review for this anniversary-edit candidate. DVAR – Ko Ki Ki still requires actual media review to resolve its dance / animation distinction. REBIRTH and Minin-Serval production-tool tags remain held pending source evidence. N17.1 Studio Research evidence remains owner-side; N10 Batch 02 remains parked. Continue excluding vidIQ.
