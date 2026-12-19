@@ -626,3 +626,18 @@ The Depeche Mode cover `wPzSisEuKkY` is now Unlisted; the YouTube read-back conf
 - **Archive data integrity:** fixed a leading-apostrophe typo in the tensh1 video ID across the archive CSV, three JSON indexes, catalog map and unclassified-audit document. All three JSONs parse; read-back has zero malformed occurrences. The YouTube video itself was not changed. [Correction log](https://github.com/ilyaminineli/eli_lab-archive/blob/main/research/audit/2026-12-19-tensh1-id-correction.md).
 
 No description or playlist writes were made in this review. The exact pending approval gates are in the report. Keep N10 Batch 02 parked and continue excluding vidIQ.
+
+
+## 19 December 2026 — historical archive playlist tranche applied
+
+The creator approved the ten-video ELIAS ADAMS Archive proposal and the separate GEZTÅLT - Fight With Demon addition. All 11 playlist-add actions returned success.
+
+- Ten ELIAS ADAMS archive works were added to `ELIAS ADAMS Archive` (`PLaxbt4XxsbdY`).
+- `55Hi5qjUAto` — GEZTÅLT - Fight With Demon — was added to `geztålt` (`PLdASvbNS2CXA`).
+- Pre-write checks confirmed all 11 Public and unassigned. Post-write per-video reads returned the expected playlist IDs and titles for all 11.
+- The connector returned a cache notice; the playlist-filtered aggregate endpoint remained stale and the current plan cannot force refresh. Therefore the action responses and matching per-video read-back are recorded, with fresh playlist-centric verification pending cache refresh. No writes were replayed.
+- A public-catalogue recount returned 249 rows / 118 unique Public videos: **95 with at least one playlist and 23 without**, down from 34 unplaced before this tranche.
+- Quota: 550 YouTube API units.
+- Execution log: [historical archive playlist execution](changes/2026-12-19-historical-archive-playlist-execution.md).
+
+Winter Story and Spring Story description drafts remain approval-gated and unchanged. The Tetopocalypsis status conflict remains held. N10 Batch 02 remains parked; existing playlists were not renamed or removed. The creator still handles subtitles and covers. Continue excluding vidIQ.
