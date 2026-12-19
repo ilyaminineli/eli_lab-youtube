@@ -743,3 +743,12 @@ Prepared, but **not submitted to YouTube**:
 The live record was read at 2026-12-19T02:24:33 and was Public. Exact pre-write read, title / tag proposal and Japanese draft are in [the N18.2 catalogue-family follow-up review](changes/2026-12-18-n18-2-catalogue-family-follow-up-review.md). Explicit creator approval is still required for any YouTube write, followed by a fresh immediate pre-write read.
 
 N18.2 source-dependent items still open: DVAR – Ko Ki Ki requires media review to distinguish dance footage from animation / compositing; Minin-Serval's Gen-2 / Luma Labs tags still require production evidence. Continue excluding vidIQ. N17.1 Studio Research remains owner-side; N10 Batch 02 remains parked.
+
+
+## N18.2 continuation — Minin-Serval source check (19 December 2026)
+
+A fresh read of ivePQpesR0w confirms the Public title Geztålt — Minin-Serval | Experimental Music Video. Its current description explicitly identifies an early audiovisual experiment with video synthesizers and generative moving images, with music, visuals and sound design by Ilya Minin (Eli). Preserve the video-synthesis / video-synthesizer / generative-video context and its confirmed Geztålt relationship.
+
+The archive's Geztålt dossier maps this exact video ID and credits Ilya Minin (Eli), but has empty process, materials and technical_notes. It does not substantiate the two tool-specific tags Gen-2 and Luma Labs. Both remain unverified; no tag edit was made and no production tool has been inferred from "generative moving images". The exact findings are in [the N18.2 catalogue-family follow-up review](changes/2026-12-18-n18-2-catalogue-family-follow-up-review.md).
+
+Open N18.2 source-dependent cases: creator confirmation of whether Gen-2 and Luma Labs were actually used for Minin-Serval; actual media review for DVAR – Ko Ki Ki. REBIRTH's source correction and proposed YouTube edits are documented separately and remain approval-gated.
