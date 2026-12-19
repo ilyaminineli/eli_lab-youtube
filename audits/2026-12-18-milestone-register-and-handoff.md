@@ -794,3 +794,42 @@ Full read-back and exact tag verification: [N18.2 catalogue-family follow-up rev
 ### Playlist coverage aggregate refresh caveat
 
 The post-execution unfiltered catalogue recount still returned the cached pre-write timestamp `2026-12-19T02:35:10Z` and old aggregate counts of 95 assigned / 23 unassigned. The later independent playlist-centric read at `02:41:01Z` confirms the four new memberships individually. Therefore the confirmed additions increase the earlier baseline arithmetically to 99 assigned / 19 unassigned if no unrelated memberships changed, but the unfiltered aggregate has not yet refreshed; use 99 / 19 as a derived working total, not a fresh aggregate read.
+
+## Continuation checkpoint — 19 December 2026, DVAR / Minin-Serval / N17.1
+
+**Live YouTube read:** Windsor.ai account `220317` returned both source-dependent records with no cache age at `2026-12-19T09:53:34Z`. Both remain Public. No YouTube writes were made.
+
+### DVAR — Ko Ki Ki (`N0LQomFjYAY`)
+
+- Current title: `DVAR – Ko Ki Ki (Dancing Video)`; category: Music.
+- Current description calls it an original dance video and credits Ilya Minin (Eli) for visuals and concept. It includes chapter labels at 0:00, 0:28, 1:00 and 1:25, with the last two described as “Ritual Climax” and “Outro”.
+- Current tags include `DVAR animation`; hashtags include `#SurrealAnimation` and `#VideoArt`.
+- Current playlist memberships returned: `Shorts / Micro Works` and `ELIAS ADAMS Archive`.
+- This text supports the creator's dance-video framing, but it does not settle whether the moving image contains filmed dance, animation, compositing or a mixture. The YouTube watch page remains inaccessible to the available browser. A public search result for another DVAR “Ko Ki Ki” fan video by O.S.Design is a different work and must not be conflated with this creator upload.
+- **Status:** media review still blocked. Obtain the original MP4 or representative short excerpts / timecoded frames from the creator. No title, tag, playlist or category change proposed or made.
+
+### Minin-Serval (`ivePQpesR0w`)
+
+- Current title: `Geztålt — Minin-Serval | Experimental Music Video`; category: Music.
+- Current description explicitly calls it an early audiovisual experiment with video synthesizers and generative moving images; music, visuals and sound design are credited to Ilya Minin (Eli).
+- Current tags include `Gen-2` and `Luma Labs`, alongside `video synthesis`, `video synthesizer`, `generative video` and related work descriptors.
+- Live playlist memberships returned: `geztålt`, `ELIAS ADAMS Archive` and `Video Art / Experimental Film`.
+- The archive's canonical Geztålt work record links this video to the project, but its dossier has empty `process`, `materials` and `technical_notes` arrays. GitHub repository search found no source confirmation for Gen-2 or Luma Labs.
+- **Status:** confirm the exact production tools with the creator (including which specific product/version and what part of the process each tool performed). Do not assume current tags are accurate solely because they are already present. No tag change proposed or made.
+
+### N17.1 — Studio Research gate
+
+- The public-evidence audit and Studio Analytics exports remain context only; they do not substitute for per-query Studio Research cards.
+- No new query-specific Research screenshots / transcriptions were received during this continuation. N17.1 remains partially validated.
+- Use the exact English and Japanese query lists and capture protocol in `audits/changes/2026-12-18-n17-1-research-and-caption-status-review.md`. Capture query, language, Videos / Shorts, date window, `Watched by my viewers` state, other visible filters, and relevant card title / channel / views / upload date / Outlier Score. Distinguish audience-overlap results from broader niche recommendations. Record “not shown” where Studio provides no card; do not treat absence as zero demand.
+- Keep English and Japanese lanes separate. Do not use Russian-language recommendations as the target audience benchmark for ZABIVER CITY. The Language filter constrains result language; `Watched by my viewers` is the audience-overlap control.
+- No tag replacements are recommended from the existing evidence. Preserve the applied 19 / 33 / 26 tag sets.
+
+### Operating constraints retained
+
+- Branch `main` only; use Windsor.ai YouTube account `220317` and Metricool brand `9017699` where relevant. Never use vidIQ.
+- Public YouTube writes require an exact proposal and explicit creator approval. Immediately before every write, re-read the exact current record and privacy; after writing, independently verify. Do not replay successful writes to overcome stale cache.
+- Do not resume N10 Batch 02. Do not repeat completed N01–N18.2 updates.
+- The creator handles all cover / thumbnail artwork, caption and subtitle tracks, and Japanese language-specific YouTube localisations. Do not edit or ask to inspect those as part of this continuation. Keep default descriptions English-only.
+- Preserve the artist-led archive framing, exact titles, credits, source terminology and unresolved context. Do not invent production details.
+- Focus the next pass on the three remaining creator-evidence gates: DVAR media, Minin-Serval tools, and N17.1 Research cards. See the focused prompt at `prompts/2026-12-19-dvar-minin-serval-n17-1-continuation.md`.
