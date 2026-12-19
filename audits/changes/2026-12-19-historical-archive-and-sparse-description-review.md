@@ -9,7 +9,7 @@
 
 ## 1. Current catalogue scope
 
-The Depeche Mode cover `wPzSisEuKkY` is now Unlisted, verified by a YouTube read-back. A refreshed public catalogue therefore contains 118 unique public videos, with 34 still unassigned to playlists. The prior 119-public-video baseline has been superseded by this privacy change.
+The Depeche Mode cover `wPzSisEuKkY` is now Unlisted, verified by a YouTube read-back. A refreshed public catalogue therefore contains 118 unique public videos. After the archive placement tranche, 95 have at least one playlist and 23 remain unassigned. The prior 119-public-video baseline has been superseded by this privacy change.
 
 ## 2. Historical ELIAS ADAMS archive proposal — revalidated
 
@@ -42,43 +42,61 @@ This is a separate one-item proposal, not part of the ten-video ELIAS ADAMS Arch
 
 ## 4. Sparse-description review and exact findings
 
-### A. Winter Story — description can be improved from an archived source
+### A. Winter Tale — canonical name and current description
 
 - Video: `P-SJO5ZmFTo`
-- Current title: `A Winter Fairy Tale (Зимняя Сказка)`
-- Current description: `Eli 2021`
-- Current archive folder: `media/works/winter-story/`
+- Canonical title: **Winter Tale**
+- Year: 2021
+- Diptych counterpart: **Spring Tale** (2022)
+- Russian title in the bilingual catalogue: `Зимняя Сказка`
 
-The older `eli_lab_official/html/extra/videoart.html` identifies this exact video as **“Glitch Art Experiment”** and describes its subject as playing with digital glitches and distortion effects to emulate data decay. The canonical work record in `eli_lab-archive/data/works.json` identifies it as `Winter Story`, 2021.
+The user-provided *Moving Image Works* English and Russian catalogues identify Winter Tale as one of the two works in group 06 (the Tale Diptych / «Сказки»). The user clarified that the pair are video-art pieces built around a slow-motion study. The current YouTube tags also include `slow motion`, `slowmo`, `reverse`, `snow` and winter / Russian-language equivalents.
 
-**Proposed complete description (not applied):**
+The older `eli_lab_official/html/extra/videoart.html` calls this video “Glitch Art Experiment”; the archive registry repeats that as a legacy interface label. This generic legacy label is superseded by the creator's corrected title and framing. Do not use the old glitch / data-decay synopsis.
+
+**Previous YouTube metadata:** title `A Winter Fairy Tale (Зимняя Сказка)`; description `Eli 2021`.
+
+**Applied title:** `Winter Tale`.
+
+**Applied complete description:**
 
 ```text
-A glitch-art experiment using digital glitches and distortion effects to evoke data decay.
+An experimental video-art piece built around a slow-motion and reverse-motion study of winter.
 
-Зимняя Сказка (Winter Story), 2021.
+Part of the Tale Diptych, paired with Spring Tale (2022):
+https://www.youtube.com/watch?v=xTysVDBJwpE
+
+Зимняя Сказка, 2021.
 ```
 
-This uses the archived description of the exact video, not an inferred synopsis.
-
-### B. Spring Story — description can be improved from an archived source
+### B. Spring Tale — canonical name and current description
 
 - Video: `xTysVDBJwpE`
-- Current title: `A Spring Fairy Tale (Весенняя Сказка)`
-- Current description: `Eli 2022`
-- Current archive folder: `media/works/spring-story/`
+- Canonical title: **Spring Tale**
+- Year: 2022
+- Diptych counterpart: **Winter Tale** (2021)
+- Russian title in the bilingual catalogue: `Весенняя Сказка`
 
-The older `eli_lab_official/html/extra/videoart.html` identifies this exact video as **“Abstract Shapes Animation”** and describes it as a fluid motion study with abstract shapes exploring spatial relationships. The canonical work record identifies `Spring Story`, 2022.
+The user-provided *Moving Image Works* English and Russian catalogues identify Spring Tale as the other work in group 06 (the Tale Diptych / «Сказки»). The user clarified that the pair are video-art pieces built around a slow-motion study. The current YouTube tags also include `slow motion`, `slowmo`, `reverse`, `spring`, `ручьи` and the diptych identifiers.
 
-**Proposed complete description (not applied):**
+The older `eli_lab_official/html/extra/videoart.html` calls this video “Abstract Shapes Animation” and describes a fluid motion study with abstract shapes. The archive registry retains that legacy interface label. This generic legacy label is superseded by the creator's corrected title and framing. Do not use the old abstract-shapes synopsis.
+
+**Previous YouTube metadata:** title `A Spring Fairy Tale (Весенняя Сказка)`; description `Eli 2022`.
+
+**Applied title:** `Spring Tale`.
+
+**Applied complete description:**
 
 ```text
-An abstract-shapes animation and fluid motion study exploring spatial relationships.
+An experimental video-art piece built around a slow-motion and reverse-motion study of spring.
 
-Весенняя Сказка (Spring Story), 2022.
+Part of the Tale Diptych, paired with Winter Tale (2021):
+https://www.youtube.com/watch?v=P-SJO5ZmFTo
+
+Весенняя Сказка, 2022.
 ```
 
-This is grounded in the exact archived entry and does not add unverified production details.
+Both descriptions link directly to the paired work. Existing tags, category, visibility and playlist state were not changed.
 
 ### C. Fight With Demon — preserve the one-line phrase
 
@@ -148,17 +166,15 @@ No YouTube video metadata was changed for this repair.
 
 ## 6. Approval-gated next actions
 
-1. Approve the ten ELIAS ADAMS Archive playlist additions in [the existing exact proposal](2026-12-19-elias-adams-archive-playlist-proposal.md).
-2. Separately approve `55Hi5qjUAto` → `geztålt` (`PLdASvbNS2CXA`).
-3. Approve the exact Winter Story and Spring Story description replacements above, or keep their minimalist current descriptions.
-4. Resolve the Tetopocalypsis archive-status conflict before changing its description.
+1. Resolve the Tetopocalypsis archive-status conflict before changing its description.
+2. Continue the remaining sparse-description review using the bilingual *Moving Image Works* catalogue as the current reference; preserve minimalist or poetic entries where the catalogue does not provide a fuller synopsis.
 
 Immediately reread target privacy and memberships before any playlist write; change only the approved field; independently read back every write. Preserve N10 Batch 02 as parked.
 
 ## 7. Explicit non-actions
 
-- No playlist placements or description rewrites were applied in this review.
-- No titles, tags, categories, captions, thumbnails or artwork were changed.
+- The initial review did not change YouTube metadata. The 11 archive playlist additions and the two Tale Diptych title / description updates were applied in separate creator-approved executions documented below.
+- Apart from those two approved title / description pairs, no tags, categories, captions, thumbnails or artwork were changed.
 - Depeche Mode cover `wPzSisEuKkY` remains Unlisted; this was the separate creator-directed privacy change and was already verified.
 - Preserve previous N17 / N18.2 updates, the eleven playlist additions and the twelve legacy-footer cleanups.
 - Continue excluding vidIQ.
@@ -189,3 +205,18 @@ A public-catalogue recount returned 249 membership rows across 118 unique Public
 Execution log: [historical archive playlist execution](2026-12-19-historical-archive-playlist-execution.md).
 
 The Winter Story and Spring Story description drafts remain unapproved and unchanged. No other metadata was edited in this batch.
+
+
+## 9. Tale Diptych title and description corrections — applied (19 December 2026)
+
+The creator confirmed the original titles are **Winter Tale** and **Spring Tale**, and clarified that the works form a video-art diptych built around a slow-motion study. The creator-provided bilingual *Moving Image Works* catalogues list the two works together in group 06, with Winter Tale (2021) paired with Spring Tale (2022).
+
+The earlier descriptions derived from the old video-art interface (“Glitch Art Experiment” and “Abstract Shapes Animation”) were not used. That interface and the archive registry retain generic legacy labels that are superseded by the creator's correction.
+
+- `P-SJO5ZmFTo`: title changed from `A Winter Fairy Tale (Зимняя Сказка)` to `Winter Tale`; description replaced with a concise slow-motion / reverse-motion video-art synopsis, the diptych relation and a link to Spring Tale.
+- `xTysVDBJwpE`: title changed from `A Spring Fairy Tale (Весенняя Сказка)` to `Spring Tale`; description replaced with the corresponding slow-motion / reverse-motion synopsis, the diptych relation and a link to Winter Tale.
+- Both write actions returned success. The pre-write read at `2026-12-19T01:49:58` confirmed the exact previous titles / descriptions and both videos Public.
+- The immediate post-write connector read still returned the same `data_fetched_at=2026-12-19T01:49:58` pre-write snapshot. The public watch-page fetch was unavailable in the browser tool. Therefore the write responses are successful, but an independent fresh post-write metadata read is pending connector cache refresh; no write was replayed.
+- Existing tags (including slow-motion / reverse cues), Film & Animation category and privacy were left unchanged.
+
+Exact write payloads and verification limitation: [Winter / Spring Tale diptych metadata update](2026-12-19-winter-spring-tale-diptych-metadata-update.md).
