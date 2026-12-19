@@ -68,3 +68,67 @@ The immediate post-write connector read still returned the same pre-write snapsh
 ## Further catalogue use
 
 The 41-work / 8-group catalogue provides canonical names, years, group relations and concise summaries for future work. Match each entry to its exact YouTube ID and preserve authorial language. Do not apply generic SEO copy or infer details when the catalogue is silent.
+
+
+## Tag alignment — submitted (19 December 2026)
+
+Following the creator's instruction to execute the naming and tags, the titles were confirmed in the pre-tag snapshot as `Winter Tale` and `Spring Tale`. Focused tag sets were then submitted to the two videos:
+
+### Winter Tale — `P-SJO5ZmFTo`
+
+- `Winter Tale`
+- `Winter Tale 2021`
+- `Spring Tale`
+- `Tale Diptych`
+- `diptych`
+- `video art`
+- `experimental video art`
+- `slow motion`
+- `slowmo`
+- `slow-motion study`
+- `reverse`
+- `reverse motion`
+- `winter`
+- `snow`
+- `зима`
+- `снег`
+- `слоумо`
+- `реверс`
+- `видеоарт`
+- `Ilya Minin`
+- `Eli`
+- `Russia`
+- `shoot on iPhone`
+
+### Spring Tale — `xTysVDBJwpE`
+
+- `Spring Tale`
+- `Spring Tale 2022`
+- `Winter Tale`
+- `Tale Diptych`
+- `diptych`
+- `video art`
+- `experimental video art`
+- `slow motion`
+- `slowmo`
+- `slow-motion study`
+- `reverse`
+- `reverse motion`
+- `spring`
+- `springs`
+- `весна`
+- `ручьи`
+- `подмосковье`
+- `слоумо`
+- `реверс`
+- `видеоарт`
+- `Ilya Minin`
+- `Eli`
+- `Russia`
+- `shoot on iPhone`
+
+The Spring Tale update corrects the inherited winter tag `зима` and replaces the misspelling `diptich` with `diptych`. Both sets include the canonical paired work names, Tale Diptych / diptych, slow-motion and reverse-motion terminology, the relevant season and source-language terms, and the existing production / creator descriptors that remain supported by the current metadata.
+
+Both `update_video_details` tag-only calls returned success. The immediate subsequent connector read still returned the pre-tag tag lists with `data_fetched_at=2026-12-19T01:54:01`; this is a stale cached snapshot, not evidence that the writes failed. Independent fresh tag read-back remains pending cache refresh. No write was replayed.
+
+Titles were already changed in the previous execution section. Descriptions remain the previously submitted diptych texts. No category, privacy, playlist, thumbnail, caption or video asset fields were changed in this tag pass.
