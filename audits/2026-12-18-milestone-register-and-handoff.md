@@ -676,13 +676,15 @@ No other catalogue titles or tags were changed in this pass. Continue using the 
 
 ## 19 December 2026 — Moving Image Works catalogue-led tag review and execution
 
-The creator approved all six exact additions-only tag sets from the bilingual *Moving Image Works* catalogue (41 works / 8 groups). Four updates were successfully applied and independently read back; two records remain unchanged because the YouTube API's actual tag-length calculation exceeds 500 characters.
+The creator approved the six original additions-only tag sets and then asked to fit the two over-limit sets and the held Nature (2019) additions within YouTube's tag limit.
 
-- Proposal and execution detail: [Moving Image Works catalogue-led tag review](changes/2026-12-19-moving-image-catalogue-tag-review.md).
-- **Applied and read-back verified:** Afterparty `3VlOyJrGz9I` (14 tags); Enlightenment I `j1hq6xUp420` (23); Triple Baka `MK1-yavSP3k` (20); Pleiir `fVjXju_4J5E` (15). All original tags were retained and all approved additions appear in the read-back.
-- **Bogorodskoye** `_KpvIF-fgs8`: YouTube rejected the request with HTTP 400 `invalidTags`. Its effective API count is 504/500, because each multi-word tag incurs two additional quote characters in the API's length calculation. The read-back confirms no change; its original 24 tags remain.
-- **The Kuleshov Effect** `XKdVkUc8q80`: not submitted after correcting the same calculation. The full proposed set is 517/500; the original 36 tags remain.
-- The first draft's raw comma-joined counts (454 and 485) were not the API-equivalent counts. The proposal now records corrected effective counts for all six lists; the four applied sets are safely below the limit.
-- Nature (2019) remains unchanged: its existing set still cannot accept the planned haiku additions without prioritization.
-- Existing N09 holds and media-dependent tag decisions remain held. No speculative cleanup of Mudak, Tetopocalypsis, Story of One Temptation, legacy ELIAS ADAMS releases, or culturally / archivally significant terms.
+- Proposal and full execution detail: [Moving Image Works catalogue-led tag review](changes/2026-12-19-moving-image-catalogue-tag-review.md).
+- **Applied and read-back verified:** Afterparty `3VlOyJrGz9I` (14 tags); Enlightenment I `j1hq6xUp420` (23); Triple Baka `MK1-yavSP3k` (20); Pleiir `fVjXju_4J5E` (15). Original tags were retained and all approved additions appeared in the connector read-back.
+- **Bogorodskoye** `_KpvIF-fgs8`: the first proposal was rejected at 504/500. The revised list removes only the broad `digital art` tag, retains all three catalogue-backed additions, and was accepted at 490/500. YouTube returned success.
+- **The Kuleshov Effect** `XKdVkUc8q80`: the first proposed list was held at 517/500. The revised list removes the broad standalone tags `art`, `audio`, `опыт` and `эффект`, retains all five catalogue-backed additions, and was accepted at 495/500. YouTube returned success.
+- **nature (2019)** `zHZmUDA9Yao`: the previously held haiku additions were submitted with `Japanese haiku`, `haiku structure` and `haiku video art`. The revised list removes five broad / duplicate terms (`видео`, `art`, `videos`, `contemporary art`, `современное искусство`) and was accepted at 492/500. YouTube returned success.
+- **Verification caveat:** the three latest update actions returned success, but the immediate connector read returned the same cached pre-write rows with `data_fetched_at=2026-12-19T02:06:31` and `cache_age.youtube=71` seconds. These three are recorded as action-accepted, not read-back verified. Do not replay successful writes; perform a new non-cached read when available.
+- Seven videos in total now have successful tag-update action responses; four have independent read-back confirmation and three await a non-cached read.
+- Nature, Bogorodskoye and The Kuleshov Effect were all Public before their updates. Only tag arrays were supplied; no other metadata fields were changed.
+- Other N09 holds and media-dependent tag decisions remain held. No speculative cleanup of Mudak, Tetopocalypsis, Story of One Temptation, legacy ELIAS ADAMS releases, or culturally / archivally significant terms.
 - No titles, descriptions, categories, playlists, privacy settings, captions, thumbnails or artwork were changed. Creator-owned covers and subtitles remain out of scope. Continue excluding vidIQ.
