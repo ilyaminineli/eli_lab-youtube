@@ -234,3 +234,13 @@ The accepted REBIRTH update in Section 8 did submit the Japanese translation app
 The public playlist catalogue was refreshed after the older 44-unassigned snapshot. The current read returned 118 Public videos, 95 assigned to playlists and 23 unassigned. The exact unassigned queue and four high-confidence additions to Video Art / Experimental Film are documented in [the current public catalogue coverage and category review](2026-12-19-public-catalogue-coverage-and-category-review.md). The proposed four additions are Winter Tale, Spring Tale, Baron and Insomnia; no playlist changes were made.
 
 Three category-only proposals are also documented: geztålt — Sergaj (Comedy → Music), Micen — Breakfast (Film & Animation → Music), and EWP Project (Comedy → Film & Animation). These remain approval-gated. N10 Batch 02 stays parked; vidIQ excluded.
+## 12. REBIRTH — independent post-write verification completed (19 December 2026)
+
+A later non-cached read at `2026-12-19T02:41:44Z` supersedes the immediate stale read-back note in Section 8. It returned:
+
+- Exact title: `REBIRTH — Experimental Short Film | ELIAS ADAMS`.
+- Exactly 22 tags, with exact set equality to the submitted replacement: all 22 approved tags present and the four removed terms (`3D Animation`, `CGI`, `Cinema 4D`, `Unreal Engine`) absent.
+- Default description remains the complete original English description only. The four original chapter markers and Art & Motion credit are present; no appended Japanese block appears in the primary description.
+- Video remains Public and category Film & Animation.
+
+Therefore the approved title / tag change is independently verified, and the primary description is confirmed English-only. The creator's manually managed Japanese language-specific localisation was not inspected or modified. No write was replayed.
