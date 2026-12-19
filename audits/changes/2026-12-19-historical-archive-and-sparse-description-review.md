@@ -5,7 +5,7 @@
 **Live YouTube account:** Windsor.ai `220317`  
 **Live metadata snapshot:** `2026-12-19T00:19:49Z` for the sparse-record sample; archive-placement target sample at `2026-12-19T00:19:20Z`.  
 **Cross-check sources:** `ilyaminineli/eli_lab-archive` and `ilyaminineli/eli_lab_official`.  
-**Status:** review and proposals only. No description or playlist writes were made in this review.
+**Status:** review complete. The two playlist proposals were subsequently approved, applied and per-video read-back matched; the Winter / Spring description drafts remain approval-gated.
 
 ## 1. Current catalogue scope
 
@@ -162,3 +162,30 @@ Immediately reread target privacy and memberships before any playlist write; cha
 - Depeche Mode cover `wPzSisEuKkY` remains Unlisted; this was the separate creator-directed privacy change and was already verified.
 - Preserve previous N17 / N18.2 updates, the eleven playlist additions and the twelve legacy-footer cleanups.
 - Continue excluding vidIQ.
+
+
+## 8. Subsequent execution — playlist proposals approved and applied (19 December 2026)
+
+The creator approved both playlist proposals: the ten-video ELIAS ADAMS Archive batch and the separate GEZTÅLT - Fight With Demon placement. All 11 add actions succeeded.
+
+| Video ID | Title | Playlist | Playlist ID |
+| --- | --- | --- | --- |
+| `ZmDWPp12Pak` | ELIAS ADAMS - 1nsects (Single) | ELIAS ADAMS Archive | `PLaxbt4XxsbdY` |
+| `_9U7qgEkcpA` | ELIAS ADAMS - Idiopathic (with age-dependent debut) | ELIAS ADAMS Archive | `PLaxbt4XxsbdY` |
+| `QR332-HNIPU` | elias adams -- arctic (2019) | ELIAS ADAMS Archive | `PLaxbt4XxsbdY` |
+| `Z85lawGhz7c` | elias adams -- receiver (2019) | ELIAS ADAMS Archive | `PLaxbt4XxsbdY` |
+| `WZVXwfq9-GM` | elias adams -- balance 2020 | ELIAS ADAMS Archive | `PLaxbt4XxsbdY` |
+| `m5F8hrWrmro` | elias adams -- m3adows (2018) | ELIAS ADAMS Archive | `PLaxbt4XxsbdY` |
+| `Vs-0XkFOY_c` | PTICESS — ELIAS ADAMS / Experimental Video Work | ELIAS ADAMS Archive | `PLaxbt4XxsbdY` |
+| `nWsUhtZun9g` | FRR — ELIAS ADAMS / Experimental Audiovisual Work | ELIAS ADAMS Archive | `PLaxbt4XxsbdY` |
+| `qn902QYS6ik` | 35 — ELIAS ADAMS / Experimental Ambient Film (2018) | ELIAS ADAMS Archive | `PLaxbt4XxsbdY` |
+| `155inL5YMjI` | HEHD (High End Hard Dead) | ELIAS ADAMS Archive | `PLaxbt4XxsbdY` |
+| `55Hi5qjUAto` | GEZTÅLT - Fight With Demon | geztålt | `PLdASvbNS2CXA` |
+
+The pre-write video read confirmed all 11 targets were Public and had no playlist membership. The post-write video-filtered read returned all 11 IDs with the expected destination playlist IDs and titles. The same query carried a cache notice; an independent playlist-filtered aggregate read remained at its earlier cached timestamp and did not yet include the writes. The connector plan does not permit on-demand force refresh. The successful action responses plus matching per-video read-back are recorded; fresh playlist-centric verification remains pending cache refresh. No calls were replayed.
+
+A public-catalogue recount returned 249 membership rows across 118 unique Public videos: **95 with at least one playlist, 23 without**. This supersedes the pre-write figure of 34 unplaced videos. The separate N10 Batch 02 proposal remains parked.
+
+Execution log: [historical archive playlist execution](2026-12-19-historical-archive-playlist-execution.md).
+
+The Winter Story and Spring Story description drafts remain unapproved and unchanged. No other metadata was edited in this batch.
