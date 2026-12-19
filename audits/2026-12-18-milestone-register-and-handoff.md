@@ -658,3 +658,17 @@ Both YouTube update actions returned success. The pre-write read was fresh at `2
 Execution log: [Winter / Spring Tale diptych metadata update](changes/2026-12-19-winter-spring-tale-diptych-metadata-update.md).
 
 The rest of the 41-work / 8-group bilingual catalogue should be used as a creator-supplied source of canonical names, years, group relations and concise descriptions for subsequent metadata review. It does not authorize rewriting unrelated entries without matching the exact YouTube video and preserving the creator's wording.
+
+
+## 19 December 2026 — Tale Diptych naming and tags submitted
+
+The creator requested execution of the canonical names and tag alignment for the Tale Diptych.
+
+- Titles: `P-SJO5ZmFTo` = `Winter Tale`; `xTysVDBJwpE` = `Spring Tale` (already applied in the prior title / description pass).
+- Tag-only updates were submitted to both videos. Both action calls returned success.
+- Spring Tale's incorrect inherited winter tag `зима` was removed; the misspelling `diptich` was corrected to `diptych`.
+- Both tag sets now include the canonical paired names, Tale Diptych / diptych, the slow-motion and reverse-motion study vocabulary, and the work-specific seasonal / Russian-language terms.
+- Immediate connector read-back still returned the pre-write tag snapshot at `2026-12-19T01:54:01`; independent fresh read-back remains pending cache refresh. No update was replayed.
+- Exact arrays and verification note: [Winter / Spring Tale diptych metadata update](changes/2026-12-19-winter-spring-tale-diptych-metadata-update.md).
+
+No other catalogue titles or tags were changed in this pass. Continue using the creator's *Moving Image Works* catalogue as the canonical source for future work-by-work alignment; match exact video IDs and distinguish full works from Shorts / alternate versions.
