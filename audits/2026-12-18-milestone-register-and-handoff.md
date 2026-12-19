@@ -727,3 +727,19 @@ The creator approved the exact 21-tag replacement for `pqX2p3AFLTM` (Fighting Po
 - Exact list, source rationale and execution record: [N18.2 catalogue-family follow-up review](changes/2026-12-18-n18-2-catalogue-family-follow-up-review.md).
 
 This closes the metadata-only N18.2 review for this anniversary-edit candidate. DVAR – Ko Ki Ki still requires actual media review to resolve its dance / animation distinction. REBIRTH and Minin-Serval production-tool tags remain held pending source evidence. N17.1 Studio Research evidence remains owner-side; N10 Batch 02 remains parked. Continue excluding vidIQ.
+
+
+## N18.2 continuation — REBIRTH creator correction (19 December 2026)
+
+The creator confirms REBIRTH (sFDSXxvOOHw) was one of their early films and contains no CG effects. The former YouTube title label "Experimental CGI Film" and the archive's CGI medium classification are therefore inaccurate. The canonical archive classification was corrected on main from video / CGI / audio to video / audio; its verified inventory row was aligned and the dossier now records the creator correction. No production workflow or software use was inferred.
+
+The current YouTube description is already in English and corresponds to the Russian-language archive description. A faithful Japanese translation has been drafted as an additional language block, keeping the English text primary and preserving the chapter markers and Art & Motion credit.
+
+Prepared, but **not submitted to YouTube**:
+- Proposed title: REBIRTH — Experimental Short Film | ELIAS ADAMS.
+- Proposed tag-only correction: remove 3D Animation, CGI, Cinema 4D and Unreal Engine; retain the other 22 tags for now. Abstract Animation and Motion Graphics remain unresolved rather than being guessed from the correction.
+- Proposed description change: append the Japanese translation without rewriting the English description.
+
+The live record was read at 2026-12-19T02:24:33 and was Public. Exact pre-write read, title / tag proposal and Japanese draft are in [the N18.2 catalogue-family follow-up review](changes/2026-12-18-n18-2-catalogue-family-follow-up-review.md). Explicit creator approval is still required for any YouTube write, followed by a fresh immediate pre-write read.
+
+N18.2 source-dependent items still open: DVAR – Ko Ki Ki requires media review to distinguish dance footage from animation / compositing; Minin-Serval's Gen-2 / Luma Labs tags still require production evidence. Continue excluding vidIQ. N17.1 Studio Research remains owner-side; N10 Batch 02 remains parked.
