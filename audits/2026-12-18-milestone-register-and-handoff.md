@@ -702,3 +702,14 @@ The prior conflict between the newer canonical archive and the older official-si
 - `1_01`, `Countdown 9`, the encoded EYES SEQUE text, Magnetic Demon title-only description, The Postman repetition and The Doshirak Thief 2 work-description mismatch remain held for source / media context. Do not invent replacements.
 
 This does not close N13 as a whole. N17.1's logged-in Studio Research evidence remains owner-side; N10 Batch 02 remains parked; creator-owned captions and covers remain out of scope. Continue excluding vidIQ.
+
+
+## N18.2 continuation — Fighting Postmodernism anniversary edit proposal (19 December 2026)
+
+A source recheck resolved the work / recipient information for `pqX2p3AFLTM` without inferring its visual medium:
+
+- The canonical `fighting-postmodernism` work in `eli_lab-archive/data/works.json` and `data/dossiers.json` is confirmed for 2026. Its summary identifies the 1:42 audiovisual retrospective and five short anniversary edits dedicated to Basil Ivanov on 15 March 2026.
+- `pqX2p3AFLTM` is a 10-second same-title Basil anniversary upload from that five-edit cohort. It is Public and currently has 18 generic / inherited-looking tags.
+- A complete additions-only 21-tag list is prepared, adding only `Fighting Postmodernism`, `Basil Ivanov` and `anniversary edit`. API-equivalent length is 412/500; all existing tags are preserved.
+- **Not applied:** exact creator approval is still required. Full baseline, source reasoning and replacement list: [N18.2 catalogue-family follow-up review](changes/2026-12-18-n18-2-catalogue-family-follow-up-review.md).
+- `N0LQomFjYAY` (DVAR – Ko Ki Ki) remains held because metadata identifies a dance video but does not settle animation / compositing. REBIRTH and Minin-Serval tool-specific tags remain held pending production evidence. No media was claimed as viewed.
