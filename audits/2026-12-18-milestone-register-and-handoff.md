@@ -760,3 +760,18 @@ The creator approved all three prepared REBIRTH metadata changes. On 2026-12-19,
 The immediate post-write connector read returned the same pre-write snapshot timestamp (2026-12-19T02:29:00) and the old title, old 26-tag set and English-only description. This is a stale snapshot, not a confirmed failed write. Record the update as action-accepted; independent read-back verification is pending. Do not replay the write. The YouTube watch page was inaccessible in the browser tool at verification time. Exact baseline, submitted values and caveat: [N18.2 catalogue-family follow-up review](changes/2026-12-18-n18-2-catalogue-family-follow-up-review.md).
 
 The source-dependent N18.2 cases still open are DVAR – Ko Ki Ki (actual media review) and Minin-Serval (production confirmation for Gen-2 / Luma Labs). Continue excluding vidIQ.
+
+## Latest creator clarification and catalogue continuation — 19 December 2026
+
+**Japanese localisation:** the creator manages the Japanese language-specific YouTube localisation manually. Keep the default description English-only and do not alter the creator's localised Japanese fields. The REBIRTH action accepted earlier included Japanese appended to the primary description, but the Windsor.ai read-back remains the cached pre-write English-only snapshot. Actual post-write state is unresolved; on the next fresh read, remove only an appended Japanese block from the default description if it is present. Preserve the English description and do not replay the accepted title / tags update. Exact state note: [N18.2 review, creator-localisation correction](changes/2026-12-18-n18-2-catalogue-family-follow-up-review.md).
+
+**Current public playlist coverage:** refreshed at 2026-12-19T02:35:10Z: 118 Public videos; 95 have playlist membership; 23 remain unassigned. The previous 44-unassigned list is superseded. Four high-confidence pairings are proposed for the existing Video Art / Experimental Film playlist: Winter Tale, Spring Tale, Baron and Insomnia. No playlist change was made. N10 Batch 02 remains parked.
+
+**Category-only shortlist:** three source-grounded proposals are prepared but unapproved:
+- geztålt — Sergaj (xpfjvoySHk8): Comedy → Music.
+- Micen — Breakfast (GdSdsJz1VAc): Film & Animation → Music.
+- EWP Project (997vBAqNjm0): Comedy → Film & Animation.
+
+The exact current unassigned queue, descriptions / evidence, category baseline and write gates are in [the 19 December public catalogue coverage and category review](changes/2026-12-19-public-catalogue-coverage-and-category-review.md). No YouTube changes were made in this catalogue review.
+
+N18.2 source holds remain: DVAR – Ko Ki Ki requires a playable source / creator-provided footage to resolve dance vs animation; Minin-Serval requires creator / production-history confirmation for Gen-2 and Luma Labs. REBIRTH title / tags / default-description action is accepted but independent read-back remains pending. Continue excluding vidIQ; captions, cover artwork and Japanese localised metadata are creator-managed.
