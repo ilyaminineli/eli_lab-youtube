@@ -5,7 +5,7 @@
 **Branch:** `main`  
 **Source catalogue:** creator-supplied *Moving Image Works* (English and Russian editions; 41 works / 8 groups).  
 **Live source:** YouTube account `220317`.  
-**Status:** exact tag proposals prepared; **no YouTube tag writes made in this pass**. Creator approval is required before writing.
+**Status:** creator approved all six additions-only sets; **4/6 applied and read-back verified**. Two complete sets exceed YouTube's API tag-length calculation and remain unchanged pending a revised, creator-approved list.
 
 ## Editorial boundary
 
@@ -20,7 +20,7 @@ This is a targeted pass on catalogue-matched works, not a claim that every one o
 **Existing tags:** 8  
 **Proposed tags:** 14  
 **Exact additions:** `Charlie Chaplin`, `The Cure`, `silent film`, `archival film`, `film re-edit`, `experimental montage`  
-**Total tag-string length after addition:** 169/500 characters.
+**Total tag-string length after addition:** 189/500 API-counted characters (includes quote allowance for multi-word tags).
 
 **Complete proposed replacement list** (all existing tags retained):
 
@@ -35,7 +35,7 @@ Cakelink, боевик русский, догма 95, щукино, dvar, экс
 **Existing tags:** 19  
 **Proposed tags:** 23  
 **Exact additions:** `institutional spaces`, `memory`, `surreal disorientation`, `academic video art`  
-**Total tag-string length after addition:** 378/500 characters.
+**Total tag-string length after addition:** 412/500 API-counted characters (includes quote allowance for multi-word tags).
 
 **Complete proposed replacement list** (all existing tags retained):
 
@@ -50,7 +50,7 @@ experimental video art, paper collage animation, stop motion collage, found foot
 **Existing tags:** 24  
 **Proposed tags:** 27  
 **Exact additions:** `historical reconstruction`, `fairground traditions`, `19th-century Bogorodskoye`  
-**Total tag-string length after addition:** 454/500 characters.
+**Total tag-string length after addition:** 504/500 API-counted characters; rejected by YouTube (`invalidTags`).
 
 **Complete proposed replacement list** (all existing tags retained):
 
@@ -65,7 +65,7 @@ Bogorodskoye, Bogorodskoye 2022, Bogorodskoye film, Bogorodskoe film, Богор
 **Existing tags:** 17  
 **Proposed tags:** 20  
 **Exact additions:** `abandoned barn`, `looping animation`, `digital fable`  
-**Total tag-string length after addition:** 265/500 characters.
+**Total tag-string length after addition:** 297/500 API-counted characters (includes quote allowance for multi-word tags).
 
 **Complete proposed replacement list** (all existing tags retained):
 
@@ -80,7 +80,7 @@ Bogorodskoye, Bogorodskoye 2022, Bogorodskoye film, Bogorodskoe film, Богор
 **Existing tags:** 13  
 **Proposed tags:** 15  
 **Exact additions:** `Ilya Minin`, `Spalah`  
-**Total tag-string length after addition:** 173/500 characters.
+**Total tag-string length after addition:** 191/500 API-counted characters (includes quote allowance for multi-word tags).
 
 **Complete proposed replacement list** (all existing tags retained):
 
@@ -95,7 +95,7 @@ DVAR, Pleiir, animation, fan tribute, music video, indie music, 3D animation, di
 **Existing tags:** 36  
 **Proposed tags:** 41  
 **Exact additions:** `dichotomous thinking`, `cognitive dissonance`, `hard montage`, `visual hallucinations`, `spoken hallucinations`  
-**Total tag-string length after addition:** 485/500 characters.
+**Total tag-string length after addition:** 517/500 API-counted characters; do not submit unless the tag list is revised.
 
 **Complete proposed replacement list** (all existing tags retained):
 
@@ -117,8 +117,32 @@ DVAR, Pleiir, animation, fan tribute, music video, indie music, 3D animation, di
 - **`mGKYctn7TOo` — Mudak; `55Hi5qjUAto` — Fight With Demon; `QR332-HNIPU` — arctic; `Z85lawGhz7c` — receiver; `m5F8hrWrmro` — m3adows; `155inL5YMjI` — HEHD; `Vs-0XkFOY_c` — PTICESS; `nWsUhtZun9g` — FRR:** preserve earlier N09 holds. The catalogue does not provide enough media / audio evidence to remove content-dependent, influence or legacy tags safely.
 - **`iegoR8KeFcc` — The Postman:** preserve its costume, fashion-show, bicycle and Bashkiria tags; the catalogue intentionally gives no expanded synopsis.
 
-## Execution protocol
+## Execution record — 19 December 2026
 
-After creator approval, re-read each target's full current tag list and visibility immediately before its write. Apply only the exact replacement lists above, one video at a time, and verify later using a fresh read. If the current list differs from the baseline in this proposal, stop and reconcile rather than overwrite unseen changes.
+Creator approval received for all six exact addition-only sets. The pre-write YouTube connector read returned all six targets as Public and showed their original tag arrays matching the approved proposal. The connector could not force an uncached source refresh under the connected plan; it returned a cached pre-write snapshot. All writes were submitted one video at a time.
 
-No title, description, category, playlist, visibility, caption, thumbnail or artwork fields are included in this tag proposal. Continue excluding vidIQ.
+| Work | Video ID | Approved tag count | Action result | Follow-up read-back |
+| --- | --- | ---: | --- | --- |
+| Afterparty | `3VlOyJrGz9I` | 14 | Success | Confirmed: all 8 original tags and 6 additions present |
+| Enlightenment I | `j1hq6xUp420` | 23 | Success | Confirmed: all 19 original tags and 4 additions present |
+| Bogorodskoye | `_KpvIF-fgs8` | 27 | Rejected by YouTube, HTTP 400 `invalidTags` | Unchanged: original 24 tags remain |
+| Triple Baka | `MK1-yavSP3k` | 20 | Success | Confirmed: all 17 original tags and 3 additions present |
+| Pleiir | `fVjXju_4J5E` | 15 | Success | Confirmed: all 13 original tags and 2 additions present |
+| The Kuleshov Effect | `XKdVkUc8q80` | 41 | Not submitted: exceeds API limit | Unchanged: original 36 tags remain |
+
+The first four successful write actions (Afterparty, Enlightenment I, Triple Baka and Pleiir) were independently read back in a subsequent connector result fetched at `2026-12-19T02:03:41`. The returned tag order is normalized by YouTube / the connector; comparison was by exact tag membership, confirming that the original sets were retained and all approved additions were present. All six records remained Public.
+
+### YouTube API tag-length accounting correction
+
+The earlier draft compared only the comma-joined string length. YouTube's API additionally counts two quote characters for each tag containing a space. The corrected effective counts for the six complete proposed lists are:
+
+- Afterparty: 189/500 — accepted.
+- Enlightenment I: 412/500 — accepted.
+- Bogorodskoye: 504/500 — rejected by YouTube.
+- Triple Baka: 297/500 — accepted.
+- Pleiir: 191/500 — accepted.
+- The Kuleshov Effect: 517/500 — not submitted.
+
+The rejected Bogorodskoye request made no partial change; its read-back retains the baseline 24 tags. The Kuleshov Effect list was deliberately not submitted after the corrected calculation. No tags were removed or shortened to make either list fit. Any revised set for those two works requires a separate creator-approved decision about which existing tags to shorten, replace or prioritize.
+
+No title, description, category, playlist, visibility, caption, thumbnail or artwork field was changed. No successful tag write was replayed.
