@@ -872,3 +872,12 @@ No YouTube writes were made. The Tetopocalypsis and Postman drafts are two separ
 The creator approved the exact description proposal for `LqmzfxUYRPI`. The description-only write succeeded and independent read-back matched the submitted text character-for-character. The video remains Public; the title, 25 tags and Film & Animation category are unchanged. No other YouTube fields were touched. See [execution and verification log](changes/2026-12-21-tetopocalypsis-description-execution.md).
 
 **Next sparse-description decision:** The Postman (`iegoR8KeFcc`) one-line description proposal remains separately approval-gated and unpublished. Do not treat approval of Tetopocalypsis as approval for The Postman.
+
+
+## The Postman description proposal refined — 21 December 2026
+
+The creator clarified that `iegoR8KeFcc` (`The Postman / Почтальон`) was a fashion study made at art school. The separate draft is revised to:
+
+`A short fashion study made at art school in 2022.`
+
+The year and short-video format are supported by the bilingual *Moving Image Works* catalogue; the fashion-study / art-school context is creator-provided. This is a proposal only. No YouTube write was made, and explicit approval of the revised full text is still required.
