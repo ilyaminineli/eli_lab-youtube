@@ -75,17 +75,17 @@ Both creator catalogues list:
 - Medium: short video work
 - Synopsis field: `No comments` / `Без комментариев`
 
-The archive video context maps this upload to a candidate record named `postman`, not a confirmed canonical work. The catalogue supplies enough evidence to identify the work's year and format, but explicitly gives no synopsis. No narrative or thematic interpretation should be added.
+The archive video context maps this upload to a candidate record named `postman`, not a confirmed canonical work. The catalogue supplies the year and short-video format; the creator has additionally confirmed that it was a fashion study made at art school. No further narrative or thematic interpretation should be added.
 
 ### Proposed complete description — NOT SUBMITTED
 
 ```text
-A 2022 short video work.
+A short fashion study made at art school in 2022.
 ```
 
 This removes the repeated title text and adds only the catalogue's year / format. It intentionally does not invent a story, visual description, production method or credits.
 
-**Approval gate:** keep separate from Tetopocalypsis. Obtain explicit approval of this exact full replacement, then perform a fresh immediate pre-write read and independent read-back. No other field is in scope.
+**Approval gate:** keep separate from Tetopocalypsis. The revised full replacement is `A short fashion study made at art school in 2022.` Obtain explicit approval of this exact text, then perform a fresh immediate pre-write read and independent read-back. No other field is in scope.
 
 ## 4. Other candidates — no replacement proposed
 
@@ -104,7 +104,7 @@ The earlier footer cleanups for `3oamvbU_wmE` and other records are preserved; t
 ## 5. Review result and next sequence
 
 - **Tetopocalypsis:** applied and independently verified on 21 December; see the execution log.
-- **The Postman:** exact minimal repetition-cleanup draft ready; creator approval required separately.
+- **The Postman:** revised fashion-study description draft ready, incorporating creator-provided context; creator approval required separately.
 - **Remaining reviewed cases:** no replacement prepared; preserve the current wording until further creator context, source media or a confirmed canonical record exists.
 
 The Tetopocalypsis description-only YouTube update was applied and independently verified. No tags, categories, playlists, privacy, captions, Japanese localisations, thumbnails or artwork were changed. N10 Batch 02 remains parked. vidIQ remains excluded.
