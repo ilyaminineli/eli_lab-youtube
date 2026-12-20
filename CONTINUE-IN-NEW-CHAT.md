@@ -275,3 +275,10 @@ DVAR still requires actual source media; Minin-Serval still requires creator-con
 ### Latest checkpoint — 20 December 2026: sparse-description review advanced
 
 Read [the 20 December source-grounded sparse-description review](audits/changes/2026-12-20-sparse-description-review-tetopocalypsis-postman.md). It verifies Tetopocalypsis against the creator's English / Russian *Moving Image Works* catalogues and the canonical archive records. A narrow replacement for the temporary placeholder is ready but **not submitted**. The review also prepares a separate one-line factual cleanup for The Postman, whose catalogue entry gives only “2022 / Short video work / No comments” while its current description repeats the title. All other reviewed sparse cases remain unchanged where no supported synopsis exists or text may be intentional. No YouTube writes were made; the two draft decisions require separate approval.
+
+
+### Execution checkpoint — 21 December 2026: Tetopocalypsis description applied
+
+The creator approved and the assistant applied the exact Tetopocalypsis description for `LqmzfxUYRPI`. Immediate pre-write read: `2026-12-20T22:44:29Z`; write succeeded; independent post-write read: `2026-12-20T22:44:36Z`; exact description equality passed. Public state, title, 25 tags and Film & Animation category are unchanged. Read [the execution log](audits/changes/2026-12-21-tetopocalypsis-description-execution.md). Do not repeat this write.
+
+The Postman (`iegoR8KeFcc`) replacement `A 2022 short video work.` remains a separate approval-gated proposal and has not been published. No other sparse-description candidates were changed.
