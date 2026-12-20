@@ -270,3 +270,8 @@ Read [the 20 December next-milestone tranche and evidence boundary](audits/chang
 Next assistant-executable work is source-grounded editorial review / draft preparation only: Tetopocalypsis Gallery Version placeholder-description proposal; the remaining sparse-description queue against the bilingual *Moving Image Works* catalogue; separate WZVXwfq9-GM footer review; and individually scoped category decisions. No public writes without exact individual approval and immediate pre-write reread.
 
 DVAR still requires actual source media; Minin-Serval still requires creator-confirmed Gen-2 / Luma product and process history; N17.1 still requires per-query Studio Research cards. Do not re-open completed work, activate N10 Batch 02, use vidIQ, edit creator-managed captions / covers / Japanese localisations, or infer facts from metadata alone.
+
+
+### Latest checkpoint — 20 December 2026: sparse-description review advanced
+
+Read [the 20 December source-grounded sparse-description review](audits/changes/2026-12-20-sparse-description-review-tetopocalypsis-postman.md). It verifies Tetopocalypsis against the creator's English / Russian *Moving Image Works* catalogues and the canonical archive records. A narrow replacement for the temporary placeholder is ready but **not submitted**. The review also prepares a separate one-line factual cleanup for The Postman, whose catalogue entry gives only “2022 / Short video work / No comments” while its current description repeats the title. All other reviewed sparse cases remain unchanged where no supported synopsis exists or text may be intentional. No YouTube writes were made; the two draft decisions require separate approval.
