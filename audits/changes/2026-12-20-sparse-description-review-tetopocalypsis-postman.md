@@ -16,12 +16,12 @@ This follow-up continues the 19 December historical archive / sparse-description
 
 This review distinguishes confirmed work identity from a documented synopsis. A canonical work link or a title match does not authorize inventing process, narrative, exhibition or technical detail.
 
-## 2. Tetopocalypsis — exact description proposal
+## 2. Tetopocalypsis — applied and independently verified
 
 **Video:** `LqmzfxUYRPI`  
 **Current title:** `Kasane Teto - Tetopocalypsis (Gallery Version)`  
 **Privacy / category:** Public / Film & Animation  
-**Current live description:** heading, three hashtags, the temporary sentence “I will provide more information soon”, five timestamp / marker lines, and creator contact links.
+**Pre-write live description:** heading, three hashtags, the temporary sentence “I will provide more information soon”, five timestamp / marker lines, and creator contact links. This was superseded by the approved description-only write on 21 December 2026.
 
 ### Source confirmation
 
@@ -36,7 +36,7 @@ The canonical archive independently confirms the work as `tetopocalypsis`, statu
 
 The earlier conflict with the old `eli_lab_official/ARCHIVE_INVENTORY.md` is resolved at the level of work identity: the old inventory wording was stale and has been corrected. The unresolved dossier depth is not an identity conflict.
 
-### Proposed complete description — NOT SUBMITTED
+### Applied description — exact approved value
 
 ```text
 Tetopocalypsis (Gallery Version)
@@ -57,7 +57,7 @@ Telegram: @ilyaminineli
 
 **Why this wording:** it replaces the temporary placeholder with only the confirmed year, medium and character association. It does not add a plot synopsis, production method, exhibition venue or interpretation. It preserves all five markers, existing hashtags, contact links and title identity.
 
-**Approval gate:** creator must approve this exact full description before any YouTube write. Immediately before a write, reread the current description and Public state. Change only the description and independently read it back. Keep all existing tags (25), category, visibility, title and artwork unchanged.
+**Execution:** creator approved the exact text above. It was applied on 21 December 2026 after an immediate pre-write read at `2026-12-20T22:44:29Z`. The description-only write succeeded and a separate read at `2026-12-20T22:44:36Z` matched the submitted text exactly. Title, all 25 tags, Film & Animation category and Public visibility were unchanged. Full log: [Tetopocalypsis description execution](2026-12-21-tetopocalypsis-description-execution.md).
 
 ## 3. The Postman — source-grounded repetition cleanup proposal
 
@@ -103,8 +103,8 @@ The earlier footer cleanups for `3oamvbU_wmE` and other records are preserved; t
 
 ## 5. Review result and next sequence
 
-- **Tetopocalypsis:** exact conservative description draft ready; creator approval required.
+- **Tetopocalypsis:** applied and independently verified on 21 December; see the execution log.
 - **The Postman:** exact minimal repetition-cleanup draft ready; creator approval required separately.
 - **Remaining reviewed cases:** no replacement prepared; preserve the current wording until further creator context, source media or a confirmed canonical record exists.
 
-No changes to YouTube were made. No tags, categories, playlists, privacy, captions, Japanese localisations, thumbnails or artwork were touched. N10 Batch 02 remains parked. vidIQ remains excluded.
+The Tetopocalypsis description-only YouTube update was applied and independently verified. No tags, categories, playlists, privacy, captions, Japanese localisations, thumbnails or artwork were changed. N10 Batch 02 remains parked. vidIQ remains excluded.
