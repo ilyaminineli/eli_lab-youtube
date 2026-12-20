@@ -261,3 +261,12 @@ Read [legacy footer cleanup execution](audits/changes/2026-12-19-legacy-footer-c
 12 completed IDs: `ZmDWPp12Pak`, `Vs-0XkFOY_c`, `qn902QYS6ik`, `GdSdsJz1VAc`, `_9U7qgEkcpA`, `3oamvbU_wmE`, `25iX75ntROo`, `nWsUhtZun9g`, `RRhBiiKcAIE`, `lq6aIPjuTcw`, `OJjkh9s5bpw`, `155inL5YMjI`. Quota cost: 600 units. Do not repeat these writes.
 
 Held unchanged: `zmMRJ03uvOI`, `kzXCImPNeTk`, `LKpVG9MCpA8` (would become empty descriptions); `WZVXwfq9-GM` separate social/contact case. Category suggestions remain separate and unapproved: `xpfjvoySHk8` Comedy → Music; `997vBAqNjm0` Comedy → Film & Animation. Playlist shortlist remains approval-gated and untouched. Creator handles subtitles and covers; do not request screenshots or attempt caption / thumbnail work. Preserve completed N17 / N18.2 and approved Shorts companion links. N10 Batch 02 remains parked. Continue excluding vidIQ; stay on `main`.
+
+
+### Latest checkpoint — 20 December 2026: next milestone tranche
+
+Read [the 20 December next-milestone tranche and evidence boundary](audits/changes/2026-12-20-next-milestone-tranche-and-evidence-boundary.md). Continue from the repository's `main` branch. The latest historical full-catalogue baseline remains 19 December; the Windsor.ai trial now explicitly refuses requests older than its 30-day history window, so do not claim a fresh full catalogue or treat cached aggregate counts as current.
+
+Next assistant-executable work is source-grounded editorial review / draft preparation only: Tetopocalypsis Gallery Version placeholder-description proposal; the remaining sparse-description queue against the bilingual *Moving Image Works* catalogue; separate WZVXwfq9-GM footer review; and individually scoped category decisions. No public writes without exact individual approval and immediate pre-write reread.
+
+DVAR still requires actual source media; Minin-Serval still requires creator-confirmed Gen-2 / Luma product and process history; N17.1 still requires per-query Studio Research cards. Do not re-open completed work, activate N10 Batch 02, use vidIQ, edit creator-managed captions / covers / Japanese localisations, or infer facts from metadata alone.
