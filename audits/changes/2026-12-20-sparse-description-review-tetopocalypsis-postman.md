@@ -83,7 +83,7 @@ The archive video context maps this upload to a candidate record named `postman`
 A short fashion study made at art school in 2022.
 ```
 
-This removes the repeated title text and adds only the catalogue's year / format. It intentionally does not invent a story, visual description, production method or credits.
+This removes the repeated title text, uses the catalogue's year / short-video format, and incorporates the creator-provided fashion-study / art-school context. It intentionally does not invent a story, visual description, production method or credits.
 
 **Approval gate:** keep separate from Tetopocalypsis. The revised full replacement is `A short fashion study made at art school in 2022.` Obtain explicit approval of this exact text, then perform a fresh immediate pre-write read and independent read-back. No other field is in scope.
 
