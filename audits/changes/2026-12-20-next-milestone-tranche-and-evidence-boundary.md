@@ -32,7 +32,7 @@ N10 Batch 02 (40 additions across 27 videos) remains parked. Do not activate it 
 
 The following items are suitable for the next careful review, but public changes remain individually approval-gated:
 
-1. **Tetopocalypsis Gallery Version** (`LqmzfxUYRPI`): the canonical 2025 work identity and source-video relationship are confirmed in the archive. A conservative description draft already exists in `audits/changes/2026-12-19-historical-archive-and-sparse-description-review.md`. It removes only the obsolete “I will provide more information soon” sentence and adds the confirmed work classification / year while retaining all five markers, hashtags and creator links. Do not publish without explicit approval of the exact full replacement and immediate current-record read.
+1. **Tetopocalypsis Gallery Version** (`LqmzfxUYRPI`) — **completed 21 December**. The creator approved the exact full replacement; it was applied as a description-only update after an immediate pre-write read and independently verified by a separate read-back. The exact value and timestamps are in `audits/changes/2026-12-21-tetopocalypsis-description-execution.md`. Do not replay this write.
 2. **Remaining sparse descriptions**: continue against the creator's bilingual *Moving Image Works* catalogue and the canonical archive, but preserve poetic fragments, work identifiers and intentionally minimal text where no more complete authorial synopsis exists. No generic description expansion.
 3. **Category review**: the earlier candidates for `xpfjvoySHk8` (Comedy → Music) and `997vBAqNjm0` (Comedy → Film & Animation) are not both equally certain. The first has direct Music Video title / description evidence; the second is still a creator-curatorial decision because the work's tone / intent was not independently viewed. Treat them as separate decisions, not a batch.
 4. **Separate social-footer case**: `WZVXwfq9-GM` has a smaller legacy contact footer. Review only with a source-backed full description proposal; preserve the BEZDNA release credit and explicit photo / music attribution.
@@ -71,3 +71,10 @@ The source-grounded review is recorded in [the Tetopocalypsis / The Postman spar
 Tetopocalypsis is now confirmed at the canonical work-identity level. Its exact replacement description is drafted from the creator's English / Russian catalogue and the canonical archive record; the placeholder removal remains approval-gated. The Postman is the only additional sparse case where the catalogue supports a factual minimal description: “2022 / Short video work / No comments”; a one-line cleanup is drafted separately. The remaining candidates are preserved unchanged where a synopsis is unsupported or text may be intentional.
 
 The current YouTube metadata read timestamps and exact complete proposed descriptions are in the dated audit. No public YouTube write was made.
+
+
+## 7. Execution update — Tetopocalypsis completed 21 December 2026
+
+The Tetopocalypsis placeholder-description proposal was approved and applied. The exact write succeeded, and a separate post-write read matched the complete approved text. Pre-write / post-write timestamps, unchanged fields and quota are recorded in [the execution log](2026-12-21-tetopocalypsis-description-execution.md). Only the description field changed.
+
+The Postman remains a separate approval-gated proposal. Nothing else in the sparse-description queue was changed.
