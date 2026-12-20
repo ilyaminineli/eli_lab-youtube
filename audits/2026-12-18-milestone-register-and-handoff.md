@@ -865,3 +865,10 @@ The detailed review and full proposed descriptions are recorded in [the 20 Decem
 - Other reviewed sparse records remain unchanged where the source only supplies an identifier, a short phrase, a candidate record, or no matching synopsis. Found Tape already has a complete source-grounded description.
 
 No YouTube writes were made. The Tetopocalypsis and Postman drafts are two separate decisions and require approval independently. Do not repeat completed footer cleanups or modify captions, covers or Japanese localisations.
+
+
+## Tetopocalypsis description update — completed and verified — 21 December 2026
+
+The creator approved the exact description proposal for `LqmzfxUYRPI`. The description-only write succeeded and independent read-back matched the submitted text character-for-character. The video remains Public; the title, 25 tags and Film & Animation category are unchanged. No other YouTube fields were touched. See [execution and verification log](changes/2026-12-21-tetopocalypsis-description-execution.md).
+
+**Next sparse-description decision:** The Postman (`iegoR8KeFcc`) one-line description proposal remains separately approval-gated and unpublished. Do not treat approval of Tetopocalypsis as approval for The Postman.
