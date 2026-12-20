@@ -240,14 +240,14 @@ The older `eli_lab_official/ARCHIVE_INVENTORY.md` wording that treated the work 
 
 A current Windsor.ai read returned `LqmzfxUYRPI` as Public, category Film & Animation, with title `Kasane Teto - Tetopocalypsis (Gallery Version)`. The description still contains the placeholder `I will provide more information soon` and five existing marker lines. The read timestamp was `2026-12-19T02:10:56`.
 
-### Conservative description proposal — not submitted
+### Conservative description proposal — applied and verified on 21 December 2026
 
-The following removes only the temporary placeholder and adds the confirmed year / work classification. It preserves all existing marker labels, hashtags, and creator links:
+Creator approval was received and the following complete description was applied without changing the title, tags, category or privacy. It removes only the temporary placeholder and adds the confirmed year / work classification, preserving all marker labels, hashtags and creator links:
 
 ```text
 Tetopocalypsis (Gallery Version)
 
-A 2025 experimental gallery video / video-art work featuring Kasane Teto.
+A 2025 experimental video-art work featuring Kasane Teto.
 
 #videoart #art #kasaneteto
 00:00 - Start
@@ -261,17 +261,15 @@ Instagram: @magnetic_demon
 Telegram: @ilyaminineli
 ```
 
-Only the description field is proposed. The title, 25 existing tags (including the Tetoris-related terms), category, Public visibility and all five marker lines are deliberately unchanged. The source record does not explain the marker numbering or establish more detailed process / exhibition context, so no further language is invented.
-
-**Approval required before any YouTube write.** The exact draft above is prepared for creator review; no public description change has been made.
+Only the description field was changed. The title, 25 existing tags (including the Tetoris-related terms), category, Public visibility and all five marker lines remain unchanged. The source record does not explain the marker numbering or establish more detailed process / exhibition context, so no further language was invented. The write and independent read-back are recorded in [the 21 December execution log](2026-12-21-tetopocalypsis-description-execution.md).
 
 
 ## 11. Source-grounded sparse-description follow-up — 20 December 2026
 
 A new current metadata read and a page-by-page check of the creator's English / Russian *Moving Image Works* PDFs refined the sparse-description queue. See [the 20 December source-grounded review and exact drafts](2026-12-20-sparse-description-review-tetopocalypsis-postman.md).
 
-- **Tetopocalypsis:** canonical identity conflict is resolved. Current live metadata at `2026-12-20T20:42:22Z` still contains the temporary placeholder. A narrow full-description proposal is prepared; it remains approval-gated.
+- **Tetopocalypsis:** canonical identity conflict is resolved. The `2026-12-20T20:42:22Z` live read showed the placeholder; the approved replacement was subsequently applied and independently verified on 21 December. See [execution log](2026-12-21-tetopocalypsis-description-execution.md).
 - **The Postman:** current live metadata at `2026-12-20T20:43:05Z` repeats the title many times. Both catalogues identify only a 2022 short video work and provide no synopsis. A one-line factual cleanup is prepared separately; it remains approval-gated.
 - **Preserve unchanged:** Experimental Video Study (`1_01`), tensh1 (`Countdown 9`), Magnetic Demon (title only), The Doshirak Thief 2 (unmatched brand-history text), EYES SEQUE… (encoded-looking text), and Fight With Demon (`I'm scared`). These lack a confirmed synopsis or may preserve intentional text. Found Tape already has a complete description supported by the archive source.
 
-No YouTube writes were made. Do not bundle the two drafts or treat this review as approval.
+The Tetopocalypsis description-only write was applied and independently verified on 21 December. The Postman draft remains separately approval-gated; do not bundle it with the completed action or treat approval of one as approval for the other.
