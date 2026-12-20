@@ -124,14 +124,15 @@ The archive has no confirmed work record explaining the code or tags. Preserve t
 
 The source catalogue provides no further context establishing whether `Countdown 9` is a chapter marker, work fragment or placeholder. Preserve it.
 
-### F. Tetopocalypsis (Gallery Version) — archive conflict; hold
+### F. Tetopocalypsis (Gallery Version) — canonical identity confirmed; description draft approval-gated
 
 - Video: `LqmzfxUYRPI`
-- Current description begins with `Tetopocalypsis (Gallery Version)` and contains `I will provide more information soon`, followed by five timestamp / marker lines.
-- Newer `eli_lab-archive/data/works.json` contains a confirmed work record describing it as a Kasane Teto experimental gallery video / video-art work.
-- However, `eli_lab_official/ARCHIVE_INVENTORY.md` still says the Tetopocalypsis image cluster is identifiable but the project metadata / page needs verification.
+- Canonical archive work: `tetopocalypsis`, year 2025, status `confirmed`; the exact video ID is linked in `data/works.json`, `data/dossiers.json`, `data/video_context.json` and `data/video_relations.json`.
+- The creator's English and Russian *Moving Image Works* catalogues identify it as a 2025 video-art / gallery-version work and state only: “The gallery version of Tetopocalypsis.”
+- The older `eli_lab_official/ARCHIVE_INVENTORY.md` wording was stale and has since been corrected. Work identity is no longer in conflict; the dossier remains intentionally incomplete (no process, materials, chronology, exhibition or technical notes).
+- The current live YouTube description still contains `I will provide more information soon` and five marker lines.
 
-These two archive sources disagree on the degree of confirmation. Do not remove the placeholder or rewrite the public description until the canonical record's evidence / status is reconciled. Retain all five timestamp markers in any future replacement.
+The canonical identity is confirmed, but the sources do not support a detailed synopsis. A conservative replacement is now prepared in [the 20 December sparse-description review](2026-12-20-sparse-description-review-tetopocalypsis-postman.md). It adds only the confirmed year / medium / Kasane Teto association, removes the temporary placeholder, and preserves the existing markers, hashtags and contact links. **Do not publish without explicit approval of the exact full description.**
 
 ### G. Other historical records
 
@@ -139,7 +140,7 @@ These two archive sources disagree on the degree of confirmation. Do not remove 
 | --- | --- | --- |
 | `3oamvbU_wmE` — EYES SEQUE… | Encoded-looking alphanumeric string | Preserve. It may be part of the work's text / visual language; no source interpretation found. |
 | `lq6aIPjuTcw` — Magnetic Demon | Repeats the title only | Hold for media / source review; archive relation alone does not establish a synopsis. |
-| `iegoR8KeFcc` — The Postman | Repeats “The Postman” many times | Preserve pending media review; repetition may be intentional. |
+| `iegoR8KeFcc` — The Postman | Repeats “The Postman” many times | The 2022 catalogue identifies it only as a short video work and explicitly has “No comments”. A minimal factual one-line replacement is drafted separately; no synopsis is supported. |
 | `3VlOyJrGz9I` — Afterparty | Substantial description of Chaplin's *The Cure* and the creator's radical re-edit | Not sparse. No edit recommended. |
 | `zLqJ2I8nlPg` — The Doshirak Thief 2 | Factual Doshirak brand-history text | Possible description / work mismatch, but no synopsis or media context to correct it safely. Hold. |
 | `w5zqAkpGa_c` — Found Tape | Complete story logline | No description edit required. The canonical archive work is confirmed. |
@@ -263,3 +264,14 @@ Telegram: @ilyaminineli
 Only the description field is proposed. The title, 25 existing tags (including the Tetoris-related terms), category, Public visibility and all five marker lines are deliberately unchanged. The source record does not explain the marker numbering or establish more detailed process / exhibition context, so no further language is invented.
 
 **Approval required before any YouTube write.** The exact draft above is prepared for creator review; no public description change has been made.
+
+
+## 11. Source-grounded sparse-description follow-up — 20 December 2026
+
+A new current metadata read and a page-by-page check of the creator's English / Russian *Moving Image Works* PDFs refined the sparse-description queue. See [the 20 December source-grounded review and exact drafts](2026-12-20-sparse-description-review-tetopocalypsis-postman.md).
+
+- **Tetopocalypsis:** canonical identity conflict is resolved. Current live metadata at `2026-12-20T20:42:22Z` still contains the temporary placeholder. A narrow full-description proposal is prepared; it remains approval-gated.
+- **The Postman:** current live metadata at `2026-12-20T20:43:05Z` repeats the title many times. Both catalogues identify only a 2022 short video work and provide no synopsis. A one-line factual cleanup is prepared separately; it remains approval-gated.
+- **Preserve unchanged:** Experimental Video Study (`1_01`), tensh1 (`Countdown 9`), Magnetic Demon (title only), The Doshirak Thief 2 (unmatched brand-history text), EYES SEQUE… (encoded-looking text), and Fight With Demon (`I'm scared`). These lack a confirmed synopsis or may preserve intentional text. Found Tape already has a complete description supported by the archive source.
+
+No YouTube writes were made. Do not bundle the two drafts or treat this review as approval.
