@@ -124,7 +124,7 @@ The archive has no confirmed work record explaining the code or tags. Preserve t
 
 The source catalogue provides no further context establishing whether `Countdown 9` is a chapter marker, work fragment or placeholder. Preserve it.
 
-### F. Tetopocalypsis (Gallery Version) — canonical identity confirmed; description draft approval-gated
+### F. Tetopocalypsis (Gallery Version) — canonical identity confirmed; description applied and verified
 
 - Video: `LqmzfxUYRPI`
 - Canonical archive work: `tetopocalypsis`, year 2025, status `confirmed`; the exact video ID is linked in `data/works.json`, `data/dossiers.json`, `data/video_context.json` and `data/video_relations.json`.
@@ -132,7 +132,7 @@ The source catalogue provides no further context establishing whether `Countdown
 - The older `eli_lab_official/ARCHIVE_INVENTORY.md` wording was stale and has since been corrected. Work identity is no longer in conflict; the dossier remains intentionally incomplete (no process, materials, chronology, exhibition or technical notes).
 - The current live YouTube description still contains `I will provide more information soon` and five marker lines.
 
-The canonical identity is confirmed, but the sources do not support a detailed synopsis. A conservative replacement is now prepared in [the 20 December sparse-description review](2026-12-20-sparse-description-review-tetopocalypsis-postman.md). It adds only the confirmed year / medium / Kasane Teto association, removes the temporary placeholder, and preserves the existing markers, hashtags and contact links. **Do not publish without explicit approval of the exact full description.**
+The canonical identity is confirmed, but the sources do not support a detailed synopsis. The conservative replacement in [the 20 December sparse-description review](2026-12-20-sparse-description-review-tetopocalypsis-postman.md) was approved and applied on 21 December. It adds only the confirmed year / medium / Kasane Teto association, removes the temporary placeholder, and preserves the existing markers, hashtags and contact links. The exact write and independent read-back are recorded in [the execution log](2026-12-21-tetopocalypsis-description-execution.md).
 
 ### G. Other historical records
 
