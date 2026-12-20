@@ -62,3 +62,12 @@ When source material naturally becomes available:
 2. Present any candidate public edits individually for approval; do not combine unrelated decisions.
 3. Resume DVAR, Minin-Serval or N17.1 only when the specific creator-side evidence is supplied.
 4. After the next completed review, update the milestone register and this handoff with exact outcomes, timestamps and verification state.
+
+
+## 7. Sparse-description follow-up — 20 December 2026
+
+The source-grounded review is recorded in [the Tetopocalypsis / The Postman sparse-description audit](2026-12-20-sparse-description-review-tetopocalypsis-postman.md).
+
+Tetopocalypsis is now confirmed at the canonical work-identity level. Its exact replacement description is drafted from the creator's English / Russian catalogue and the canonical archive record; the placeholder removal remains approval-gated. The Postman is the only additional sparse case where the catalogue supports a factual minimal description: “2022 / Short video work / No comments”; a one-line cleanup is drafted separately. The remaining candidates are preserved unchanged where a synopsis is unsupported or text may be intentional.
+
+The current YouTube metadata read timestamps and exact complete proposed descriptions are in the dated audit. No public YouTube write was made.
