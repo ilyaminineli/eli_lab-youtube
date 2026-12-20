@@ -845,3 +845,12 @@ The focused follow-up review is recorded in [DVAR / Minin-Serval / N17.1 evidenc
 - The requested free-tag audit exists at `audits/2026-12-18-n17-1-free-tag-demand-audit.md` (root `audits/`, not `audits/changes/`). The focused continuation prompt remains [here](../prompts/2026-12-19-dvar-minin-serval-n17-1-continuation.md).
 
 Only the text prompt was supplied in this continuation. No public YouTube writes, caption / subtitle work, artwork / thumbnail changes, Japanese localisation changes or archive-dossier edits were made. N10 Batch 02 stays parked; never use vidIQ.
+
+
+## Next milestone tranche — 20 December 2026
+
+The next review is recorded in [next milestone tranche and evidence boundary](changes/2026-12-20-next-milestone-tranche-and-evidence-boundary.md). This is a planning / audit update, not a public YouTube edit. It preserves the 19 December source snapshots and records the Windsor.ai trial's 30-day history limitation discovered during this continuation.
+
+The next executable editorial work is draft-only: resolve the already source-confirmed Tetopocalypsis placeholder description as an individually approval-gated proposal; continue sparse-description review against the bilingual *Moving Image Works* catalogue without rewriting poetic / identifier text; handle the separate `WZVXwfq9-GM` contact-footer case; and keep category decisions separate. The candidate `xpfjvoySHk8` Comedy → Music has direct metadata support, while `997vBAqNjm0` remains a curatorial judgement rather than an automatic correction.
+
+DVAR media, Minin-Serval production tools and N17.1 Studio Research remain blocked on the specific creator-side evidence already defined in the 19 December evidence-gate review. Do not reopen completed N01–N18.2 work, activate parked N10 Batch 02, use vidIQ, or touch creator-managed captions, covers or Japanese localisation. All YouTube writes remain exact-proposal / explicit-approval gated.
