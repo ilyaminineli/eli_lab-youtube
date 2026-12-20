@@ -282,3 +282,8 @@ Read [the 20 December source-grounded sparse-description review](audits/changes/
 The creator approved and the assistant applied the exact Tetopocalypsis description for `LqmzfxUYRPI`. Immediate pre-write read: `2026-12-20T22:44:29Z`; write succeeded; independent post-write read: `2026-12-20T22:44:36Z`; exact description equality passed. Public state, title, 25 tags and Film & Animation category are unchanged. Read [the execution log](audits/changes/2026-12-21-tetopocalypsis-description-execution.md). Do not repeat this write.
 
 The Postman (`iegoR8KeFcc`) replacement `A 2022 short video work.` remains a separate approval-gated proposal and has not been published. No other sparse-description candidates were changed.
+
+
+### The Postman proposal refined — 21 December 2026
+
+Creator-provided context clarifies that `iegoR8KeFcc` (`The Postman / Почтальон`) was a fashion study made at art school. The revised proposal in [the sparse-description review](audits/changes/2026-12-20-sparse-description-review-tetopocalypsis-postman.md) is `A short fashion study made at art school in 2022.` This remains draft-only; do not write it to YouTube without explicit approval of the exact full text and a fresh immediate pre-write read.
