@@ -854,3 +854,14 @@ The next review is recorded in [next milestone tranche and evidence boundary](ch
 The next executable editorial work is draft-only: resolve the already source-confirmed Tetopocalypsis placeholder description as an individually approval-gated proposal; continue sparse-description review against the bilingual *Moving Image Works* catalogue without rewriting poetic / identifier text; handle the separate `WZVXwfq9-GM` contact-footer case; and keep category decisions separate. The candidate `xpfjvoySHk8` Comedy → Music has direct metadata support, while `997vBAqNjm0` remains a curatorial judgement rather than an automatic correction.
 
 DVAR media, Minin-Serval production tools and N17.1 Studio Research remain blocked on the specific creator-side evidence already defined in the 19 December evidence-gate review. Do not reopen completed N01–N18.2 work, activate parked N10 Batch 02, use vidIQ, or touch creator-managed captions, covers or Japanese localisation. All YouTube writes remain exact-proposal / explicit-approval gated.
+
+
+## Source-grounded sparse-description continuation — 20 December 2026
+
+The detailed review and full proposed descriptions are recorded in [the 20 December sparse-description review](changes/2026-12-20-sparse-description-review-tetopocalypsis-postman.md).
+
+- **Tetopocalypsis** (`LqmzfxUYRPI`): canonical work identity is confirmed (2025 video-art / gallery version). The English and Russian creator catalogues and canonical archive support a minimal description; the current YouTube placeholder remains. Exact replacement is prepared, not submitted.
+- **The Postman** (`iegoR8KeFcc`): source catalogue gives only “2022 / Short video work / No comments”; current description repeats the title many times. A one-line factual cleanup is prepared, not submitted.
+- Other reviewed sparse records remain unchanged where the source only supplies an identifier, a short phrase, a candidate record, or no matching synopsis. Found Tape already has a complete source-grounded description.
+
+No YouTube writes were made. The Tetopocalypsis and Postman drafts are two separate decisions and require approval independently. Do not repeat completed footer cleanups or modify captions, covers or Japanese localisations.
