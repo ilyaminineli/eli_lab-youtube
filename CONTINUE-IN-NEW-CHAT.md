@@ -281,9 +281,14 @@ Read [the 20 December source-grounded sparse-description review](audits/changes/
 
 The creator approved and the assistant applied the exact Tetopocalypsis description for `LqmzfxUYRPI`. Immediate pre-write read: `2026-12-20T22:44:29Z`; write succeeded; independent post-write read: `2026-12-20T22:44:36Z`; exact description equality passed. Public state, title, 25 tags and Film & Animation category are unchanged. Read [the execution log](audits/changes/2026-12-21-tetopocalypsis-description-execution.md). Do not repeat this write.
 
-The Postman (`iegoR8KeFcc`) replacement `A 2022 short video work.` remains a separate approval-gated proposal and has not been published. No other sparse-description candidates were changed.
+The Postman (`iegoR8KeFcc`) revised replacement `A short fashion study made at art school in 2022.` was approved and submitted as a description-only update on 21 December. The action returned success, but the immediate connector read-back was the cached pre-write snapshot; independent persisted-state verification remains pending. See [the execution log](audits/changes/2026-12-21-postman-description-execution.md). Do not replay the write.
 
 
 ### The Postman proposal refined — 21 December 2026
 
 Creator-provided context clarifies that `iegoR8KeFcc` (`The Postman / Почтальон`) was a fashion study made at art school. The revised proposal in [the sparse-description review](audits/changes/2026-12-20-sparse-description-review-tetopocalypsis-postman.md) is `A short fashion study made at art school in 2022.` This remains draft-only; do not write it to YouTube without explicit approval of the exact full text and a fresh immediate pre-write read.
+
+
+### Execution checkpoint — 21 December 2026: The Postman description update accepted
+
+The creator approved `A short fashion study made at art school in 2022.` The description-only update action returned success. Immediate post-write `get_data` returned the same pre-write `data_fetched_at=2026-12-21T00:49:42Z` and previous description, so independent verification remains pending cache refresh or direct Studio inspection. Read [the execution log](audits/changes/2026-12-21-postman-description-execution.md). Do not replay the successful write.
