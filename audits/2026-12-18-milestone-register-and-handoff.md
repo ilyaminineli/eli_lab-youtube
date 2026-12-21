@@ -880,4 +880,9 @@ The creator clarified that `iegoR8KeFcc` (`The Postman / Почтальон`) wa
 
 `A short fashion study made at art school in 2022.`
 
-The year and short-video format are supported by the bilingual *Moving Image Works* catalogue; the fashion-study / art-school context is creator-provided. This is a proposal only. No YouTube write was made, and explicit approval of the revised full text is still required.
+The year and short-video format are supported by the bilingual *Moving Image Works* catalogue; the fashion-study / art-school context is creator-provided. The creator approved the revised full text and the description-only update action returned success on 21 December. The immediate read-back still served the pre-write snapshot; see [execution log](changes/2026-12-21-postman-description-execution.md). Do not replay the write; independent persisted-state verification remains pending a fresh read.
+
+
+## The Postman description update — action accepted, read-back pending — 21 December 2026
+
+The creator approved `A short fashion study made at art school in 2022.` The description-only update action returned success after an immediate pre-write read confirmed the old repeated-title description and Public status. The immediate post-write connector read returned the same `data_fetched_at=2026-12-21T00:49:42Z` and old description; this is a stale cache snapshot, not independent verification. The action was not replayed. See [the execution log](changes/2026-12-21-postman-description-execution.md). A fresh read or direct Studio inspection is needed before marking the public state verified.
