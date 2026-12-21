@@ -59,12 +59,12 @@ Telegram: @ilyaminineli
 
 **Execution:** creator approved the exact text above. It was applied on 21 December 2026 after an immediate pre-write read at `2026-12-20T22:44:29Z`. The description-only write succeeded and a separate read at `2026-12-20T22:44:36Z` matched the submitted text exactly. Title, all 25 tags, Film & Animation category and Public visibility were unchanged. Full log: [Tetopocalypsis description execution](2026-12-21-tetopocalypsis-description-execution.md).
 
-## 3. The Postman — source-grounded repetition cleanup proposal
+## 3. The Postman — approved description update accepted; read-back pending
 
 **Video:** `iegoR8KeFcc`  
 **Current title:** `The Postman (Почтальон)`  
 **Privacy / category:** Public / Film & Animation  
-**Current live description:** the phrase `The Postman` repeated many times.
+**Pre-write live description:** the phrase `The Postman` repeated many times. It was still present in the immediate pre-write read at `2026-12-21T00:49:42Z`.
 
 ### Source confirmation
 
@@ -77,7 +77,7 @@ Both creator catalogues list:
 
 The archive video context maps this upload to a candidate record named `postman`, not a confirmed canonical work. The catalogue supplies the year and short-video format; the creator has additionally confirmed that it was a fashion study made at art school. No further narrative or thematic interpretation should be added.
 
-### Proposed complete description — NOT SUBMITTED
+### Approved and submitted description
 
 ```text
 A short fashion study made at art school in 2022.
@@ -85,7 +85,7 @@ A short fashion study made at art school in 2022.
 
 This removes the repeated title text, uses the catalogue's year / short-video format, and incorporates the creator-provided fashion-study / art-school context. It intentionally does not invent a story, visual description, production method or credits.
 
-**Approval gate:** keep separate from Tetopocalypsis. The revised full replacement is `A short fashion study made at art school in 2022.` Obtain explicit approval of this exact text, then perform a fresh immediate pre-write read and independent read-back. No other field is in scope.
+**Approval:** the creator approved the exact full replacement. The description-only action was submitted on 21 December and returned success. The immediate post-write connector read returned the same pre-write `data_fetched_at=2026-12-21T00:49:42Z` and the old description, so that response is a stale cache snapshot rather than a fresh read-back. The write was not replayed. See [execution log](2026-12-21-postman-description-execution.md). A later fresh read or direct YouTube Studio check is still required to confirm persisted public state. No other field was supplied to the update action.
 
 ## 4. Other candidates — no replacement proposed
 
@@ -104,7 +104,7 @@ The earlier footer cleanups for `3oamvbU_wmE` and other records are preserved; t
 ## 5. Review result and next sequence
 
 - **Tetopocalypsis:** applied and independently verified on 21 December; see the execution log.
-- **The Postman:** revised fashion-study description draft ready, incorporating creator-provided context; creator approval required separately.
+- **The Postman:** exact creator-approved fashion-study description submitted; action accepted, but independent persisted-state verification is pending cache refresh. Do not replay the write.
 - **Remaining reviewed cases:** no replacement prepared; preserve the current wording until further creator context, source media or a confirmed canonical record exists.
 
-The Tetopocalypsis description-only YouTube update was applied and independently verified. No tags, categories, playlists, privacy, captions, Japanese localisations, thumbnails or artwork were changed. N10 Batch 02 remains parked. vidIQ remains excluded.
+The Tetopocalypsis description-only update was independently verified. The approved The Postman description-only update was submitted successfully; the connector's immediate read-back was stale and does not yet verify the saved description. No other fields were submitted for change. N10 Batch 02 remains parked. vidIQ remains excluded.
