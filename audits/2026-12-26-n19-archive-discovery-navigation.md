@@ -338,3 +338,6 @@ Fresh public metadata query: 249 playlist-dimension rows / 118 unique public IDs
 Last-30-day channel Search terms returned: `指切りげんまん` (10), `fukkireta karaoke` (4), `ゆびきりげんまん` (4), `chis-a` (2), `who is vova` (2), `yubikiri genman` (2), `kagome kagome` (1), `ko ki ki` (1). In the held set, only DVAR returned a per-video Search row (5 views); missing rows for the other nine are not treated as zero. The connected analytics trial refused requests older than 30 days, and the connector exposes no thumbnail impressions / CTR fields.
 
 **Next gate:** actual source-media inspection. Keep all ten held until image/audio evidence supports content descriptions, category decisions, playlist placement or canonical work joins. No public metadata or playlist changes were made.
+
+
+Archive media-manifest check: `eli_lab-archive/data/media.json` contains no staged-media entries for these ten source-only records; none has a canonical media folder in that manifest. This confirms the current source-media inspection blocker is not merely a missing web preview; the archive manifest itself does not register local media for these records.
