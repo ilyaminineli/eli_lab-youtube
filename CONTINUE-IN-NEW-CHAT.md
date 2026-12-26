@@ -352,3 +352,8 @@ The creator approved all five additions as one batch. Each candidate was checked
 Fresh no-cache-age connector read at `2026-12-26T15:28:17` confirmed all seven previously accepted playlist additions. Earlier read-back-pending states are superseded; do not repeat writes. The current public inventory is 118 unique IDs / 12 unassigned; the 116 channel aggregate disagreement remains unresolved.
 
 Batch C is proposed, not executed: add `B610CDVHkJY` to `PLOhCOszzwHGo` and append `caracal`, `CGI music video` to its existing tags; append `Muscarin`, `Muscarin synthesizer`, `kNoB Technology`, `drone synthesizer`, `noise synthesizer` to `25iX75ntROo` while leaving it unassigned. Preserve all existing tags. Ten other unassigned items remain held for content / provenance review. See `audits/changes/2026-12-26-n19-remaining-unassigned-keyword-review.md`. User prefers grouped approvals. Do not execute Batch C until explicit approval.
+
+
+### N19 latest — Batch C submitted
+
+Batch C was approved and executed. `B610CDVHkJY` → `PLOhCOszzwHGo` is independently verified. Tag-update action calls returned success for `B610CDVHkJY` and `25iX75ntROo`, but follow-up no-cache-age read still showed the old lists. Do not repeat the tag writes; persisted tag verification remains pending. Muscarine 421N remains unassigned. Full submitted payloads / returned results: `audits/changes/2026-12-26-n19-batch-c-execution.md`. No other fields were changed.
