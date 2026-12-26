@@ -366,3 +366,6 @@ Critical note: Khlopko's live historical description states â€œKhlopko Kosolapâ€
 Catalogue-wide SEO metadata scan: 118 unique public IDs, no blank descriptions or tag lists, four legacy boilerplate descriptions, two zero-duration records, 87 without caption tracks, 13 titles >70 chars, 14 descriptions <80 chars. Preserve exact-case `Cakelink` tag (23 occurrences); do not bulk prune. Last-30-day search terms and the limits of current analytics access are in the report.
 
 Next step: actual source-media inspection, then one grouped approval batch for supported description/category/playlist/tag proposals. Detailed report: `audits/changes/2026-12-26-n19-held-video-provenance-and-mass-seo-review.md`.
+
+
+Media-manifest follow-up: `eli_lab-archive/data/media.json` has no staged-media entries for the ten held source-only records; none has a canonical media folder in that manifest. Source-media inspection therefore needs creator-supplied video files or representative source stills / exports before content-level metadata changes can be proposed.
