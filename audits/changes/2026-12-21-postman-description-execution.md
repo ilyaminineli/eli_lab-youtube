@@ -53,3 +53,14 @@ The post-write connector response continued to show:
 **Write accepted; read-back pending cache refresh.** Do not claim the new description is independently verified yet. Preserve the successful action response and do not replay the write.
 
 No playlist membership, tags, category, title, visibility, captions, Japanese localisation, thumbnail or artwork was changed.
+
+
+## 5. Later independent read-back — 26 December 2026
+
+A fresh catalogue read on 26 December 2026 returned the approved description exactly:
+
+`A short fashion study made at art school in 2022.`
+
+The row was retrieved in a new Windsor.ai catalogue pull with `data_fetched_at=2026-12-26T14:36:54` UTC, distinct from the stale 21 December pre-write snapshot. The title remains `The Postman (Почтальон)`, privacy remains Public, category remains Film & Animation, and the existing tag set is unchanged.
+
+**Final disposition: applied and independently read-back verified on 26 December 2026.** The earlier pending-verification status is superseded. The write was not replayed.
