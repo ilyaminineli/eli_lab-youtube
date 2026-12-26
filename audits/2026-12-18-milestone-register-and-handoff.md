@@ -967,3 +967,6 @@ Key finding: Khlopko description has a historiographical issue — Smirnov (1951
 Catalogue-wide public metadata: 249 playlist rows / 118 unique IDs; 0 blank descriptions; 0 blank tag lists; 4 legacy boilerplate descriptions; 2 zero-duration records; 87 without caption tracks; 13 titles >70 chars; 14 descriptions <80 chars. Exact-case `Cakelink` appears on 23 videos and is retained. Last-30-day Search terms are recorded in the audit; only DVAR returned a per-video Search row among the held ten. Lifetime analytics / CTR are unavailable in the current connector trial.
 
 Next gate is source-media inspection, not automatic metadata edits. Detailed report: `audits/changes/2026-12-26-n19-held-video-provenance-and-mass-seo-review.md`.
+
+
+Media-manifest follow-up: `eli_lab-archive/data/media.json` has no staged-media entries for the ten held source-only records; none has a canonical media folder in that manifest. Source-media inspection therefore needs creator-supplied video files or representative source stills / exports before content-level metadata changes can be proposed.
