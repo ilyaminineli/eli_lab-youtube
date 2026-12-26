@@ -310,3 +310,8 @@ Start with [N19 audit](audits/2026-12-26-n19-archive-discovery-navigation.md) an
 - A fresh ungrouped public-video query returned 118 unique video IDs / zero duplicates; the channel aggregate still reports 116. The mismatch is confirmed as a source-level disagreement, not playlist duplication. It remains open pending direct YouTube Studio / Data API verification.
 - First exact playlist proposal, not executed: add `73vCFQFnsBs` (Kasane Teto Cooking Performance) to `PLdqz7NYK4oF4` (Music / UTAU / Vocal Synth). Wait for explicit approval before write.
 - See [N19 audit](audits/2026-12-26-n19-archive-discovery-navigation.md).
+
+
+### N19 latest execution — 26 December 2026
+
+The creator approved and the playlist-add action returned success for `73vCFQFnsBs` → `PLdqz7NYK4oF4` (Music / UTAU / Vocal Synth). Pre-write read confirmed no membership. The returned playlist-item ID is `UExkcXo3TllLNG9FNC5F...`; use the full ID in the N19 audit. Immediate read-back remained cached at the pre-write state, and force-refresh is not available on the connected plan. Do not repeat the write; persisted membership verification remains pending. Continue with the next candidate, `25iX75ntROo`, as a review-only task and obtain separate approval before any write. Inventory discrepancy 116 vs 118 remains unresolved.
