@@ -340,3 +340,8 @@ Exact proposal awaiting approval: add `iegoR8KeFcc` (`The Postman (Почтал�
 ### N19 next approval batch — five playlist additions
 
 Awaiting approval for this exact set: `iegoR8KeFcc` → `PLLDIWztQf_Co` (The Postman → Video Art / Experimental Film); `3VlOyJrGz9I` → `PLLDIWztQf_Co` (Afterparty); `w5zqAkpGa_c` → `PLLDIWztQf_Co` (Found Tape); `4iDHaZ6RXg4` → `PLLDIWztQf_Co` (1 — Experimental Video Study); `GdSdsJz1VAc` → `PLTqyN8Eyoqjs` (Micen — Breakfast → Sound Art / Experimental Audio). No metadata changes or other side effects. Execute only after explicit batch approval; before/after read each item individually. User prefers grouped approvals rather than per-item asks. Khlopko's Uprising and When Fulfilled Wishes Disappoint Us remain held. Full proposal: N19 audit Section 13.
+
+
+### N19 latest — playlist batch B action results
+
+The creator approved all five additions as one batch. Each candidate was checked immediately before writing and was unassigned. All five playlist-add calls returned success; immediate connector read-backs did not show the memberships, so persisted-state verification is pending. Do not replay any of the five operations. Full record, including returned playlist-item IDs: `audits/changes/2026-12-26-n19-playlist-batch-b-execution.md`. No metadata or unrelated playlist changes were made.
