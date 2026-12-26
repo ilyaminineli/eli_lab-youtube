@@ -351,3 +351,8 @@ The creator clarified the actual content and intent of the held videos. This sup
 The archive source data now records creator-confirmed context and the Doshirak Part 2 → Part 1 relation in `eli_lab-archive/data/video_context.json`, `data/video_relations.json` and `data/video_candidates.json`. No canonical work dossier was invented. Detailed correction and proposed metadata copy are in `audits/changes/2026-12-26-n19-held-video-provenance-and-mass-seo-review.md`.
 
 **Pending decision:** whether ASMR Nuggets should become private or unlisted. Do not delete it or change visibility until the creator confirms. No YouTube metadata or privacy writes have been made.
+
+
+## 18. Held-video execution addendum — 26 December 2026
+
+The creator approved six prepared descriptions and requested ASMR Nuggets be unlisted. All seven YouTube writes succeeded and were independently read-back verified. ASMR Nuggets (`kzXCImPNeTk`) is now unlisted; descriptions were updated for `NpxvC5esJHI`, `zLqJ2I8nlPg`, `lq6aIPjuTcw`, `-0PSfYzfCto`, `3oamvbU_wmE` and `RRhBiiKcAIE`. Exact copy and verification are recorded in [the execution log](changes/2026-12-26-n19-held-video-approved-metadata-execution.md). This supersedes earlier statements in Sections 1, 2 and 17 that those six descriptions were still held or ASMR privacy was pending. Khlopko's description remains untouched; CAKELINK! remains unresolved and unchanged. Do not replay these writes.
