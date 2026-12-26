@@ -35,3 +35,13 @@ No title, description, tags, category, visibility, captions, thumbnail or other 
 ## Next step
 
 Review `25iX75ntROo` (Muscarine 421N Synthesizer Review & Unboxing) as candidate 2. This execution does not authorize any further YouTube write.
+
+
+## Later independent membership verification — 26 December 2026, 15:28:17 UTC
+
+A fresh public-catalogue query with no cache-age indicator returned this exact video-to-playlist membership. The earlier cached null-membership read-back is superseded. Do not repeat the write.
+
+- Read-back: playlist membership present.
+- Video ID: `73vCFQFnsBs`
+- Playlist ID: `PLdqz7NYK4oF4` — Music / UTAU / Vocal Synth
+- `data_fetched_at`: `2026-12-26T15:28:17`
