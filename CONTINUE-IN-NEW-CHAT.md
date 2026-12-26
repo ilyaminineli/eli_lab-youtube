@@ -357,3 +357,14 @@ Batch C is proposed, not executed: add `B610CDVHkJY` to `PLOhCOszzwHGo` and appe
 ### N19 latest — Batch C submitted
 
 Batch C was approved and executed. `B610CDVHkJY` → `PLOhCOszzwHGo` is independently verified. Tag-update action calls returned success for `B610CDVHkJY` and `25iX75ntROo`, but follow-up no-cache-age read still showed the old lists. Do not repeat the tag writes; persisted tag verification remains pending. Muscarine 421N remains unassigned. Full submitted payloads / returned results: `audits/changes/2026-12-26-n19-batch-c-execution.md`. No other fields were changed.
+
+
+### N19 latest — held-video provenance and mass SEO fit review
+
+Ten held videos were checked against the archive source records and current YouTube metadata. All ten remain source-only (`canonicalWorkId: null`); six have provisional candidate slugs. No public YouTube changes were made. Actual video playback review is still required: web access could not open YouTube watch/embed pages and all ten report no caption track.
+
+Critical note: Khlopko's live historical description states “Khlopko Kosolap” as fact, but I. I. Smirnov (1951) argues this identification is unsupported and derived from Karamzin; R. G. Skrynnikov (1985) reviews the disputed historiography. The Mushrooms video is archive-linked to `Niesamowita Szkoła Pana Magnesa` / Kraina Grzybów parody context, not a cooking tutorial. Doshirak Thief 2 has product-history copy instead of a synopsis. CAKELINK! and ASMR Nuggets show public rows but zero duration / views and need availability checks.
+
+Catalogue-wide SEO metadata scan: 118 unique public IDs, no blank descriptions or tag lists, four legacy boilerplate descriptions, two zero-duration records, 87 without caption tracks, 13 titles >70 chars, 14 descriptions <80 chars. Preserve exact-case `Cakelink` tag (23 occurrences); do not bulk prune. Last-30-day search terms and the limits of current analytics access are in the report.
+
+Next step: actual source-media inspection, then one grouped approval batch for supported description/category/playlist/tag proposals. Detailed report: `audits/changes/2026-12-26-n19-held-video-provenance-and-mass-seo-review.md`.
