@@ -303,3 +303,10 @@ Start with [N19 audit](audits/2026-12-26-n19-archive-discovery-navigation.md) an
 - The channel description remains unchanged. Preserve historical aliases, Japanese/source-language metadata and intentional sparse / poetic text.
 - The Postman description update is now independently verified by a fresh 26 December read; do not repeat it.
 - Keep N10 Batch 02 parked; do not use vidIQ; captions, covers and Japanese localisations remain creator-managed.
+
+
+### N19 execution checkpoint — 26 December 2026, 15:08 UTC
+
+- A fresh ungrouped public-video query returned 118 unique video IDs / zero duplicates; the channel aggregate still reports 116. The mismatch is confirmed as a source-level disagreement, not playlist duplication. It remains open pending direct YouTube Studio / Data API verification.
+- First exact playlist proposal, not executed: add `73vCFQFnsBs` (Kasane Teto Cooking Performance) to `PLdqz7NYK4oF4` (Music / UTAU / Vocal Synth). Wait for explicit approval before write.
+- See [N19 audit](audits/2026-12-26-n19-archive-discovery-navigation.md).
