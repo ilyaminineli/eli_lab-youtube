@@ -1,8 +1,8 @@
 # N19 — Archive discovery and navigation refresh — 26 December 2026
 
 **Branch:** `main`  
-**Scope:** read-only YouTube catalogue review and repository roadmap update.  
-**YouTube writes:** none.  
+**Scope:** YouTube catalogue review, approval-gated playlist navigation, and repository roadmap update.  
+**YouTube writes:** one approved playlist addition executed; connector read-back remains cache-limited.  
 **Thumbnail / caption / localisation scope:** excluded.
 
 ## 1. Current connected snapshot
@@ -104,3 +104,20 @@ The existing `Music / UTAU / Vocal Synth` playlist (`PLdqz7NYK4oF4`) contains 28
 - No new playlist and no removals.
 
 This is an approval-gated proposal. Do not invoke the playlist-add action until the creator explicitly approves this exact video-to-playlist assignment.
+
+
+## 7. Candidate 1 execution — 26 December 2026
+
+The creator explicitly approved the exact proposal above. Immediately before the write, a fresh per-video read returned `playlist_id=null` and `playlist_title=null` for public video `73vCFQFnsBs`.
+
+The playlist-add action returned success and supplied playlist-item ID `UExkcXo3TllLNG9GNC45RjNFMDhGQ0Q2RkFCQTc1`:
+
+- Video: `73vCFQFnsBs` — `銀河に紡ぐラブレター～ — Kasane Teto Cooking Performance | ELI LAB`
+- Playlist: `PLdqz7NYK4oF4` — Music / UTAU / Vocal Synth
+- Operation: add one item; no other metadata or playlist memberships intentionally changed.
+
+**Verification limitation:** the subsequent membership read returned the cached pre-write `playlist_id=null` row. A forced refresh was also refused by the connected plan and explicitly reported cached data (`youtube` cache age 12 seconds). Therefore the write action is confirmed accepted, but independent persisted-state read-back is **pending**. Do not replay the add action. Verify later through a genuinely refreshed connector result or YouTube Studio.
+
+The count discrepancy (116 channel aggregate vs 118 unique public IDs) remains open and is unrelated to this one playlist action.
+
+**Next candidate:** review `25iX75ntROo` — Muscarine 421N Synthesizer Review & Unboxing — as a separate decision. No second playlist action is authorized by this approval.
