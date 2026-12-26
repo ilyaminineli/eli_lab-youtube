@@ -917,3 +917,8 @@ The creator approved the exact addition of `73vCFQFnsBs` (Kasane Teto Cooking Pe
 ### N19 candidate 2 review — 26 December 2026
 
 Reviewed `25iX75ntROo` (Muscarine 421N Synthesizer Review & Unboxing): public, Music category, 11:40, 287 views, currently unassigned. Compared Sound Art / Experimental Audio, Sketches / Experiments, Music / UTAU / Vocal Synth, and Video Art / Experimental Film. None provides a clear gear-review / instrument-demo lane; the nearest sound-art playlist is primarily finished sound and music works. Exact recommendation: leave the video unassigned; do not force-fit it or create a new playlist for one item. No YouTube write made. Next review candidate: `OJjkh9s5bpw` (Creative Search for ELIAS ADAMS). Full rationale is in the N19 audit.
+
+
+### N19 candidate 3 — exact playlist proposal awaiting approval
+
+`OJjkh9s5bpw` — `Creative Search for ELIAS ADAMS` — is a public 2017 process / archive announcement currently without playlist membership. Its period-specific description documents work on the ELIAS ADAMS solo project and OSM. The existing `ELIAS ADAMS Archive` playlist (`PLaxbt4XxsbdY`) is a direct provenance fit. Exact proposal: add only `OJjkh9s5bpw` to `PLaxbt4XxsbdY`; change no metadata and make no other playlist changes. **Not executed; explicit approval required.** Full rationale is in the N19 audit.
