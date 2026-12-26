@@ -944,3 +944,10 @@ The next proposed action batch contains five exact playlist additions, all curre
 ### N19 execution checkpoint — 26 December 2026: playlist batch B submitted
 
 The creator approved all five additions in one batch; each video was re-read immediately before its write and each was unassigned. All five playlist-add action calls returned explicit success. Immediate connector read-backs did not show the new memberships, so persisted-state verification remains pending; do not repeat these writes. The five exact destinations and returned playlist-item IDs are recorded in `audits/changes/2026-12-26-n19-playlist-batch-b-execution.md`. No metadata or unrelated playlist changes were made.
+
+
+### N19 latest — prior playlist additions verified; Batch C proposed
+
+A fresh public catalogue pull at `2026-12-26T15:28:00` returned 249 playlist rows / 118 unique public IDs / 12 unassigned. A targeted no-cache-age read at `15:28:17` confirmed all seven previously accepted playlist additions with their exact target playlist IDs. Their earlier read-back-pending status is superseded; do not repeat writes.
+
+Reviewed all 12 remaining unassigned records. Only two are ready for focused action in the next grouped approval batch: (1) add `B610CDVHkJY` (Trurly Fierndship) to `PLOhCOszzwHGo` (CGI / 3D / Computer Art), and append `caracal`, `CGI music video` to its existing tags; (2) leave `25iX75ntROo` (Muscarine 421N) unassigned but append the product-family keywords `Muscarin`, `Muscarin synthesizer`, `kNoB Technology`, `drone synthesizer`, `noise synthesizer`, preserving all current tags. No write has been made for Batch C; await grouped approval. The other ten entries remain held for source-media / provenance context. See `audits/changes/2026-12-26-n19-remaining-unassigned-keyword-review.md` and the updated N19 audit.
