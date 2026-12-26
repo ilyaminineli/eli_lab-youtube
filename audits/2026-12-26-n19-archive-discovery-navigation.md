@@ -217,3 +217,18 @@ For all five: add one membership only; no title, description, tags, category, vi
 - `NpxvC5esJHI` — When Fulfilled Wishes Disappoint Us: the single-sentence description and broad tags are insufficient to confidently place it.
 
 **Approval status:** awaiting one creator approval for this complete five-action batch. The creator may approve the batch as written or name any item to exclude. No part of this batch is executed until approval is explicit.
+
+
+## 11. Playlist batch B execution — 26 December 2026
+
+The creator approved all five exact additions in one batch. Each video was re-read immediately before its write; all five were public and unassigned. All five playlist-add actions returned explicit success responses. The immediate connector read-backs did not show the new memberships (four reported cache ages of 5–6 seconds; one returned no cache-age metadata), so persisted-state verification remains pending for all five. Do not replay any of these writes.
+
+| Video | Destination playlist | Playlist-item ID | Action result |
+|---|---|---|---|
+| `iegoR8KeFcc` — The Postman | Video Art / Experimental Film (`PLLDIWztQf_Co`) | `UExMRElXenRRZl9Dby4zMUEyMkQwOTk0NTg4MDgw` | Accepted; read-back pending |
+| `3VlOyJrGz9I` — Afterparty | Video Art / Experimental Film (`PLLDIWztQf_Co`) | `UExMRElXenRRZl9Dby42QzdBMzlBQzQzRjQ0QkQy` | Accepted; read-back pending |
+| `w5zqAkpGa_c` — Found Tape | Video Art / Experimental Film (`PLLDIWztQf_Co`) | `UExMRElXenRRZl9Dby41OURENDc2NEM1MDI5Mjky` | Accepted; read-back pending |
+| `4iDHaZ6RXg4` — 1 — Experimental Video Study | Video Art / Experimental Film (`PLLDIWztQf_Co`) | `UExMRElXenRRZl9Dby4wRjhFM0MxMTU1MEUzQ0VB` | Accepted; read-back pending |
+| `GdSdsJz1VAc` — Micen — Breakfast | Sound Art / Experimental Audio (`PLTqyN8Eyoqjs`) | `UExUcXlOOEV5b3Fqcy45NDk1REZENzhEMzU5MDQz` | Accepted; read-back pending |
+
+No metadata, visibility, caption, thumbnail or unrelated playlist changes were made. Full per-item pre-write and read-back notes are in [batch B execution log](changes/2026-12-26-n19-playlist-batch-b-execution.md).
