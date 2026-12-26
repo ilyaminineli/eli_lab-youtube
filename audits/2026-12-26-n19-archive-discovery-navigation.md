@@ -76,3 +76,31 @@ The remaining items stay held unless a clear content / provenance match appears.
 - Do not change creator-managed Japanese localisations, captions, subtitles, covers or thumbnails.
 - Keep N10 Batch 02 parked.
 - Preserve Japanese titles, source-language forms, collaborators, historical aliases, archive provenance and intentional poetic / identifier text.
+
+
+## 6. Follow-up reconciliation and first candidate — 26 December 2026, 15:08 UTC
+
+A fresh ungrouped public-video query selected only `video`, `video_title`, `privacy_status`, `published_at`, `video_view_count` and `data_fetched_at`, deliberately excluding playlist dimensions. It returned **118 rows / 118 unique IDs / zero duplicate rows**, fetched at `2026-12-26T15:08:32` UTC. A separate fresh channel-only query returned `video_count=116` at `2026-12-26T15:08:39` UTC. Therefore the discrepancy is confirmed as a connector source-level disagreement, not playlist-row duplication or stale-cache reuse. The available connector does not expose a second independent authoritative channel inventory endpoint in this workflow; do not call the 116 / 118 conflict resolved. Use the 118-ID ungrouped inventory for item-level review, and keep the channel aggregate explicitly unreconciled until direct YouTube Studio / Data API verification is available.
+
+### Candidate 1 — `73vCFQFnsBs`
+
+Fresh per-video read at `2026-12-26T15:08:52` UTC confirms:
+
+- Title: `銀河に紡ぐラブレター～ — Kasane Teto Cooking Performance | ELI LAB`
+- Public; published 21 February 2026.
+- Duration: 2:47.
+- Category: Music.
+- Views: 1,068.
+- Existing playlist membership: none.
+- Description explicitly frames this as a Kasane Teto character performance combining cooking, dancing and music. Credits identify Ilya Minin performing as Kasane Teto, camera by artbasil, and music by えぬぃ.
+
+The existing `Music / UTAU / Vocal Synth` playlist (`PLdqz7NYK4oF4`) contains 28 videos including Kasane Teto performances/covers, UTAU works and vocal-synth Shorts. Its taxonomy is therefore a defensible cross-index for this character performance, even though this upload is not an original UTAU song.
+
+**Exact proposed action — not executed:**
+- Operation: add one video to one existing playlist.
+- Video: `73vCFQFnsBs`
+- Playlist: `PLdqz7NYK4oF4` — `Music / UTAU / Vocal Synth`
+- Expected effect: one additional playlist placement; video metadata, title, description, tags, category, visibility, captions and thumbnail remain untouched.
+- No new playlist and no removals.
+
+This is an approval-gated proposal. Do not invoke the playlist-add action until the creator explicitly approves this exact video-to-playlist assignment.
