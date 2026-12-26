@@ -886,3 +886,17 @@ The year and short-video format are supported by the bilingual *Moving Image Wor
 ## The Postman description update — action accepted, read-back pending — 21 December 2026
 
 The creator approved `A short fashion study made at art school in 2022.` The description-only update action returned success after an immediate pre-write read confirmed the old repeated-title description and Public status. The immediate post-write connector read returned the same `data_fetched_at=2026-12-21T00:49:42Z` and old description; this is a stale cache snapshot, not independent verification. The action was not replayed. See [the execution log](changes/2026-12-21-postman-description-execution.md). A fresh read or direct Studio inspection is needed before marking the public state verified.
+
+
+## N19 — Archive discovery and audience navigation refresh — 26 December 2026
+
+A fresh Windsor.ai catalogue read and current playlistless review are recorded in [N19 — Archive Discovery & Navigation](2026-12-26-n19-archive-discovery-navigation.md).
+
+- Channel-level snapshot: 330 subscribers, 44,761 views and 116 public videos.
+- Video-level query returned 249 playlist rows / 118 unique Public IDs and 19 playlistless videos. **The 116 vs 118 count discrepancy is unresolved**; do not use either as a reconciled catalogue total until a video-only / Studio comparison is made.
+- The channel description was reviewed and deliberately retained; it already communicates the archive's multidisciplinary identity accurately.
+- Highest-priority playlistless follow-up: `73vCFQFnsBs` (Kasane Teto cooking performance, 1,068 lifetime views), followed by source / taxonomy review for Muscarine 421N, Creative Search for ELIAS ADAMS and The Postman. No YouTube writes were made.
+- The Postman (`iegoR8KeFcc`) description is now independently read-back verified. The fresh 26 December row exactly matches the approved text; this supersedes the 21 December pending-cache status. See [execution log](changes/2026-12-21-postman-description-execution.md).
+- N11, N12, N14, N15, N17.1, DVAR and Minin-Serval evidence gates remain open. N10 Batch 02 remains parked; vidIQ remains excluded.
+
+**Next execution:** reconcile the 116 / 118 catalogue discrepancy, then inspect current playlist memberships and source content for the five priority candidates. Prepare exact playlist proposals only where the existing taxonomy is a genuine fit; request approval before any YouTube write.
