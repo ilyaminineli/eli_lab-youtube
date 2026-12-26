@@ -29,3 +29,13 @@ Returned playlist-item ID: `UExheGJ0NFh4c2JkWS5GM0Q3M0MzMzY5NTJFNTdE`.
 The immediate post-write read still returned the cached null-membership row. The write action is confirmed successful, but persisted membership read-back is **pending**. Do not replay the write. Verify later with a genuinely refreshed connector read or direct YouTube Studio inspection.
 
 No title, description, tags, category, visibility, captions, thumbnail or other playlist membership was changed by this operation.
+
+
+## Later independent membership verification — 26 December 2026, 15:28:17 UTC
+
+A fresh public-catalogue query with no cache-age indicator returned this exact video-to-playlist membership. The earlier cached null-membership read-back is superseded. Do not repeat the write.
+
+- Read-back: playlist membership present.
+- Video ID: `OJjkh9s5bpw`
+- Playlist ID: `PLaxbt4XxsbdY` — ELIAS ADAMS Archive
+- `data_fetched_at`: `2026-12-26T15:28:17`
