@@ -922,3 +922,8 @@ Reviewed `25iX75ntROo` (Muscarine 421N Synthesizer Review & Unboxing): public, M
 ### N19 candidate 3 — exact playlist proposal awaiting approval
 
 `OJjkh9s5bpw` — `Creative Search for ELIAS ADAMS` — is a public 2017 process / archive announcement currently without playlist membership. Its period-specific description documents work on the ELIAS ADAMS solo project and OSM. The existing `ELIAS ADAMS Archive` playlist (`PLaxbt4XxsbdY`) is a direct provenance fit. Exact proposal: add only `OJjkh9s5bpw` to `PLaxbt4XxsbdY`; change no metadata and make no other playlist changes. **Not executed; explicit approval required.** Full rationale is in the N19 audit.
+
+
+### N19 execution checkpoint — 26 December 2026: ELIAS ADAMS Archive placement submitted
+
+The creator approved adding `OJjkh9s5bpw` (`Creative Search for ELIAS ADAMS`) to `PLaxbt4XxsbdY` (`ELIAS ADAMS Archive`). Immediate pre-write read confirmed no existing playlist membership. The playlist-add action returned success and playlist-item ID `UExheGJ0NFh4c2JkWS5GM0Q3M0MzMzY5NTJFNTdE`. The immediate post-write read remained a cached null-membership result, so persisted-state verification is pending. Do not repeat the write. No metadata or other playlist membership was changed. Full execution details are in `audits/changes/2026-12-26-n19-candidate-3-playlist-add-execution.md`.
