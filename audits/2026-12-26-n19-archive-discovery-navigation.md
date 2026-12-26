@@ -288,3 +288,20 @@ Muscarin spelling and instrument classification were cross-checked against [Musi
 No other playlist or metadata changes are included. Before each approved write, re-read the target field and merge the proposed append against the actual current tag set (no duplicates); read back after writing. If a current value has changed, stop and report the difference rather than overwriting it. The ten held records above are explicitly excluded.
 
 **Approval status:** awaiting one creator approval for this complete grouped batch. The creator may exclude individual items.
+
+
+## 15. Consolidated verification of prior playlist additions — 26 December 2026, 15:28 UTC
+
+A fresh public-video catalogue query returned 249 playlist-dimension rows representing 118 unique IDs and 12 unassigned IDs. The query was fetched at `2026-12-26T15:28:00` UTC with no cache-age indicator. A targeted query for the seven videos previously submitted returned exactly seven rows, each showing the expected target `playlist_id` and `playlist_title`, with `data_fetched_at=2026-12-26T15:28:17` UTC and no cache-age indicator.
+
+| Video ID | Verified playlist ID | Playlist |
+|---|---|---|
+| `73vCFQFnsBs` | `PLdqz7NYK4oF4` | Music / UTAU / Vocal Synth |
+| `OJjkh9s5bpw` | `PLaxbt4XxsbdY` | ELIAS ADAMS Archive |
+| `iegoR8KeFcc` | `PLLDIWztQf_Co` | Video Art / Experimental Film |
+| `3VlOyJrGz9I` | `PLLDIWztQf_Co` | Video Art / Experimental Film |
+| `w5zqAkpGa_c` | `PLLDIWztQf_Co` | Video Art / Experimental Film |
+| `4iDHaZ6RXg4` | `PLLDIWztQf_Co` | Video Art / Experimental Film |
+| `GdSdsJz1VAc` | `PLTqyN8Eyoqjs` | Sound Art / Experimental Audio |
+
+**Status:** all seven earlier accepted playlist additions now have independent fresh connector read-back confirmation. This supersedes the prior “read-back pending” notes in their individual execution logs. No repeated writes were issued.
