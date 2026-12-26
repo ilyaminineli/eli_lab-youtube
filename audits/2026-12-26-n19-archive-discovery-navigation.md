@@ -137,3 +137,19 @@ The video is currently unassigned. Existing playlist comparisons:
 **Exact recommendation:** make no playlist change to `25iX75ntROo` at this time. Keep it unassigned rather than stretching an existing playlist's meaning or creating a new gear-review playlist for a single upload. Do not alter its description or add a playlist link without a separate proposal. Candidate 2 review is complete; no YouTube write was made.
 
 Candidate 3 remains `OJjkh9s5bpw` — Creative Search for ELIAS ADAMS — for the next separate review.
+
+
+## 9. Candidate 3 review and exact proposal — 26 December 2026
+
+Fresh per-video read identifies `OJjkh9s5bpw` as a public Music-category upload published 24 July 2017, duration 4:16, 149 views. Its title is `Creative Search for ELIAS ADAMS`. The description is a period-specific first-person channel update explaining the creator's absence while preparing another album for the solo project ELIAS ADAMS, and promising future behind-the-scenes videos about ELIAS ADAMS and OSM. Preserve this wording as historical context; it should not be rewritten as a current announcement.
+
+The video is currently unassigned. The existing `ELIAS ADAMS Archive` playlist (`PLaxbt4XxsbdY`) contains 21 records, including ELIAS ADAMS releases, audiovisual works and other historical project materials from the same broad period. This is a direct identity / provenance match. `Selected Works` is a curated cross-project collection and is a weaker fit for a process-oriented announcement; `geztålt` is a distinct project and should not be used.
+
+**Exact proposed action — not executed:**
+- Operation: add one video to one existing playlist.
+- Video: `OJjkh9s5bpw` — `Creative Search for ELIAS ADAMS`
+- Playlist: `PLaxbt4XxsbdY` — `ELIAS ADAMS Archive`
+- Expected effect: one additional archival playlist placement; title, description, tags, category, visibility, captions and thumbnail remain untouched.
+- No new playlist and no removals.
+
+This is a separate approval-gated proposal. Do not invoke the playlist-add action until the creator explicitly approves this exact assignment.
