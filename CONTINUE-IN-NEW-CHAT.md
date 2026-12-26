@@ -345,3 +345,10 @@ Awaiting approval for this exact set: `iegoR8KeFcc` → `PLLDIWztQf_Co` (The Pos
 ### N19 latest — playlist batch B action results
 
 The creator approved all five additions as one batch. Each candidate was checked immediately before writing and was unassigned. All five playlist-add calls returned success; immediate connector read-backs did not show the memberships, so persisted-state verification is pending. Do not replay any of the five operations. Full record, including returned playlist-item IDs: `audits/changes/2026-12-26-n19-playlist-batch-b-execution.md`. No metadata or unrelated playlist changes were made.
+
+
+### N19 latest — seven playlist additions verified; Batch C awaiting approval
+
+Fresh no-cache-age connector read at `2026-12-26T15:28:17` confirmed all seven previously accepted playlist additions. Earlier read-back-pending states are superseded; do not repeat writes. The current public inventory is 118 unique IDs / 12 unassigned; the 116 channel aggregate disagreement remains unresolved.
+
+Batch C is proposed, not executed: add `B610CDVHkJY` to `PLOhCOszzwHGo` and append `caracal`, `CGI music video` to its existing tags; append `Muscarin`, `Muscarin synthesizer`, `kNoB Technology`, `drone synthesizer`, `noise synthesizer` to `25iX75ntROo` while leaving it unassigned. Preserve all existing tags. Ten other unassigned items remain held for content / provenance review. See `audits/changes/2026-12-26-n19-remaining-unassigned-keyword-review.md`. User prefers grouped approvals. Do not execute Batch C until explicit approval.
