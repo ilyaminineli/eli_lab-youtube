@@ -168,3 +168,21 @@ The playlist-add action returned success:
 The immediate post-write membership read still returned the cached null-membership row. As with Candidate 1, the action is confirmed accepted by the YouTube write endpoint, but independent persisted-state read-back remains pending. Do not repeat the add action. Recheck through a genuinely refreshed connector read or YouTube Studio.
 
 No title, description, tags, category, visibility, captions, thumbnail or other playlist membership was changed. This approval applies only to this one placement.
+
+
+## 11. Candidate 4 review — The Postman — 26 December 2026
+
+Fresh per-video read confirms `iegoR8KeFcc` is public, published 15 February 2022, 1:24 long, in Film & Animation, with 129 lifetime views. Current description is the independently verified factual line: `A short fashion study made at art school in 2022.` Tags include `videoart`, `costume`, `fashion`, `postman`, `почтальон`, and the historical `elias adams` term. Current playlist membership is empty.
+
+Playlist fit review:
+
+- `Video Art / Experimental Film` (`PLLDIWztQf_Co`) is the best fit: its scope already includes experimental shorts, fashion-adjacent / conceptual audiovisual works, collage, video art and short films. The Postman's short fashion-study framing and Film & Animation category align with this index.
+- `Performance / Installation` (`PLZz8HOB0uCSA`) is not a fit based on available evidence: its current items document live performances, installations and performed rituals, while this upload is described as a fashion study.
+- `Selected Works` (`PLf3gFiyCMHeA`) is curated and narrower; no evidence supports elevating this particular study into that collection.
+- `ELIAS ADAMS Archive` (`PLaxbt4XxsbdY`) is not proposed: the `elias adams` tag alone does not establish the work's project / alias provenance strongly enough for an archive placement.
+
+**Exact proposed action — not executed:** add `iegoR8KeFcc` — `The Postman (Почтальон)` to `PLLDIWztQf_Co` — `Video Art / Experimental Film`. This is one additional playlist placement only; no title, description, tags, category, visibility, captions, thumbnail, or other membership changes.
+
+## 12. Approval batching protocol
+
+For the remaining N19 review queue, consolidate ready decisions into small, clearly itemised approval batches rather than asking for approval after every individual review. Each item must state exact video ID, exact playlist ID/name or exact metadata field and full replacement value, scope of side effects, and confidence / unresolved dependencies. Execute only explicitly approved items, re-read each target immediately before its own write, then verify each independently. Held / low-confidence items remain outside the batch. A batch approval never authorizes unlisted changes.
