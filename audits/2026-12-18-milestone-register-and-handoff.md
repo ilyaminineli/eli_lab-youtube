@@ -912,3 +912,8 @@ The 15:08 UTC ungrouped public-video query returned 118 rows / 118 unique IDs / 
 ### N19 execution checkpoint — 26 December 2026: first playlist placement submitted
 
 The creator approved the exact addition of `73vCFQFnsBs` (Kasane Teto Cooking Performance) to `PLdqz7NYK4oF4` (Music / UTAU / Vocal Synth). The pre-write read confirmed no existing playlist membership. The YouTube playlist-add action returned success and playlist-item ID `UExkcXo3TllLNG9GNC5F...` (full ID in the N19 execution log). The immediate connector read-back was cached and still showed no membership; a forced refresh was unavailable on the connected plan. Mark the action accepted by YouTube but persisted-state verification pending. Do not replay it. Next, review `25iX75ntROo` as a separate candidate; this approval does not authorize another write. The 116 vs 118 inventory discrepancy remains open.
+
+
+### N19 candidate 2 review — 26 December 2026
+
+Reviewed `25iX75ntROo` (Muscarine 421N Synthesizer Review & Unboxing): public, Music category, 11:40, 287 views, currently unassigned. Compared Sound Art / Experimental Audio, Sketches / Experiments, Music / UTAU / Vocal Synth, and Video Art / Experimental Film. None provides a clear gear-review / instrument-demo lane; the nearest sound-art playlist is primarily finished sound and music works. Exact recommendation: leave the video unassigned; do not force-fit it or create a new playlist for one item. No YouTube write made. Next review candidate: `OJjkh9s5bpw` (Creative Search for ELIAS ADAMS). Full rationale is in the N19 audit.
