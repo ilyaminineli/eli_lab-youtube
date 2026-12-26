@@ -315,3 +315,8 @@ Start with [N19 audit](audits/2026-12-26-n19-archive-discovery-navigation.md) an
 ### N19 latest execution — 26 December 2026
 
 The creator approved and the playlist-add action returned success for `73vCFQFnsBs` → `PLdqz7NYK4oF4` (Music / UTAU / Vocal Synth). Pre-write read confirmed no membership. The returned playlist-item ID is `UExkcXo3TllLNG9FNC5FMDhGQ0Q2RkFCQTc1`; use the full ID in the N19 audit. Immediate read-back remained cached at the pre-write state, and force-refresh is not available on the connected plan. Do not repeat the write; persisted membership verification remains pending. Continue with the next candidate, `25iX75ntROo`, as a review-only task and obtain separate approval before any write. Inventory discrepancy 116 vs 118 remains unresolved.
+
+
+### N19 candidate 2 review — 26 December 2026
+
+`25iX75ntROo` (Muscarine 421N Synthesizer Review & Unboxing) reviewed; exact recommendation is to leave it unassigned. Existing playlists do not have a clear gear-review / instrument-demo lane, and creating one for a single upload is not justified. No YouTube write made. Next candidate for separate review: `OJjkh9s5bpw` (Creative Search for ELIAS ADAMS). See N19 audit.
