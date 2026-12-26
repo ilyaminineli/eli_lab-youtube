@@ -341,3 +341,13 @@ Last-30-day channel Search terms returned: `指切りげんまん` (10), `fukkir
 
 
 Archive media-manifest check: `eli_lab-archive/data/media.json` contains no staged-media entries for these ten source-only records; none has a canonical media folder in that manifest. This confirms the current source-media inspection blocker is not merely a missing web preview; the archive manifest itself does not register local media for these records.
+
+
+
+### N19 creator-confirmed provenance correction — 26 December 2026
+
+The creator clarified the actual content and intent of the held videos. This supersedes earlier speculation in the first provenance pass. In particular, **Khlopko's Uprising is humorous physical comedy and intentional wordplay around хлопок (a clap); its historical description is comic misdirection. The earlier historical-correction proposal is withdrawn.** Other confirmed identities: When Fulfilled Wishes Disappoint Us is an abstract CGI meme with the phrase spoken in-video; Doshirak Thief 2 is a remake/iteration of Part 1 (`WAwkahwQRYg`, currently unlisted); Magnetic Demon is an MV for the creator's discontinued side project; tensh1 is an ELI track demo featuring Muscarin; EYES SEQUE is filtered recorded-eye imagery with strange sound; Mushrooms is an homage to Kraina Grzybów / `Niesamowita Szkoła Pana Magnesa`. ASMR Nuggets is unpublished and no longer wanted in the public collection; no privacy/deletion action was taken. The meaning of the creator's note that CAKELINK! “doesn't even appear in videos” remains unclear.
+
+The archive source data now records creator-confirmed context and the Doshirak Part 2 → Part 1 relation in `eli_lab-archive/data/video_context.json`, `data/video_relations.json` and `data/video_candidates.json`. No canonical work dossier was invented. Detailed correction and proposed metadata copy are in `audits/changes/2026-12-26-n19-held-video-provenance-and-mass-seo-review.md`.
+
+**Pending decision:** whether ASMR Nuggets should become private or unlisted. Do not delete it or change visibility until the creator confirms. No YouTube metadata or privacy writes have been made.
