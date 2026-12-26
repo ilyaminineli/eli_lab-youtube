@@ -127,3 +127,49 @@ Until source media is available, the ten remain held. Priority order for playbac
 ## Execution status
 
 No YouTube metadata or playlist writes were made during this review. The only changes from this pass are documentation updates in the ELI LAB YouTube repository on `main`.
+
+
+## Creator-informed description drafts — not published
+
+These are intentionally restrained. They add accurate context without overwriting the work's voice or historical quirks.
+
+### When Fulfilled Wishes Disappoint Us — `NpxvC5esJHI`
+
+> An abstract CGI meme built around the phrase “When Fulfilled Wishes Disappoint Us,” spoken in the video.
+
+### The Doshirak Thief 2 — `zLqJ2I8nlPg`
+
+> The Doshirak Thief 2 — a remake / new iteration of the original short Доширачный вор (2019). The second entry in ELI's absurd Doshirak Thief video series.
+>
+> Part 1: https://youtu.be/WAwkahwQRYg
+
+### Magnetic Demon — `lq6aIPjuTcw`
+
+> Music video for Magnetic Demon, a now-discontinued side musical project by ELI.
+>
+> Track: cclhxn1.
+
+### tensh1 — `-0PSfYzfCto`
+
+> A short demo fragment from an ELI track featuring the Muscarin synthesizer.
+
+### EYES SEQUE — `3oamvbU_wmE`
+
+> An experimental audiovisual sequence built from recorded eye footage, processed through different filters and paired with strange, experimental sound.
+
+### How to Prepare Mushrooms — `RRhBiiKcAIE`
+
+> An audiovisual homage to Kraina Grzybów, using the original Polish series title Niesamowita Szkoła Pana Magnesa — Jak przygotować grzyby.
+
+### Khlopko's Uprising — `yb2z2YfJYy8`
+
+**No description rewrite proposed.** The current long historical description is part of the creator-confirmed joke and should remain intact.
+
+### ASMR Nuggets — `kzXCImPNeTk`
+
+**No SEO copy proposed.** This unpublished work is to be excluded from the public collection. Privacy action is pending creator choice; no delete/private/unlisted action has been executed.
+
+### CAKELINK! — `zmMRJ03uvOI`
+
+**No proposal.** The creator's note that it “doesn't even appear in videos” is ambiguous against the connector's public, zero-duration row. Resolve what this record represents before touching it.
+
