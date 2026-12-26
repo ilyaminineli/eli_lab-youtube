@@ -335,3 +335,8 @@ Approved exact placement `OJjkh9s5bpw` → `PLaxbt4XxsbdY` (Creative Search for 
 ### N19 candidate 4 — The Postman proposal
 
 Exact proposal awaiting approval: add `iegoR8KeFcc` (`The Postman (Почтальон)`) to `PLLDIWztQf_Co` (`Video Art / Experimental Film`). Its verified description calls it a short fashion study made at art school in 2022; playlist taxonomy supports the film / video-art index. No ELIAS ADAMS Archive placement is proposed from a tag alone; no other metadata edits. No write made. For further N19 items, group several exact ready proposals into approval batches rather than asking one by one; pre-read and verify each approved write separately. See N19 audit.
+
+
+### N19 next approval batch — five playlist additions
+
+Awaiting approval for this exact set: `iegoR8KeFcc` → `PLLDIWztQf_Co` (The Postman → Video Art / Experimental Film); `3VlOyJrGz9I` → `PLLDIWztQf_Co` (Afterparty); `w5zqAkpGa_c` → `PLLDIWztQf_Co` (Found Tape); `4iDHaZ6RXg4` → `PLLDIWztQf_Co` (1 — Experimental Video Study); `GdSdsJz1VAc` → `PLTqyN8Eyoqjs` (Micen — Breakfast → Sound Art / Experimental Audio). No metadata changes or other side effects. Execute only after explicit batch approval; before/after read each item individually. User prefers grouped approvals rather than per-item asks. Khlopko's Uprising and When Fulfilled Wishes Disappoint Us remain held. Full proposal: N19 audit Section 13.
