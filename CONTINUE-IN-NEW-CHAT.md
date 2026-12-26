@@ -332,9 +332,9 @@ Exact proposal: add `OJjkh9s5bpw` (`Creative Search for ELIAS ADAMS`) to `PLaxbt
 Approved exact placement `OJjkh9s5bpw` → `PLaxbt4XxsbdY` (Creative Search for ELIAS ADAMS → ELIAS ADAMS Archive) was executed successfully by the playlist-add action. Returned item ID: `UExheGJ0NFh4c2JkWS5GM0Q3M0MzMzY5NTJFNTdE`. Pre-write read confirmed no membership; immediate post-write read remained cached at null, so independent persisted-state verification is pending. Do not repeat the write. Full log: `audits/changes/2026-12-26-n19-candidate-3-playlist-add-execution.md`.
 
 
-### N19 candidate 4 — The Postman proposal
+### N19 candidate 4 — The Postman playlist placement
 
-Exact proposal awaiting approval: add `iegoR8KeFcc` (`The Postman (Почтальон)`) to `PLLDIWztQf_Co` (`Video Art / Experimental Film`). Its verified description calls it a short fashion study made at art school in 2022; playlist taxonomy supports the film / video-art index. No ELIAS ADAMS Archive placement is proposed from a tag alone; no other metadata edits. No write made. For further N19 items, group several exact ready proposals into approval batches rather than asking one by one; pre-read and verify each approved write separately. See N19 audit.
+Approved and executed as part of playlist batch B. A fresh no-cache-age membership read confirms `iegoR8KeFcc` is in `PLLDIWztQf_Co` (`Video Art / Experimental Film`). No other metadata or playlist changes were made. See `audits/changes/2026-12-26-n19-playlist-batch-b-execution.md` and the consolidated membership verification in the N19 audit.
 
 
 ### N19 next approval batch — five playlist additions
@@ -347,11 +347,9 @@ Awaiting approval for this exact set: `iegoR8KeFcc` → `PLLDIWztQf_Co` (The Pos
 The creator approved all five additions as one batch. Each candidate was checked immediately before writing and was unassigned. All five playlist-add calls returned success; immediate connector read-backs did not show the memberships, so persisted-state verification is pending. Do not replay any of the five operations. Full record, including returned playlist-item IDs: `audits/changes/2026-12-26-n19-playlist-batch-b-execution.md`. No metadata or unrelated playlist changes were made.
 
 
-### N19 latest — seven playlist additions verified; Batch C awaiting approval
+### N19 historical checkpoint — seven prior playlist additions verified; Batch C proposal
 
-Fresh no-cache-age connector read at `2026-12-26T15:28:17` confirmed all seven previously accepted playlist additions. Earlier read-back-pending states are superseded; do not repeat writes. The current public inventory is 118 unique IDs / 12 unassigned; the 116 channel aggregate disagreement remains unresolved.
-
-Batch C is proposed, not executed: add `B610CDVHkJY` to `PLOhCOszzwHGo` and append `caracal`, `CGI music video` to its existing tags; append `Muscarin`, `Muscarin synthesizer`, `kNoB Technology`, `drone synthesizer`, `noise synthesizer` to `25iX75ntROo` while leaving it unassigned. Preserve all existing tags. Ten other unassigned items remain held for content / provenance review. See `audits/changes/2026-12-26-n19-remaining-unassigned-keyword-review.md`. User prefers grouped approvals. Do not execute Batch C until explicit approval.
+Fresh no-cache-age connector read at `2026-12-26T15:28:17` confirmed all seven prior playlist additions. The Batch C proposal recorded here was subsequently approved and submitted; see the later execution checkpoint below. The current public inventory was 118 unique IDs / 12 unassigned, with the 116 channel aggregate discrepancy still unresolved at that time.
 
 
 ### N19 latest — Batch C submitted
