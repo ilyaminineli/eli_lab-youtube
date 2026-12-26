@@ -45,3 +45,16 @@ The immediate read-backs did not show the new memberships. Four reads reported c
 ## Scope boundary
 
 No video title, description, tags, category, visibility, captions, thumbnail, or unrelated playlist membership was changed. No playlists were created or removed. This batch does not authorize any additional YouTube writes.
+
+
+## Later independent membership verification — 26 December 2026, 15:28:17 UTC
+
+A fresh public-catalogue query returned one row for each of the five videos and showed each exact target playlist membership. The query returned no cache-age indicator. This supersedes the earlier cached post-write reads. Do not repeat any of the five writes.
+
+| Video ID | Confirmed playlist | Read-back timestamp |
+|---|---|---|
+| `iegoR8KeFcc` | `PLLDIWztQf_Co` — Video Art / Experimental Film | `2026-12-26T15:28:17` |
+| `3VlOyJrGz9I` | `PLLDIWztQf_Co` — Video Art / Experimental Film | `2026-12-26T15:28:17` |
+| `w5zqAkpGa_c` | `PLLDIWztQf_Co` — Video Art / Experimental Film | `2026-12-26T15:28:17` |
+| `4iDHaZ6RXg4` | `PLLDIWztQf_Co` — Video Art / Experimental Film | `2026-12-26T15:28:17` |
+| `GdSdsJz1VAc` | `PLTqyN8Eyoqjs` — Sound Art / Experimental Audio | `2026-12-26T15:28:17` |
