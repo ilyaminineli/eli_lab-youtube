@@ -900,3 +900,10 @@ A fresh Windsor.ai catalogue read and current playlistless review are recorded i
 - N11, N12, N14, N15, N17.1, DVAR and Minin-Serval evidence gates remain open. N10 Batch 02 remains parked; vidIQ remains excluded.
 
 **Next execution:** reconcile the 116 / 118 catalogue discrepancy, then inspect current playlist memberships and source content for the five priority candidates. Prepare exact playlist proposals only where the existing taxonomy is a genuine fit; request approval before any YouTube write.
+
+
+## N19 follow-up — inventory reconciliation and candidate 1 — 26 December 2026
+
+The 15:08 UTC ungrouped public-video query returned 118 rows / 118 unique IDs / zero duplicates; the independent channel-only query returned 116. The two-record mismatch is therefore not playlist duplication or stale-cache reuse. It remains a connector source-level disagreement; direct Studio / Data API verification is needed before declaring the aggregate reconciled. Full details and the first candidate proposal are in [N19 audit](2026-12-26-n19-archive-discovery-navigation.md).
+
+**Candidate 1 exact proposal (not executed):** add `73vCFQFnsBs` — `銀河に紡ぐラブレター～ — Kasane Teto Cooking Performance | ELI LAB` — to existing playlist `PLdqz7NYK4oF4` — `Music / UTAU / Vocal Synth`. The upload is public, 2:47, Music category, currently unassigned, and its Teto character-performance framing fits the playlist's existing vocal-synth scope. This is a single playlist-add operation only; no metadata fields change. Wait for explicit approval of this exact assignment before calling the write action.
