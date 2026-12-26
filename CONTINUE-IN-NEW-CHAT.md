@@ -320,3 +320,8 @@ The creator approved and the playlist-add action returned success for `73vCFQFns
 ### N19 candidate 2 review — 26 December 2026
 
 `25iX75ntROo` (Muscarine 421N Synthesizer Review & Unboxing) reviewed; exact recommendation is to leave it unassigned. Existing playlists do not have a clear gear-review / instrument-demo lane, and creating one for a single upload is not justified. No YouTube write made. Next candidate for separate review: `OJjkh9s5bpw` (Creative Search for ELIAS ADAMS). See N19 audit.
+
+
+### N19 candidate 3 proposal — awaiting explicit approval
+
+Exact proposal: add `OJjkh9s5bpw` (`Creative Search for ELIAS ADAMS`) to `PLaxbt4XxsbdY` (`ELIAS ADAMS Archive`). The video's 2017 first-person description is a historical project update about preparing an ELIAS ADAMS album and OSM material; the archive playlist is a direct identity / provenance fit. No write has been made. Do not execute until the creator approves this exact assignment. See N19 audit.
