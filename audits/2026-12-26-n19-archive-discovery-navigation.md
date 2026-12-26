@@ -121,3 +121,19 @@ The playlist-add action returned success and supplied playlist-item ID `UExkcXo3
 The count discrepancy (116 channel aggregate vs 118 unique public IDs) remains open and is unrelated to this one playlist action.
 
 **Next candidate:** review `25iX75ntROo` — Muscarine 421N Synthesizer Review & Unboxing — as a separate decision. No second playlist action is authorized by this approval.
+
+
+## 8. Candidate 2 review — Muscarine 421N — 26 December 2026
+
+Fresh per-video read identifies `25iX75ntROo` as a public Music-category upload published 21 April 2018, duration 11:40, 287 views. Its description thanks Danya Chronic / KNOB TECH for the instrument, links to the track made on the Muscarine 421N (`Idiopathic with Age-Dependent Debut`), and preserves the artist/group references. It is a synthesizer review / unboxing with a concrete sound-work connection.
+
+The video is currently unassigned. Existing playlist comparisons:
+
+- `Sound Art / Experimental Audio` (`PLTqyN8Eyoqjs`): 8 items, chiefly finished sound / music works and one live performance. The synthesizer connection is relevant, but the playlist does not currently establish a gear-review or instrument-demo lane.
+- `Sketches / Experiments` (`PLbbmYzBQYasE`): 15 items, mostly experimental works, UTAU pieces and short-form experiments; no clear hardware-review precedent.
+- `Music / UTAU / Vocal Synth` (`PLdqz7NYK4oF4`): the contents are primarily vocal-synth and UTAU releases / performances, so it is not a fit for this instrumental hardware review.
+- `Video Art / Experimental Film` (`PLLDIWztQf_Co`): a broad audiovisual works index, but this upload's primary value is the instrument review and the linked track, not an experimental film.
+
+**Exact recommendation:** make no playlist change to `25iX75ntROo` at this time. Keep it unassigned rather than stretching an existing playlist's meaning or creating a new gear-review playlist for a single upload. Do not alter its description or add a playlist link without a separate proposal. Candidate 2 review is complete; no YouTube write was made.
+
+Candidate 3 remains `OJjkh9s5bpw` — Creative Search for ELIAS ADAMS — for the next separate review.
