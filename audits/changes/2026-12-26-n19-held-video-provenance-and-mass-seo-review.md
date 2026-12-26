@@ -173,3 +173,8 @@ These are intentionally restrained. They add accurate context without overwritin
 
 **No proposal.** The creator's note that it “doesn't even appear in videos” is ambiguous against the connector's public, zero-duration row. Resolve what this record represents before touching it.
 
+
+
+## Execution correction — 26 December 2026
+
+This addendum supersedes the earlier execution-status and pending-action statements above. Creator-approved YouTube writes are now complete and independently read-back verified: ASMR Nuggets (`kzXCImPNeTk`) is **unlisted**; descriptions were updated for `NpxvC5esJHI`, `zLqJ2I8nlPg`, `lq6aIPjuTcw`, `-0PSfYzfCto`, `3oamvbU_wmE` and `RRhBiiKcAIE`. Exact payloads and read-back are in [the execution log](2026-12-26-n19-held-video-approved-metadata-execution.md). Khlopko's joke description was preserved. CAKELINK! remains a public zero-duration / zero-view record and requires creator clarification; no changes were made to it. The catalogue-wide SEO counts above are a 26 December baseline, not a newly refreshed post-write scan.
