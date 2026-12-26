@@ -66,4 +66,9 @@ These sources do not establish the exact `421N` sub-variant. Preserve the creato
 
 ## Execution constraints
 
-Batch C is approval-gated. Re-read the video record and full tag list immediately before each update. The tag update action replaces the complete tag list, so construct it by preserving every current tag and appending only missing approved terms. Do not remove or reorder existing tags. If any live field differs from the reviewed value, stop and surface the difference. Verify all writes afterward. No writes have been made for Batch C.
+Batch C was approved and submitted. The playlist addition for `B610CDVHkJY` → `PLOhCOszzwHGo` is independently verified. The two tag-update actions returned success but fresh read-back still returned the pre-update lists; persisted tag status remains pending. Do not repeat either tag write. Full details: `audits/changes/2026-12-26-n19-batch-c-execution.md`.
+
+
+## Batch C execution status
+
+Approved and submitted. Trurly Fierndship playlist membership verified; Trurly Fierndship and Muscarine 421N tag updates accepted by the write endpoint but not yet reflected in fresh read-back. Do not repeat the tag updates. See `audits/changes/2026-12-26-n19-batch-c-execution.md`.
