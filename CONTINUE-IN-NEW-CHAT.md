@@ -330,3 +330,8 @@ Exact proposal: add `OJjkh9s5bpw` (`Creative Search for ELIAS ADAMS`) to `PLaxbt
 ### N19 latest — Candidate 3 playlist action submitted
 
 Approved exact placement `OJjkh9s5bpw` → `PLaxbt4XxsbdY` (Creative Search for ELIAS ADAMS → ELIAS ADAMS Archive) was executed successfully by the playlist-add action. Returned item ID: `UExheGJ0NFh4c2JkWS5GM0Q3M0MzMzY5NTJFNTdE`. Pre-write read confirmed no membership; immediate post-write read remained cached at null, so independent persisted-state verification is pending. Do not repeat the write. Full log: `audits/changes/2026-12-26-n19-candidate-3-playlist-add-execution.md`.
+
+
+### N19 candidate 4 — The Postman proposal
+
+Exact proposal awaiting approval: add `iegoR8KeFcc` (`The Postman (Почтальон)`) to `PLLDIWztQf_Co` (`Video Art / Experimental Film`). Its verified description calls it a short fashion study made at art school in 2022; playlist taxonomy supports the film / video-art index. No ELIAS ADAMS Archive placement is proposed from a tag alone; no other metadata edits. No write made. For further N19 items, group several exact ready proposals into approval batches rather than asking one by one; pre-read and verify each approved write separately. See N19 audit.
