@@ -310,3 +310,31 @@ A fresh public-video catalogue query returned 249 playlist-dimension rows repres
 ## 16. Batch C execution — 26 December 2026
 
 The creator approved all three actions in one batch. The Trurly Fierndship playlist addition returned success and was subsequently confirmed in a no-cache-age read at `2026-12-26T15:35:19` (`B610CDVHkJY` → `PLOhCOszzwHGo`). Both tag updates also returned success, but a subsequent no-cache-age query at the same timestamp still returned the pre-update tag lists for both `B610CDVHkJY` and `25iX75ntROo`. Record these tag writes as accepted by the write endpoint but persisted-state verification pending. Do not replay either update. Muscarine 421N remains unassigned as approved. No other fields were changed. Full submitted payloads and read-back results: [Batch C execution log](changes/2026-12-26-n19-batch-c-execution.md).
+
+
+## 17. Held-video provenance and catalogue-wide SEO fit review — 26 December 2026
+
+Completed a metadata/provenance pass over the ten held records and a catalogue-wide public metadata scan. The detailed record is [Held-video provenance and mass SEO fit review](changes/2026-12-26-n19-held-video-provenance-and-mass-seo-review.md).
+
+### Source / provenance result
+
+All ten held videos remain unassigned and have `canonicalWorkId: null` in the archive's source-level relations. Six have provisional candidate slugs only; none is a canonical join. Archive sources inspected: `research/audit/video-unclassified.md`, `data/video_context.json`, `data/video_candidates.json`, `data/video_relations.json`, and `VIDEO_CATALOG_MAP.md`.
+
+Actual visual/audio inspection is still blocked: YouTube watch and embed pages were inaccessible to the web reader, and all ten current connector records report no caption track. This was not represented as a completed media review. No YouTube writes were made.
+
+### Material findings
+
+- **Khlopko's Uprising:** source research found a factual issue in the live historical description. I. I. Smirnov (1951) says the leader's identity is unknown and that identifying him as “Khlopko Kosolap” is an unsupported Karamzin hypothesis. R. G. Skrynnikov (1985) documents competing interpretations of the movement's character and scale. Review the wording before any SEO rewrite. Sources: https://djvu.online/file/d0UFCBycTMwRm and https://djvu.online/file/kVRGylYr8Q5uO.
+- **How to Prepare Mushrooms:** archive context identifies `Niesamowita Szkoła Pana Magnesa`, Polish language, `Kraina Grzybów`, parody and psychedelic terms. Avoid optimizing it as an ordinary cooking tutorial.
+- **Doshirak Thief 2:** live description is product-history copy rather than a synopsis; tags mix food, horror, DVAR and unrelated terms. Inspect before replacing or pruning.
+- **Magnetic Demon — cclhxn1:** no source currently establishes the track's genre, artist identity or what `cclhxn1` denotes.
+- **DVAR Was Drawn for the First Time:** strongest held-video view count (685); existing drawing/DVAR tags are coherent, but the description is legacy boilerplate and the footage must be checked before writing a synopsis.
+- **CAKELINK!** and **ASMR Nuggets** report public status but zero duration and zero views. Treat as availability/media-integrity checks, not SEO edits.
+
+### Catalogue-wide SEO snapshot
+
+Fresh public metadata query: 249 playlist-dimension rows / 118 unique public IDs. Blank descriptions: 0; blank tag lists: 0; four descriptions contain legacy contact/support boilerplate; two records report zero duration; 87 have no caption track; 13 titles exceed 70 characters; 14 descriptions are shorter than 80 characters. The exact-case `Cakelink` tag occurs on 23 videos and is preserved as historical metadata; no global tag pruning is proposed.
+
+Last-30-day channel Search terms returned: `指切りげんまん` (10), `fukkireta karaoke` (4), `ゆびきりげんまん` (4), `chis-a` (2), `who is vova` (2), `yubikiri genman` (2), `kagome kagome` (1), `ko ki ki` (1). In the held set, only DVAR returned a per-video Search row (5 views); missing rows for the other nine are not treated as zero. The connected analytics trial refused requests older than 30 days, and the connector exposes no thumbnail impressions / CTR fields.
+
+**Next gate:** actual source-media inspection. Keep all ten held until image/audio evidence supports content descriptions, category decisions, playlist placement or canonical work joins. No public metadata or playlist changes were made.
