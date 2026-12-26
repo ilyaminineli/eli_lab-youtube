@@ -15,7 +15,7 @@
 
 ## Source archive findings
 
-The archive source register classifies YouTube as `verified-incomplete`, and the 126-row CSV / derived context layer is a source-level record, not the canonical artwork manifest. The archive's `research/audit/video-unclassified.md` explicitly keeps these records source-only until project identity is established. In `data/video_relations.json`, all ten records have `canonicalWorkId: null`; six have only provisional `match` / `candidateWorkId` slugs. Those slugs are not canonical joins.
+The archive source register classifies YouTube as `verified-incomplete`, and the 126-row CSV / derived context layer is a source-level record, not the canonical artwork manifest. The archive's `research/audit/video-unclassified.md` explicitly keeps these records source-only until project identity is established. In `data/video_relations.json`, all ten records have `canonicalWorkId: null`; six have only provisional `match` / `candidateWorkId` slugs. Those slugs are not canonical joins. The archive's `data/media.json` has no staged-media entries for these ten source-only records; none has a canonical media folder in that manifest.
 
 References:
 - [Archive source-only audit](https://github.com/ilyaminineli/eli_lab-archive/blob/main/research/audit/video-unclassified.md)
