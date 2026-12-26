@@ -153,3 +153,18 @@ The video is currently unassigned. The existing `ELIAS ADAMS Archive` playlist (
 - No new playlist and no removals.
 
 This is a separate approval-gated proposal. Do not invoke the playlist-add action until the creator explicitly approves this exact assignment.
+
+
+## 10. Candidate 3 execution — 26 December 2026
+
+The creator explicitly approved the exact proposal in Section 9. Immediately before the write, a per-video read confirmed `OJjkh9s5bpw` was public and had no playlist membership (`playlist_id=null`, `playlist_title=null`).
+
+The playlist-add action returned success:
+
+- Video: `OJjkh9s5bpw` — `Creative Search for ELIAS ADAMS`
+- Playlist: `PLaxbt4XxsbdY` — `ELIAS ADAMS Archive`
+- Returned playlist-item ID: `UExheGJ0NFh4c2JkWS5GM0Q3M0MzMzY5NTJFNTdE`
+
+The immediate post-write membership read still returned the cached null-membership row. As with Candidate 1, the action is confirmed accepted by the YouTube write endpoint, but independent persisted-state read-back remains pending. Do not repeat the add action. Recheck through a genuinely refreshed connector read or YouTube Studio.
+
+No title, description, tags, category, visibility, captions, thumbnail or other playlist membership was changed. This approval applies only to this one placement.
