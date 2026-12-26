@@ -96,7 +96,7 @@ Fresh per-video read at `2026-12-26T15:08:52` UTC confirms:
 
 The existing `Music / UTAU / Vocal Synth` playlist (`PLdqz7NYK4oF4`) contains 28 videos including Kasane Teto performances/covers, UTAU works and vocal-synth Shorts. Its taxonomy is therefore a defensible cross-index for this character performance, even though this upload is not an original UTAU song.
 
-**Exact proposed action — not executed:**
+**Action status:** approved and submitted successfully; persisted-state read-back pending (see Section 7).
 - Operation: add one video to one existing playlist.
 - Video: `73vCFQFnsBs`
 - Playlist: `PLdqz7NYK4oF4` — `Music / UTAU / Vocal Synth`
@@ -145,7 +145,7 @@ Fresh per-video read identifies `OJjkh9s5bpw` as a public Music-category upload 
 
 The video is currently unassigned. The existing `ELIAS ADAMS Archive` playlist (`PLaxbt4XxsbdY`) contains 21 records, including ELIAS ADAMS releases, audiovisual works and other historical project materials from the same broad period. This is a direct identity / provenance match. `Selected Works` is a curated cross-project collection and is a weaker fit for a process-oriented announcement; `geztålt` is a distinct project and should not be used.
 
-**Exact proposed action — not executed:**
+**Action status:** approved and submitted successfully; persisted-state read-back pending (see Section 10).
 - Operation: add one video to one existing playlist.
 - Video: `OJjkh9s5bpw` — `Creative Search for ELIAS ADAMS`
 - Playlist: `PLaxbt4XxsbdY` — `ELIAS ADAMS Archive`
@@ -181,7 +181,7 @@ Playlist fit review:
 - `Selected Works` (`PLf3gFiyCMHeA`) is curated and narrower; no evidence supports elevating this particular study into that collection.
 - `ELIAS ADAMS Archive` (`PLaxbt4XxsbdY`) is not proposed: the `elias adams` tag alone does not establish the work's project / alias provenance strongly enough for an archive placement.
 
-**Exact proposed action — not executed:** add `iegoR8KeFcc` — `The Postman (Почтальон)` to `PLLDIWztQf_Co` — `Video Art / Experimental Film`. This is one additional playlist placement only; no title, description, tags, category, visibility, captions, thumbnail, or other membership changes.
+**Action status:** approved and submitted successfully as part of playlist batch B; persisted-state read-back pending (see Section 11). The exact action was to add `iegoR8KeFcc` — `The Postman (Почтальон)` to `PLLDIWztQf_Co` — `Video Art / Experimental Film`, with no other field or membership changes.
 
 ## 12. Approval batching protocol
 
@@ -216,7 +216,7 @@ For all five: add one membership only; no title, description, tags, category, vi
 - `yb2z2YfJYy8` — Khlopko's Uprising: the historical description is detailed but does not establish the video's actual audiovisual form; its Comedy category may be intentional. Wait for media review before playlist classification.
 - `NpxvC5esJHI` — When Fulfilled Wishes Disappoint Us: the single-sentence description and broad tags are insufficient to confidently place it.
 
-**Approval status:** awaiting one creator approval for this complete five-action batch. The creator may approve the batch as written or name any item to exclude. No part of this batch is executed until approval is explicit.
+**Approval status:** approved and executed as playlist batch B (see Section 11 and the batch execution log). All five action calls returned success; persisted-state read-back is pending. Do not repeat any of the writes.
 
 
 ## 11. Playlist batch B execution — 26 December 2026
@@ -232,3 +232,59 @@ The creator approved all five exact additions in one batch. Each video was re-re
 | `GdSdsJz1VAc` — Micen — Breakfast | Sound Art / Experimental Audio (`PLTqyN8Eyoqjs`) | `UExUcXlOOEV5b3Fqcy45NDk1REZENzhEMzU5MDQz` | Accepted; read-back pending |
 
 No metadata, visibility, caption, thumbnail or unrelated playlist changes were made. Full per-item pre-write and read-back notes are in [batch B execution log](changes/2026-12-26-n19-playlist-batch-b-execution.md).
+
+
+
+## 14. Remaining unassigned catalogue — keyword and placement review — 26 December 2026
+
+A fresh public catalogue pull returned 249 playlist-dimension rows representing 118 unique public video IDs. Deduplicating by video ID leaves **12 records with no playlist membership**. The connector's separate channel-level aggregate still reports 116 public videos; this two-record disagreement remains unresolved and must not be silently normalized. The 12-item queue below is item-level triage, not a claim about the authoritative channel total.
+
+### Ready for one grouped approval batch
+
+**A. Playlist placement + focused keyword additions — `B610CDVHkJY`**
+
+- Video: `Trurly Fierndship (Official Video)`; public, Music category, 2:54, 58 views.
+- Current tags: `3D cat animation, CG videoclip, cgi, floppa, friendship, karacal, meme, wild cats`.
+- Evidence in current metadata directly identifies a 3D / CGI cat music video. The existing `CGI / 3D / Computer Art` playlist (`PLOhCOszzwHGo`) already indexes computer-generated music videos as well as animation and CGI works.
+- **Playlist proposal:** add `B610CDVHkJY` to `PLOhCOszzwHGo` — `CGI / 3D / Computer Art`.
+- **Tag proposal:** append only `caracal` (standard English spelling variant for existing `karacal`) and `CGI music video`. Preserve every existing tag, including `karacal`. Do not correct the title's `Trurly Fierndship` spelling without creator confirmation.
+- No title, description, category, visibility, caption or thumbnail edits.
+
+**B. Focused keyword additions — `25iX75ntROo`**
+
+- Video: `Muscarine 421N Synthesizer Review & Unboxing`; public, Music category, 11:40, 287 views. Prior review concluded no existing playlist is a sufficiently clear fit; leave unassigned.
+- Current description thanks Danya Chronic / KNOB TECH, identifies the linked track as made on the Muscarine 421N, and preserves both group references.
+- External instrument sources consistently spell the manufacturer / instrument family **Muscarin** and describe it as a semi-modular analogue synthesizer for drone / noise sound generation. The sources do not establish that the exact unit is a distinct `421N` model variant, so do not alter the title or invent that model string.
+- **Tag proposal:** append only `Muscarin`, `Muscarin synthesizer`, `kNoB Technology`, `drone synthesizer`, and `noise synthesizer`. Preserve the existing FM, additive / subtractive, analog, modular and VCA-related tags; no removals.
+- No playlist, title, description, category, visibility, caption or thumbnail edits.
+
+### Held — no automatic playlist or keyword edits
+
+| Video ID | Video | Current reason to hold |
+|---|---|---|
+| `LKpVG9MCpA8` | DVAR Was Drawn for the First Time! | Legacy promotional footer; removing it would leave no meaningful description. Existing DVAR / drawing / illustration / video-art terms are already coherent. Category and exact visual form need source-media review. |
+| `yb2z2YfJYy8` | Khlopko's Uprising | The bilingual historical keyword set is already specific and coherent. The 22-second upload's actual audiovisual form is not established by metadata; do not infer an experimental-film placement or change Comedy category from description alone. |
+| `NpxvC5esJHI` | When Fulfilled Wishes Disappoint Us | One-line description and mixed Dogma 95 / new-wave / humour tags do not establish the actual form or series relationship. |
+| `zLqJ2I8nlPg` | The Doshirak Thief 2 | Description is product-history context rather than a synopsis. Tags contain a broad mixture of instant-noodle terms, horror, unrelated names and other topics; inspect the video before pruning or rebuilding. |
+| `lq6aIPjuTcw` | Magnetic Demon — cclhxn1 | Description repeats the title and only the historical `Cakelink` tag is present. Do not guess genre, artist or instrumentation without listening / source context. |
+| `-0PSfYzfCto` | tensh1 | Preserve symbol-rich title and `Countdown 9` description. Existing Prophet-5 / ambient / performance tags need media verification before additions or cleanup. |
+| `3oamvbU_wmE` | EYES SEQUE HUFEURONEDHU EH VUHEJBRBVL 4234523534 | Preserve encoded-looking title and description. Current creepypasta and synthesizer / workstation terms point in different directions; source media is needed. |
+| `RRhBiiKcAIE` | How to Prepare Mushrooms | Preserve the Polish-language and Kraina Grzybow / Amazing School of Mr. Magnet references. Do not normalize the title, language or tags without series context. |
+| `zmMRJ03uvOI` | CAKELINK! | Zero reported duration and views; current description is boilerplate and would become empty if stripped. Hold for source-media / availability check. |
+| `kzXCImPNeTk` | ASMR Nuggets | Zero reported duration and views; current description is boilerplate and the only tag is `Cakelink`. Hold for source-media / availability check. |
+
+### Keyword policy applied to this batch
+
+YouTube's own guidance says tags have a minimal discovery role except for common spelling variants; title, thumbnail and description carry greater weight, and Search relevance also considers the video content. Therefore this batch proposes only well-supported spelling / entity variants and precise topic phrases, not generic tag inflation. See [YouTube's tag guidance](https://support.google.com/youtube/answer/146402) and [YouTube Search & Discovery guidance](https://support.google.com/youtube/answer/141805).
+
+Muscarin spelling and instrument classification were cross-checked against [MusicRadar's 22 October 2018 overview](https://www.musicradar.com/news/its-time-to-get-experimental-with-the-knob-technology-muscarin-semi-modular-analogue-synth), [ModularGrid's kNoB technology Muscarin listing](https://modulargrid.net/e/knob-technology-muscarin), and [MATRIXSYNTH's Muscarin 421 black reference](https://www.matrixsynth.com/2017/02/). These references support `Muscarin` and the general instrument descriptors, but do not establish the precise `421N` variant; that title is deliberately left unchanged.
+
+### Exact grouped approval scope — Batch C, not yet executed
+
+1. Add `B610CDVHkJY` to `PLOhCOszzwHGo` — `CGI / 3D / Computer Art`.
+2. Append tags `caracal` and `CGI music video` to `B610CDVHkJY`, preserving all existing tags.
+3. Append tags `Muscarin`, `Muscarin synthesizer`, `kNoB Technology`, `drone synthesizer`, and `noise synthesizer` to `25iX75ntROo`, preserving all existing tags.
+
+No other playlist or metadata changes are included. Before each approved write, re-read the target field and merge the proposed append against the actual current tag set (no duplicates); read back after writing. If a current value has changed, stop and report the difference rather than overwriting it. The ten held records above are explicitly excluded.
+
+**Approval status:** awaiting one creator approval for this complete grouped batch. The creator may exclude individual items.
