@@ -1,0 +1,78 @@
+# N19 — Archive discovery and navigation refresh — 26 December 2026
+
+**Branch:** `main`  
+**Scope:** read-only YouTube catalogue review and repository roadmap update.  
+**YouTube writes:** none.  
+**Thumbnail / caption / localisation scope:** excluded.
+
+## 1. Current connected snapshot
+
+Windsor.ai YouTube account `220317`; channel `UCHGQDGcefrKtPa1kgjX20xw`.
+
+- Channel title: `eli_lab`
+- Channel-level snapshot: 330 subscribers, 44,761 views, 116 public videos.
+- Video-level query: 249 playlist rows representing 118 unique public video IDs.
+- Playlistless set: 19 unique public videos.
+- Retrieval timestamp: `2026-12-26T14:36:54` UTC.
+
+**Data integrity caveat:** channel-level `video_count=116` and the deduplicated video-level result of 118 unique Public IDs disagree by two. Do not silently normalize either figure or use 118 as the authoritative published-video count. Reconcile with a separate video-only query / Studio count before any aggregate coverage percentage or bulk action. Playlist rows must be deduplicated by video ID.
+
+The existing channel description is coherent and archive-led. No rewrite is proposed. Its vocabulary already covers experimental film, CGI, sound art, synthetic voices, UTAU, performance, folklore, digital mythology, memory, transformation, obsolete media and historical works.
+
+## 2. Playlistless queue — live read
+
+The following 19 IDs were returned with no playlist membership in the refreshed per-video data. View counts are lifetime counts from the same snapshot and are prioritization signals only.
+
+| Video ID | Current title | Views | Initial disposition |
+|---|---|---:|---|
+| `73vCFQFnsBs` | 銀河に紡ぐラブレター～ — Kasane Teto Cooking Performance | 1,068 | Strong candidate for a relevant Vocal Synth / Music placement; inspect exact current playlist fit. |
+| `LKpVG9MCpA8` | DVAR Was Drawn for the First Time! | 685 | Held: legacy footer remains and meaningful description would be lost by simple cleanup. |
+| `yb2z2YfJYy8` | Khlopko's Uprising | 388 | Held: historical subject is clear, but category is Comedy and audiovisual form / editorial intent need review. |
+| `25iX75ntROo` | Muscarine 421N Synthesizer Review & Unboxing | 287 | Candidate for sound-hardware / instrument context; inspect whether an existing playlist accurately fits. |
+| `OJjkh9s5bpw` | Creative Search for ELIAS ADAMS | 149 | Preserve historical artist identity; inspect whether this is an archive / process record and whether an existing archive playlist fits. |
+| `iegoR8KeFcc` | The Postman (Почтальон) | 129 | Description update now independently read-back verified; playlist fit is separate. |
+| `NpxvC5esJHI` | When Fulfilled Wishes Disappoint Us | 99 | Held pending direct content / series context. |
+| `4iDHaZ6RXg4` | 1 — Experimental Video Study | 88 | Preserve `1_01` identifier until creator confirms whether intentional. |
+| `zLqJ2I8nlPg` | The Doshirak Thief 2 | 87 | Held: existing description is brand/history context, not a verified work synopsis. |
+| `lq6aIPjuTcw` | Magnetic Demon - cclhxn1 | 77 | Preserve minimal title-only description pending source context. |
+| `GdSdsJz1VAc` | Micen — Breakfast (Завтрак) | 72 | Metadata identifies a single ambient / vocal / experimental / analog release; recheck category and playlist state. |
+| `-0PSfYzfCto` | tensh1 | 71 | Preserve the `Countdown 9` text pending direct media review. |
+| `3VlOyJrGz9I` | Afterparty | 63 | Existing source description identifies a Chaplin re-edit; verify archive relationship before placement. |
+| `B610CDVHkJY` | Trurly Fierndship | 58 | Held: the `mushorts` / CG taxonomy question remains unresolved. |
+| `3oamvbU_wmE` | EYES SEQUE HUFEURONEDHU EH VUHEJBRBVL 4234523534 | 55 | Preserve encoded-looking title / description; no speculative rewrite or placement. |
+| `RRhBiiKcAIE` | How to Prepare Mushrooms | 46 | Held pending media / series context. |
+| `w5zqAkpGa_c` | Found Tape | 30 | Existing description is source-grounded; playlist fit may be reviewed separately. |
+| `zmMRJ03uvOI` | CAKELINK! | 0 | Held: boilerplate cleanup would leave an empty description. |
+| `kzXCImPNeTk` | ASMR Nuggets | 0 | Held: boilerplate cleanup would leave an empty description. |
+
+This queue is not an instruction to place all 19 uploads. No new playlists, playlist additions, removals, title, description, tag or category changes were made.
+
+## 3. Highest-value follow-up
+
+1. **73vCFQFnsBs — Kasane Teto cooking performance:** strongest navigation candidate by current lifetime views. Review exact current playlists and decide whether Music / UTAU / Vocal Synth is the correct route. A description link is not equivalent to playlist membership or the native Shorts Related video property.
+2. **25iX75ntROo — Muscarine 421N:** inspect the review / unboxing itself and existing playlist taxonomy before deciding between sound art, experimental audio, or no placement.
+3. **OJjkh9s5bpw — Creative Search for ELIAS ADAMS:** preserve period-specific identity; decide only after checking historical grouping.
+4. **iegoR8KeFcc — The Postman:** description is now verified; consider playlist placement only as a separate, approval-gated decision.
+5. **yb2z2YfJYy8 — Khlopko's Uprising:** do not auto-correct Comedy category or assign an experimental-film playlist solely from the historical description.
+
+The remaining items stay held unless a clear content / provenance match appears.
+
+## 4. Previously blocked work — status retained
+
+- **N11:** six native Shorts Related video assignments still require manual YouTube Studio verification; the connector cannot inspect or set them.
+- **N12:** caption-track language / provenance / lyric QA remains Studio- or source-file-dependent. Do not replace creator-managed tracks.
+- **N14:** external destination `fvtQYsckLxk` and Depeche Mode cover restriction status still require direct checks.
+- **N15:** homepage section order remains proposed and must be applied / verified in YouTube Studio.
+- **N17.1:** Studio Research query-card evidence remains a creator-side gate. Do not revive vidIQ.
+- **DVAR:** original MP4 or playable excerpts still required for media review.
+- **Minin-Serval:** exact Gen-2 / Luma production history still requires creator confirmation; existing tags are not evidence by themselves.
+
+## 5. Constraints
+
+- Keep repository work on `main`; do not create branches.
+- No YouTube public write without an exact field proposal and explicit creator approval.
+- Re-read each target immediately before an approved write; independently verify afterward.
+- Do not use vidIQ, TubeBuddy, paid SEO tools or generic tag stuffing.
+- Do not change creator-managed Japanese localisations, captions, subtitles, covers or thumbnails.
+- Keep N10 Batch 02 parked.
+- Preserve Japanese titles, source-language forms, collaborators, historical aliases, archive provenance and intentional poetic / identifier text.
