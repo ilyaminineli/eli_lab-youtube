@@ -927,3 +927,10 @@ Reviewed `25iX75ntROo` (Muscarine 421N Synthesizer Review & Unboxing): public, M
 ### N19 execution checkpoint — 26 December 2026: ELIAS ADAMS Archive placement submitted
 
 The creator approved adding `OJjkh9s5bpw` (`Creative Search for ELIAS ADAMS`) to `PLaxbt4XxsbdY` (`ELIAS ADAMS Archive`). Immediate pre-write read confirmed no existing playlist membership. The playlist-add action returned success and playlist-item ID `UExheGJ0NFh4c2JkWS5GM0Q3M0MzMzY5NTJFNTdE`. The immediate post-write read remained a cached null-membership result, so persisted-state verification is pending. Do not repeat the write. No metadata or other playlist membership was changed. Full execution details are in `audits/changes/2026-12-26-n19-candidate-3-playlist-add-execution.md`.
+
+
+### N19 candidate 4 — The Postman playlist proposal awaiting approval
+
+`iegoR8KeFcc` (`The Postman (Почтальон)`) is public, 1:24, published in 2022, Film & Animation, and currently unassigned. The factual description `A short fashion study made at art school in 2022.` is already independently verified. Best fit: add it to `PLLDIWztQf_Co` (`Video Art / Experimental Film`), whose catalogue includes experimental short films and conceptual audiovisual works. Do not place it in Performance / Installation or Selected Works; do not infer ELIAS ADAMS archive provenance from the tag alone. Exact action is one playlist addition only; no metadata edits. **Not executed; awaiting approval.**
+
+For the remaining N19 queue, group several ready, exact playlist / metadata proposals into one approval batch where possible. Each item still receives an immediate pre-write read and separate verification; held items remain excluded and batch approval does not authorize changes outside the listed scope. Full review: `audits/2026-12-26-n19-archive-discovery-navigation.md`.
