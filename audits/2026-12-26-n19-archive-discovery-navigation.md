@@ -186,3 +186,34 @@ Playlist fit review:
 ## 12. Approval batching protocol
 
 For the remaining N19 review queue, consolidate ready decisions into small, clearly itemised approval batches rather than asking for approval after every individual review. Each item must state exact video ID, exact playlist ID/name or exact metadata field and full replacement value, scope of side effects, and confidence / unresolved dependencies. Execute only explicitly approved items, re-read each target immediately before its own write, then verify each independently. Held / low-confidence items remain outside the batch. A batch approval never authorizes unlisted changes.
+
+
+## 13. N19 grouped playlist proposal batch — awaiting approval
+
+These proposals are derived from the fresh per-video reads in this review. All five targets currently have no playlist membership. No write has been made for this batch.
+
+| # | Video ID | Video | Proposed playlist | Playlist ID | Rationale |
+|---|---|---|---|---|---|
+| 1 | `iegoR8KeFcc` | The Postman (Почтальон) | Video Art / Experimental Film | `PLLDIWztQf_Co` | 2022 fashion study; Film & Animation; tags include videoart, costume and fashion. |
+| 2 | `3VlOyJrGz9I` | Afterparty | Video Art / Experimental Film | `PLLDIWztQf_Co` | Creator-described radical re-edit of Chaplin's *The Cure*, changing its narrative and subtext; experimental montage / film re-edit. |
+| 3 | `w5zqAkpGa_c` | Found Tape | Video Art / Experimental Film | `PLLDIWztQf_Co` | Short found-footage / cursed-tape fiction; Film & Animation; related tags include Dogma 95, glitch and experimental cinema. |
+| 4 | `4iDHaZ6RXg4` | 1 — Experimental Video Study | Ilya Minin (Eli) | Video Art / Experimental Film | `PLLDIWztQf_Co` | Explicitly presented as an experimental video study and categorized Film & Animation. Preserve title and `1_01` description exactly. |
+| 5 | `GdSdsJz1VAc` | Micen — Breakfast (Завтрак) | Sound Art / Experimental Audio | `PLTqyN8Eyoqjs` | Single release by Micen; source metadata specifies ambient, vocal, experimental and analog; Music category and 7:17 track. |
+
+### Exact batch scope
+
+If approved, execute exactly five playlist additions:
+1. `iegoR8KeFcc` → `PLLDIWztQf_Co`
+2. `3VlOyJrGz9I` → `PLLDIWztQf_Co`
+3. `w5zqAkpGa_c` → `PLLDIWztQf_Co`
+4. `4iDHaZ6RXg4` → `PLLDIWztQf_Co`
+5. `GdSdsJz1VAc` → `PLTqyN8Eyoqjs`
+
+For all five: add one membership only; no title, description, tags, category, visibility, caption, thumbnail, ordering or other playlist membership edits are included. No new playlist will be created and no existing membership removed. Before each individual write, re-read the target's current membership and skip it if already present; after each write, perform an independent read-back. Where the connector returns cached pre-write data, mark verification pending and never replay the successful add action.
+
+### Deliberately held — no proposal in this batch
+
+- `yb2z2YfJYy8` — Khlopko's Uprising: the historical description is detailed but does not establish the video's actual audiovisual form; its Comedy category may be intentional. Wait for media review before playlist classification.
+- `NpxvC5esJHI` — When Fulfilled Wishes Disappoint Us: the single-sentence description and broad tags are insufficient to confidently place it.
+
+**Approval status:** awaiting one creator approval for this complete five-action batch. The creator may approve the batch as written or name any item to exclude. No part of this batch is executed until approval is explicit.
