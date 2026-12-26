@@ -287,7 +287,7 @@ Muscarin spelling and instrument classification were cross-checked against [Musi
 
 No other playlist or metadata changes are included. Before each approved write, re-read the target field and merge the proposed append against the actual current tag set (no duplicates); read back after writing. If a current value has changed, stop and report the difference rather than overwriting it. The ten held records above are explicitly excluded.
 
-**Approval status:** awaiting one creator approval for this complete grouped batch. The creator may exclude individual items.
+**Approval status:** creator approved all three actions; they were submitted on 26 December 2026. Trurly Fierndship playlist membership is independently verified. Both tag-update calls returned success, but fresh read-back still shows the prior lists; persisted tag changes remain unverified. See Batch C execution log. Do not repeat either tag write.
 
 
 ## 15. Consolidated verification of prior playlist additions — 26 December 2026, 15:28 UTC
@@ -305,3 +305,8 @@ A fresh public-video catalogue query returned 249 playlist-dimension rows repres
 | `GdSdsJz1VAc` | `PLTqyN8Eyoqjs` | Sound Art / Experimental Audio |
 
 **Status:** all seven earlier accepted playlist additions now have independent fresh connector read-back confirmation. This supersedes the prior “read-back pending” notes in their individual execution logs. No repeated writes were issued.
+
+
+## 16. Batch C execution — 26 December 2026
+
+The creator approved all three actions in one batch. The Trurly Fierndship playlist addition returned success and was subsequently confirmed in a no-cache-age read at `2026-12-26T15:35:19` (`B610CDVHkJY` → `PLOhCOszzwHGo`). Both tag updates also returned success, but a subsequent no-cache-age query at the same timestamp still returned the pre-update tag lists for both `B610CDVHkJY` and `25iX75ntROo`. Record these tag writes as accepted by the write endpoint but persisted-state verification pending. Do not replay either update. Muscarine 421N remains unassigned as approved. No other fields were changed. Full submitted payloads and read-back results: [Batch C execution log](changes/2026-12-26-n19-batch-c-execution.md).
